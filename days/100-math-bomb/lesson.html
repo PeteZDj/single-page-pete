@@ -1,6 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Math Bomb lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 100 · Math Bomb</h1>
-<p><a href="index.html">Open the app</a> · <a href="lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Math Bomb lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main>
+<header class="lesson-intro">
+  <div>
+    <small class="meta">Day 100 · Arcade and studio capstones</small>
+    <h1>Math Bomb</h1>
+    <div class="actions"><a class="primary" href="index.html">Open app</a><a href="#recording">Recording script</a></div>
+  </div>
+  <img class="lesson-cover" src="cover.webp" width="600" height="360" alt="">
+</header>
 <h2>Project brief</h2>
 <p>Save the skyline by answering falling arithmetic problems before they land. The build is complete when you can demonstrate this check in the browser. <strong>Start, answer a falling sum and check the score. Let three targets land to end the round. Restart and verify score and shields reset.</strong></p>
 <p>This lesson revisits Pete’s earlier <em>Math Bomb</em> prototype with a fresh implementation.</p>
@@ -8,9 +15,11 @@
 <p><strong>Section 10 · Arcade and studio capstones.</strong> Keep input, simulation and rendering separate. A correct answer removes one matching target while an expired target costs one shield.</p>
 <p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
 <h2 id="screenshots">Screenshots</h2>
-<p><img alt="Math Bomb — desktop view" src="screenshots/desktop.webp" /></p>
-<p><img alt="Math Bomb — phone layout" src="screenshots/mobile.webp" /></p>
-<p><img alt="Math Bomb — project detail" src="screenshots/detail.webp" /></p>
+<div class="lesson-shots">
+<figure><a href="screenshots/desktop.webp"><img loading="lazy" src="screenshots/desktop.webp" alt="Math Bomb — desktop view"></a><figcaption>Desktop view</figcaption></figure>
+<figure><a href="screenshots/mobile.webp"><img loading="lazy" src="screenshots/mobile.webp" alt="Math Bomb — phone layout"></a><figcaption>Phone layout</figcaption></figure>
+<figure><a href="screenshots/detail.webp"><img loading="lazy" src="screenshots/detail.webp" alt="Math Bomb — project detail"></a><figcaption>Project detail</figcaption></figure>
+</div>
 <h2>Build it</h2>
 <ol>
 <li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>

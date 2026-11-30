@@ -1,15 +1,24 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flood tiles lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 089 · Flood tiles</h1>
-<p><a href="https://petezdj.github.io/single-page-pete/days/089-flood-tiles/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/089-flood-tiles/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flood tiles lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main>
+<header class="lesson-intro">
+  <div>
+    <small class="meta">Day 089 · Algorithms you can see</small>
+    <h1>Flood tiles</h1>
+    <div class="actions"><a class="primary" href="index.html">Open app</a><a href="#recording">Recording script</a></div>
+  </div>
+  <img class="lesson-cover" src="cover.webp" width="600" height="360" alt="">
+</header>
 <h2>Project brief</h2>
 <p>Fill a connected patch on a small mosaic. The build is complete when you can demonstrate this check in the browser. <strong>Choose coral, click a blue patch, and verify disconnected blue regions stay blue.</strong></p>
 <h2>Lesson overview</h2>
 <p><strong>Section 9 · Algorithms you can see.</strong> Flood fill visits only touching tiles of the original color, keeping diagonal islands separate.</p>
-<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/089-flood-tiles/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
 <h2 id="screenshots">Screenshots</h2>
-<p><img alt="Flood tiles — desktop view" src="screenshots/desktop.webp" /></p>
-<p><img alt="Flood tiles — phone layout" src="screenshots/mobile.webp" /></p>
-<p><img alt="Flood tiles — project detail" src="screenshots/detail.webp" /></p>
+<div class="lesson-shots">
+<figure><a href="screenshots/desktop.webp"><img loading="lazy" src="screenshots/desktop.webp" alt="Flood tiles — desktop view"></a><figcaption>Desktop view</figcaption></figure>
+<figure><a href="screenshots/mobile.webp"><img loading="lazy" src="screenshots/mobile.webp" alt="Flood tiles — phone layout"></a><figcaption>Phone layout</figcaption></figure>
+<figure><a href="screenshots/detail.webp"><img loading="lazy" src="screenshots/detail.webp" alt="Flood tiles — project detail"></a><figcaption>Project detail</figcaption></figure>
+</div>
 <h2>Build it</h2>
 <ol>
 <li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
