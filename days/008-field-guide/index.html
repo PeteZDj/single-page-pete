@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Field guide · Single Page Pete</title>
+    <style>
+      :root {
+        --accent: #a14537;
+        --ink: #273b3a;
+      }
+      body {
+        max-width: 48rem;
+        margin: 2rem auto;
+        padding: 0 1.25rem;
+        background: #fffaf0;
+        color: var(--ink);
+        font:
+          1.15rem/1.6 Georgia,
+          serif;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        font: 1rem system-ui;
+      }
+      a {
+        color: #185d57;
+      }
+      header {
+        border-bottom: 2px solid var(--accent);
+        margin: 2.5rem 0 1.5rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 7vw, 4rem);
+        line-height: 1.05;
+        margin: 0.5rem 0;
+      }
+      header small {
+        font: 600 0.9rem system-ui;
+      }
+      section {
+        padding-block: 1rem;
+      }
+      table {
+        width: 100%;
+        text-align: left;
+      }
+      details {
+        padding: 0.7rem;
+      }
+      summary {
+        cursor: pointer;
+      }
+      /* auto-fit creates as many tracks as fit and minmax gives each card a readable minimum. */
+      .habitats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+        gap: 1rem;
+      }
+      .habitats article {
+        padding: 1rem;
+        background: #daead4;
+        border-top: 6px solid #317350;
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Course">
+      <a href="../../index.html">Single Page Pete</a
+      ><a href="lesson.html">Lesson notes</a>
+    </nav>
+    <!-- Course navigation ends here. The project heading describes the page visitors are using. -->
+    <main>
+      <header>
+        <small>DAY 008 · YOUR FIRST PAGES</small>
+        <h1>Field guide</h1>
+        <p>Arrange three habitats in a responsive card grid.</p>
+      </header>
+      <!-- Start with one habitat, duplicate the article, then turn the parent into a grid. -->
+      <!-- Three cards can share a row only when each has room for its minimum width and the gaps. That threshold is why the layout changes without a device-specific breakpoint. -->
+      <div class="lesson">
+        <div class="habitats">
+          <article>
+            <h2>Reeds</h2>
+            <p>Watch for a flash of orange near the water.</p>
+          </article>
+          <article>
+            <h2>Canopy</h2>
+            <p>Listen before looking up.</p>
+          </article>
+          <article>
+            <h2>Grassland</h2>
+            <p>Scan the distant fence posts.</p>
+          </article>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tap tempo lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 074 · Tap tempo</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/074-tap-tempo/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/074-tap-tempo/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Estimate tempo from a short sequence of taps. The build is complete when you can demonstrate this check in the browser. <strong>Tap four times about one second apart. Expect roughly 60 BPM.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 8 · Time, motion and sound.</strong> N taps contain N minus one intervals, so divide the span by the interval count.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Tap tempo — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Tap tempo — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Tap tempo — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Tap four times slowly and draw the three intervals between them.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;button id=&quot;go&quot;&gt;
+ Tap beat
+&lt;/button&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>N taps contain N minus one intervals, so divide the span by the interval count.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// The first tap marks an origin. A tempo estimate becomes possible only after a second tap supplies an interval.
+let taps = [];
+$(&quot;go&quot;).onclick = () =&gt; {
+  const now = performance.now();
+  if (taps.length &amp;&amp; now - taps.at(-1) &gt; 3000) taps = [];
+  taps.push(now);
+  taps = taps.slice(-8);
+  if (taps.length &lt; 2) {
+    $(&quot;result&quot;).textContent = &quot;Tap again&quot;;
+    return;
+  }
+  const interval = (now - taps[0]) / (taps.length - 1);
+  $(&quot;result&quot;).textContent = Math.round(60000 / interval) + &quot; BPM&quot;;
+};
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>The first tap marks an origin. A tempo estimate becomes possible only after a second tap supplies an interval.</p>
+<h2>Check your build</h2>
+<p>Tap four times about one second apart. Expect roughly 60 BPM.</p>
+<h2>Make it yours</h2>
+<p>Display how many intervals contribute to the estimate.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Tap tempo</h2>
+<p>Day 074 of <em>Single Page Pete</em> · Time, motion and sound</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Tap tempo. Here’s the brief. Estimate tempo from a short sequence of taps.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“The first tap marks an origin. A tempo estimate becomes possible only after a second tap supplies an interval.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Tap four times slowly and draw the three intervals between them.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“N taps contain N minus one intervals, so divide the span by the interval count. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Tap four times about one second apart. Expect roughly 60 BPM. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Display how many intervals contribute to the estimate. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Tap four times slowly and draw the three intervals between them.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../073-reaction-light/lesson.html">Previous lesson</a><a href="../075-tuning-fork/lesson.html">Next lesson</a></nav></body></html>

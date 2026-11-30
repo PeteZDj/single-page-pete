@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Print ticket lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 009 · Print ticket</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/009-print-ticket/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/009-print-ticket/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Design a gig ticket with a separate print treatment. The build is complete when you can demonstrate this check in the browser. <strong>Open print preview. Only the ticket and its identifying details should print.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 1 · Your first pages.</strong> A print media query can hide navigation and keep the ticket legible on paper.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Print ticket — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Print ticket — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Print ticket — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.</li>
+<li>Show the screen ticket beside print preview. Point out which selector removes the header.</li>
+<li>Place the drawing and layout rules inside a style element in the head.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;article class=&quot;ticket&quot;&gt;
+ &lt;small&gt;
+  ADMIT ONE
+ &lt;/small&gt;
+ &lt;h2&gt;
+  Basement Jazz
+ &lt;/h2&gt;
+ &lt;p&gt;
+  Friday · 19:30 · Studio B
+ &lt;/p&gt;
+ &lt;strong&gt;
+  Seat B12
+ &lt;/strong&gt;
+&lt;/article&gt;
+</code></pre>
+
+<h3>CSS walkthrough</h3>
+<p>A print media query can hide navigation and keep the ticket legible on paper.</p>
+<pre><code>.ticket {
+  background: #f2cd77;
+  color: #261d17;
+  padding: 2rem;
+  border: 2px dashed;
+}
+@media print {
+  body {
+    background: white;
+  }
+  body &gt; nav,
+  main &gt; header {
+    display: none;
+  }
+  main {
+    box-shadow: none;
+    border: 0;
+  }
+}</code></pre>
+
+<h2>Trace the result</h2>
+<p>Print preview renders the same HTML using a different set of rules. That lets one ticket serve a screen and a sheet of paper.</p>
+<h2>Check your build</h2>
+<p>Open print preview. Only the ticket and its identifying details should print.</p>
+<h2>Make it yours</h2>
+<p>Give the printed ticket a signing line that only appears on paper.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Print ticket</h2>
+<p>Day 009 of <em>Single Page Pete</em> · Your first pages</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Print ticket. Here’s the brief. Design a gig ticket with a separate print treatment.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Print preview renders the same HTML using a different set of rules. That lets one ticket serve a screen and a sheet of paper.”</td>
+</tr>
+<tr>
+<td>1:00–2:30</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Show the screen ticket beside print preview. Point out which selector removes the header.”</td>
+</tr>
+<tr>
+<td>2:30–4:30</td>
+<td>Zoom into the CSS section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“A print media query can hide navigation and keep the ticket legible on paper. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>4:30–5:30</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Open print preview. Only the ticket and its identifying details should print. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>5:30–6:15</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Give the printed ticket a signing line that only appears on paper. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Show the screen ticket beside print preview. Point out which selector removes the header.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../008-field-guide/lesson.html">Previous lesson</a><a href="../010-contact-sheet/lesson.html">Next lesson</a></nav></body></html>

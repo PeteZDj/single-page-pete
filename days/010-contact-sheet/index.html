@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact sheet · Single Page Pete</title>
+    <style>
+      :root {
+        --accent: #a14537;
+        --ink: #273b3a;
+      }
+      body {
+        max-width: 48rem;
+        margin: 2rem auto;
+        padding: 0 1.25rem;
+        background: #fffaf0;
+        color: var(--ink);
+        font:
+          1.15rem/1.6 Georgia,
+          serif;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        font: 1rem system-ui;
+      }
+      a {
+        color: #185d57;
+      }
+      header {
+        border-bottom: 2px solid var(--accent);
+        margin: 2.5rem 0 1.5rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 7vw, 4rem);
+        line-height: 1.05;
+        margin: 0.5rem 0;
+      }
+      header small {
+        font: 600 0.9rem system-ui;
+      }
+      section {
+        padding-block: 1rem;
+      }
+      table {
+        width: 100%;
+        text-align: left;
+      }
+      details {
+        padding: 0.7rem;
+      }
+      summary {
+        cursor: pointer;
+      }
+      /* An aspect ratio keeps each study the same shape while its grid track changes width. */
+      .studies {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+        gap: 1rem;
+      }
+      figure {
+        margin: 0;
+      }
+      .study {
+        aspect-ratio: 1;
+        background: conic-gradient(
+          from 45deg,
+          #fc9761 25%,
+          #f4c25a 0 50%,
+          #d64537 0 75%,
+          #713247 0
+        );
+      }
+      .s1 {
+        filter: hue-rotate(240deg);
+      }
+      .s2 {
+        filter: hue-rotate(125deg);
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Course">
+      <a href="../../index.html">Single Page Pete</a
+      ><a href="lesson.html">Lesson notes</a>
+    </nav>
+    <!-- Course navigation ends here. The project heading describes the page visitors are using. -->
+    <main>
+      <header>
+        <small>DAY 010 · YOUR FIRST PAGES</small>
+        <h1>Contact sheet</h1>
+        <p>Compose a single-page portfolio out of captioned color studies.</p>
+      </header>
+      <!-- Give the first study an aspect ratio before adding its color bands. -->
+      <!-- Each tile computes its height from its width. Narrowing the grid changes the dimensions while the ratio stays fixed. -->
+      <div class="lesson">
+        <div class="studies">
+          <figure>
+            <div class="study s0"></div>
+            <figcaption>Heat</figcaption>
+          </figure>
+          <figure>
+            <div class="study s1"></div>
+            <figcaption>Dusk</figcaption>
+          </figure>
+          <figure>
+            <div class="study s2"></div>
+            <figcaption>Tide</figcaption>
+          </figure>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

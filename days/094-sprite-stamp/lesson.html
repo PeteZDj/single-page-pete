@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sprite stamp lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 094 · Sprite stamp</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/094-sprite-stamp/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/094-sprite-stamp/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Paint a low-resolution sprite and download it as a PNG. The build is complete when you can demonstrate this check in the browser. <strong>Paint two adjacent cells, erase one, then export. The downloaded image should be 16 by 16 pixels.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 10 · Arcade and studio capstones.</strong> Snap pointer positions to logical cells and scale the preview with nearest-neighbor rendering.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Sprite stamp — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Sprite stamp — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Sprite stamp — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Compare the displayed square with the exported file’s actual pixel dimensions.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Ink
+ &lt;input id=&quot;ink&quot; type=&quot;color&quot; value=&quot;#22685d&quot;/&gt;
+&lt;/label&gt;
+&lt;label&gt;
+ &lt;input id=&quot;erase&quot; type=&quot;checkbox&quot;/&gt;
+ Eraser
+&lt;/label&gt;
+&lt;button id=&quot;go&quot;&gt;
+ Download PNG
+&lt;/button&gt;
+&lt;canvas aria-label=&quot;Sprite drawing surface&quot; height=&quot;16&quot; id=&quot;canvas&quot; width=&quot;16&quot;&gt;
+&lt;/canvas&gt;
+</code></pre>
+
+<h3>Project styling</h3>
+<pre><code>canvas {
+  width: min(100%, 24rem);
+  image-rendering: pixelated;
+  touch-action: none;
+  background-color: #fff;
+  background-image: conic-gradient(
+    #eee 25%,
+    transparent 0 50%,
+    #eee 0 75%,
+    transparent 0
+  );
+  background-size: 12.5% 12.5%;
+}</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Snap pointer positions to logical cells and scale the preview with nearest-neighbor rendering.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// The saved PNG uses the canvas buffer dimensions. Its large on-screen preview adds no extra pixels to the export.
+const canvas = $(&quot;canvas&quot;);
+const ctx = canvas.getContext(&quot;2d&quot;);
+// Paint the current model onto the canvas. Clearing or repainting the background erases the previous frame.
+function paint(e) {
+  const rect = canvas.getBoundingClientRect();
+  const x = Math.floor((16 * (e.clientX - rect.left)) / rect.width),
+    y = Math.floor((16 * (e.clientY - rect.top)) / rect.height);
+  if ($(&quot;erase&quot;).checked) ctx.clearRect(x, y, 1, 1);
+  else {
+    ctx.fillStyle = $(&quot;ink&quot;).value;
+    ctx.fillRect(x, y, 1, 1);
+  }
+}
+canvas.onpointerdown = (e) =&gt; {
+  canvas.setPointerCapture(e.pointerId);
+  paint(e);
+};
+canvas.onpointermove = (e) =&gt; {
+  if (canvas.hasPointerCapture(e.pointerId)) paint(e);
+};
+$(&quot;go&quot;).onclick = () =&gt; {
+  const link = document.createElement(&quot;a&quot;);
+  link.download = &quot;sprite.png&quot;;
+  link.href = canvas.toDataURL(&quot;image/png&quot;);
+  link.click();
+};
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>The saved PNG uses the canvas buffer dimensions. Its large on-screen preview adds no extra pixels to the export.</p>
+<h2>Check your build</h2>
+<p>Paint two adjacent cells, erase one, then export. The downloaded image should be 16 by 16 pixels.</p>
+<h2>Make it yours</h2>
+<p>Add a second brush size that still snaps to whole pixels.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Sprite stamp</h2>
+<p>Day 094 of <em>Single Page Pete</em> · Arcade and studio capstones</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Sprite stamp. Here’s the brief. Paint a low-resolution sprite and download it as a PNG.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“The saved PNG uses the canvas buffer dimensions. Its large on-screen preview adds no extra pixels to the export.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Compare the displayed square with the exported file’s actual pixel dimensions.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Snap pointer positions to logical cells and scale the preview with nearest-neighbor rendering. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Paint two adjacent cells, erase one, then export. The downloaded image should be 16 by 16 pixels. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add a second brush size that still snaps to whole pixels. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Compare the displayed square with the exported file’s actual pixel dimensions.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../093-maze-carver/lesson.html">Previous lesson</a><a href="../095-eight-step-groove/lesson.html">Next lesson</a></nav></body></html>

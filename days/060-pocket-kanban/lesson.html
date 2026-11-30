@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pocket kanban lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 060 · Pocket kanban</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/060-pocket-kanban/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/060-pocket-kanban/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Move named tasks through three saved workflow stages. The build is complete when you can demonstrate this check in the browser. <strong>Add Record intro, advance it twice, then reload. Find it in Done.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 6 · Saving in the browser.</strong> A task record keeps its title together with the index of its current stage.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Pocket kanban — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Pocket kanban — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Pocket kanban — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Follow one task record as its stage changes twice without changing its title.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Task
+ &lt;input id=&quot;task&quot; type=&quot;text&quot; value=&quot;&quot;/&gt;
+&lt;/label&gt;
+&lt;button id=&quot;go&quot;&gt;
+ Add task
+&lt;/button&gt;
+&lt;div class=&quot;grid&quot; id=&quot;board&quot;&gt;
+&lt;/div&gt;
+&lt;small id=&quot;storageNote&quot; role=&quot;status&quot;&gt;
+&lt;/small&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>A task record keeps its title together with the index of its current stage.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// Moving a task changes only its stage. Keeping the same record preserves its name as the board is redrawn.
+const storageKey = &quot;spp-pocket-kanban&quot;;
+let state = [];
+// Only restore records that still match this lesson’s data shape.
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (
+    Array.isArray(saved) &amp;&amp;
+    saved.every((t) =&gt; t &amp;&amp; typeof t.name === &quot;string&quot; &amp;&amp; [0, 1, 2].includes(t.stage))
+  )
+    state = saved;
+} catch {
+  $(&quot;storageNote&quot;).textContent = &quot;Starting with a fresh session.&quot;;
+}
+// Writes may fail when browser storage is unavailable. Keep the current in-memory session usable.
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+  } catch {
+    $(&quot;storageNote&quot;).textContent = &quot;Changes last for this session only.&quot;;
+  }
+}
+
+const stages = [&quot;To do&quot;, &quot;Doing&quot;, &quot;Done&quot;];
+// Rebuild the visible result from its data so all parts of the display describe the same state.
+function draw() {
+  $(&quot;board&quot;).replaceChildren();
+  stages.forEach((stage, i) =&gt; {
+    const column = document.createElement(&quot;section&quot;);
+    const title = document.createElement(&quot;h2&quot;);
+    title.textContent = stage;
+    column.append(title);
+    state
+      .filter((task) =&gt; task.stage === i)
+      .forEach((task) =&gt; {
+        const row = document.createElement(&quot;p&quot;);
+        row.textContent = task.name + &quot; &quot;;
+        if (i &lt; 2) {
+          const next = document.createElement(&quot;button&quot;);
+          next.textContent = &quot;Move to &quot; + stages[i + 1];
+          next.onclick = () =&gt; {
+            task.stage++;
+            save();
+            draw();
+          };
+          row.append(next);
+        }
+        column.append(row);
+      });
+    $(&quot;board&quot;).append(column);
+  });
+}
+$(&quot;go&quot;).onclick = () =&gt; {
+  const name = $(&quot;task&quot;).value.trim();
+  if (!name) return;
+  state.push({ name, stage: 0 });
+  $(&quot;task&quot;).value = &quot;&quot;;
+  save();
+  draw();
+};
+draw();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>Moving a task changes only its stage. Keeping the same record preserves its name as the board is redrawn.</p>
+<h2>Check your build</h2>
+<p>Add Record intro, advance it twice, then reload. Find it in Done.</p>
+<h2>Make it yours</h2>
+<p>Add a move-back action for Doing and Done.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Pocket kanban</h2>
+<p>Day 060 of <em>Single Page Pete</em> · Saving in the browser</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Pocket kanban. Here’s the brief. Move named tasks through three saved workflow stages.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Moving a task changes only its stage. Keeping the same record preserves its name as the board is redrawn.”</td>
+</tr>
+<tr>
+<td>1:00–2:30</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Follow one task record as its stage changes twice without changing its title.”</td>
+</tr>
+<tr>
+<td>2:30–4:30</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“A task record keeps its title together with the index of its current stage. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>4:30–5:30</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Add Record intro, advance it twice, then reload. Find it in Done. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>5:30–6:15</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add a move-back action for Doing and Done. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Follow one task record as its stage changes twice without changing its title.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../059-ballot-box/lesson.html">Previous lesson</a><a href="../061-graph-paper/lesson.html">Next lesson</a></nav></body></html>

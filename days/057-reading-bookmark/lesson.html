@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reading bookmark lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 057 · Reading bookmark</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/057-reading-bookmark/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/057-reading-bookmark/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Remember a position in a short serial. The build is complete when you can demonstrate this check in the browser. <strong>Move to passage two and reload. Return to passage one and check that Back is disabled.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 6 · Saving in the browser.</strong> Bound navigation to the first and last index so restored pages stay valid.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Reading bookmark — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Reading bookmark — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Reading bookmark — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Try advancing past the final passage while watching the button's disabled state.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;article class=&quot;lead&quot; id=&quot;passage&quot;&gt;
+&lt;/article&gt;
+&lt;button id=&quot;back&quot;&gt;
+ Back
+&lt;/button&gt;
+&lt;button id=&quot;go&quot;&gt;
+ Forward
+&lt;/button&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+&lt;small id=&quot;storageNote&quot; role=&quot;status&quot;&gt;
+&lt;/small&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Bound navigation to the first and last index so restored pages stay valid.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// Clamp navigation using the button state at each boundary. Loading passage four should immediately disable Forward.
+const storageKey = &quot;spp-reading-bookmark&quot;;
+let state = 0;
+// Only restore records that still match this lesson’s data shape.
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (Number.isInteger(saved) &amp;&amp; saved &gt;= 0 &amp;&amp; saved &lt; 4) state = saved;
+} catch {
+  $(&quot;storageNote&quot;).textContent = &quot;Starting with a fresh session.&quot;;
+}
+// Writes may fail when browser storage is unavailable. Keep the current in-memory session usable.
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+  } catch {
+    $(&quot;storageNote&quot;).textContent = &quot;Changes last for this session only.&quot;;
+  }
+}
+
+const pages = [
+  &quot;The shutters opened before sunrise.&quot;,
+  &quot;A blue envelope lay on the step.&quot;,
+  &quot;Inside was a map of the station.&quot;,
+  &quot;At noon, the first train arrived.&quot;,
+];
+function show() {
+  $(&quot;passage&quot;).textContent = pages[state];
+  $(&quot;result&quot;).textContent = &quot;Passage &quot; + (state + 1) + &quot; of 4&quot;;
+  $(&quot;back&quot;).disabled = state === 0;
+  $(&quot;go&quot;).disabled = state === pages.length - 1;
+}
+$(&quot;back&quot;).onclick = () =&gt; {
+  state--;
+  save();
+  show();
+};
+$(&quot;go&quot;).onclick = () =&gt; {
+  state++;
+  save();
+  show();
+};
+show();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>Clamp navigation using the button state at each boundary. Loading passage four should immediately disable Forward.</p>
+<h2>Check your build</h2>
+<p>Move to passage two and reload. Return to passage one and check that Back is disabled.</p>
+<h2>Make it yours</h2>
+<p>Add a jump-to-first control and save its result.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Reading bookmark</h2>
+<p>Day 057 of <em>Single Page Pete</em> · Saving in the browser</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Reading bookmark. Here’s the brief. Remember a position in a short serial.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Clamp navigation using the button state at each boundary. Loading passage four should immediately disable Forward.”</td>
+</tr>
+<tr>
+<td>1:00–2:30</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Try advancing past the final passage while watching the button's disabled state.”</td>
+</tr>
+<tr>
+<td>2:30–4:30</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Bound navigation to the first and last index so restored pages stay valid. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>4:30–5:30</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Move to passage two and reload. Return to passage one and check that Back is disabled. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>5:30–6:15</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add a jump-to-first control and save its result. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Try advancing past the final passage while watching the button's disabled state.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../056-weekly-rhythm/lesson.html">Previous lesson</a><a href="../058-palette-archive/lesson.html">Next lesson</a></nav></body></html>

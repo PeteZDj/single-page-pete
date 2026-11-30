@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Particle fountain lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 098 · Particle fountain</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/098-particle-fountain/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/098-particle-fountain/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Animate a live particle system with emission, gravity and cleanup. The build is complete when you can demonstrate this check in the browser. <strong>Start the fountain, raise the emission rate and look for a denser stream. Pause to freeze it.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 10 · Arcade and studio capstones.</strong> Update positions using elapsed seconds and discard particles when their lifetime ends.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Particle fountain — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Particle fountain — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Particle fountain — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Freeze the fountain and trace a single particle’s age, velocity and position.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Particles per second
+ &lt;input id=&quot;rate&quot; max=&quot;100&quot; min=&quot;6&quot; step=&quot;1&quot; type=&quot;range&quot; value=&quot;42&quot;/&gt;
+&lt;/label&gt;
+&lt;button id=&quot;go&quot;&gt;
+ Start / pause
+&lt;/button&gt;
+&lt;canvas aria-label=&quot;Project drawing&quot; height=&quot;320&quot; id=&quot;canvas&quot; width=&quot;600&quot;&gt;
+&lt;/canvas&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Update positions using elapsed seconds and discard particles when their lifetime ends.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// A fractional emission credit carries into the next frame. Dropping it would make a low emission rate depend heavily on frame rate.
+const canvas = $(&quot;canvas&quot;);
+const ctx = canvas.getContext(&quot;2d&quot;);
+let particles = [],
+  last = 0,
+  credit = 0,
+  running = false,
+  frame;
+// Rebuild the visible result from its data so all parts of the display describe the same state.
+function draw(now) {
+  const dt = Math.min((now - last) / 1000, 0.04);
+  last = now;
+  credit += dt * Number($(&quot;rate&quot;).value);
+  while (credit &gt;= 1) {
+    particles.push({
+      x: 300,
+      y: 305,
+      vx: (Math.random() - 0.5) * 180,
+      vy: -230 - Math.random() * 150,
+      age: 0,
+    });
+    credit--;
+  }
+  ctx.fillStyle = &quot;#1f3046&quot;;
+  ctx.fillRect(0, 0, 600, 320);
+  for (const p of particles) {
+    p.age += dt;
+    p.vy += 220 * dt;
+    p.x += p.vx * dt;
+    p.y += p.vy * dt;
+    ctx.fillStyle = p.age &lt; 1 ? &quot;#ffce7c&quot; : &quot;#79c9c2&quot;;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  particles = particles.filter((p) =&gt; p.y &lt; 325 &amp;&amp; p.age &lt; 5);
+  $(&quot;result&quot;).textContent = particles.length + &quot; particles&quot;;
+  frame = requestAnimationFrame(draw);
+}
+$(&quot;go&quot;).onclick = () =&gt; {
+  running = !running;
+  if (running) {
+    last = performance.now();
+    frame = requestAnimationFrame(draw);
+  } else cancelAnimationFrame(frame);
+};
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>A fractional emission credit carries into the next frame. Dropping it would make a low emission rate depend heavily on frame rate.</p>
+<h2>Check your build</h2>
+<p>Start the fountain, raise the emission rate and look for a denser stream. Pause to freeze it.</p>
+<h2>Make it yours</h2>
+<p>Use particle age to fade its color before removal.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Particle fountain</h2>
+<p>Day 098 of <em>Single Page Pete</em> · Arcade and studio capstones</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Particle fountain. Here’s the brief. Animate a live particle system with emission, gravity and cleanup.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“A fractional emission credit carries into the next frame. Dropping it would make a low emission rate depend heavily on frame rate.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Freeze the fountain and trace a single particle’s age, velocity and position.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Update positions using elapsed seconds and discard particles when their lifetime ends. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Start the fountain, raise the emission rate and look for a denser stream. Pause to freeze it. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Use particle age to fade its color before removal. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Freeze the fountain and trace a single particle’s age, velocity and position.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../097-studio-scheduler/lesson.html">Previous lesson</a><a href="../099-brick-rehearsal/lesson.html">Next lesson</a></nav></body></html>

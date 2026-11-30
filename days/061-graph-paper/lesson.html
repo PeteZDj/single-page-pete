@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Graph paper lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 061 · Graph paper</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/061-graph-paper/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/061-graph-paper/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Draw evenly spaced grid lines on a canvas. The build is complete when you can demonstrate this check in the browser. <strong>Double the spacing from 20 to 40 and count half as many columns.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 7 · Drawing with canvas.</strong> A loop advances by the cell width so increasing the step makes fewer lines.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Graph paper — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Graph paper — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Graph paper — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Draw only vertical lines, then add the horizontal pass with the same spacing.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Grid spacing
+ &lt;input id=&quot;gap&quot; max=&quot;80&quot; min=&quot;10&quot; step=&quot;5&quot; type=&quot;range&quot; value=&quot;20&quot;/&gt;
+&lt;/label&gt;
+&lt;canvas aria-label=&quot;Project drawing&quot; height=&quot;320&quot; id=&quot;canvas&quot; width=&quot;600&quot;&gt;
+&lt;/canvas&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>A loop advances by the cell width so increasing the step makes fewer lines.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// Starting a fresh path keeps today&#x27;s grid independent of the previous one. Clearing pixels alone does not reset the path.
+const canvas = $(&quot;canvas&quot;);
+const ctx = canvas.getContext(&quot;2d&quot;);
+
+// Rebuild the visible result from its data so all parts of the display describe the same state.
+function draw() {
+  // Clear the previous picture before drawing the next parameter value.
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  const gap = Number($(&quot;gap&quot;).value);
+  ctx.strokeStyle = &quot;#81a4a4&quot;;
+  ctx.beginPath();
+  for (let x = 0; x &lt;= 600; x += gap) {
+    ctx.moveTo(x, 0);
+    ctx.lineTo(x, 320);
+  }
+  for (let y = 0; y &lt;= 320; y += gap) {
+    ctx.moveTo(0, y);
+    ctx.lineTo(600, y);
+  }
+  ctx.stroke();
+  $(&quot;result&quot;).textContent = gap + &quot; pixels per square&quot;;
+}
+$(&quot;gap&quot;).oninput = draw;
+draw();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>Starting a fresh path keeps today's grid independent of the previous one. Clearing pixels alone does not reset the path.</p>
+<h2>Check your build</h2>
+<p>Double the spacing from 20 to 40 and count half as many columns.</p>
+<h2>Make it yours</h2>
+<p>Use different horizontal and vertical steps.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Graph paper</h2>
+<p>Day 061 of <em>Single Page Pete</em> · Drawing with canvas</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Graph paper. Here’s the brief. Draw evenly spaced grid lines on a canvas.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Starting a fresh path keeps today's grid independent of the previous one. Clearing pixels alone does not reset the path.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Draw only vertical lines, then add the horizontal pass with the same spacing.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“A loop advances by the cell width so increasing the step makes fewer lines. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Double the spacing from 20 to 40 and count half as many columns. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Use different horizontal and vertical steps. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Draw only vertical lines, then add the horizontal pass with the same spacing.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../060-pocket-kanban/lesson.html">Previous lesson</a><a href="../062-rosette-wheel/lesson.html">Next lesson</a></nav></body></html>

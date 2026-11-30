@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brick rehearsal lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 099 · Brick rehearsal</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/099-brick-rehearsal/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/099-brick-rehearsal/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Clear a wall of bricks using a paddle and a moving ball. The build is complete when you can demonstrate this check in the browser. <strong>Start a round and steer with the pointer or arrow keys. Clearing a brick raises the score. Restart restores the wall.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 10 · Arcade and studio capstones.</strong> Resolve each brick hit once, then remove that brick from later collision checks.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Brick rehearsal — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Brick rehearsal — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Brick rehearsal — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Track one ball from its velocity update through a brick hit to the score.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;button id=&quot;go&quot;&gt;
+ Start / restart
+&lt;/button&gt;
+&lt;canvas aria-label=&quot;Project drawing&quot; height=&quot;320&quot; id=&quot;canvas&quot; width=&quot;600&quot;&gt;
+&lt;/canvas&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>Project styling</h3>
+<pre><code>canvas {
+  touch-action: none;
+}</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Resolve each brick hit once, then remove that brick from later collision checks.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// A removed brick remains absent when the next frame checks collisions. Reset builds a new wall for a new round.
+const canvas = $(&quot;canvas&quot;);
+const ctx = canvas.getContext(&quot;2d&quot;);
+let x, y, vx, vy, paddle, bricks, frame, last, active;
+const keys = new Set();
+canvas.tabIndex = 0;
+canvas.onkeydown = (e) =&gt; {
+  if ([&quot;ArrowLeft&quot;, &quot;ArrowRight&quot;].includes(e.key)) {
+    e.preventDefault();
+    keys.add(e.key);
+  }
+};
+canvas.onkeyup = (e) =&gt; keys.delete(e.key);
+canvas.onblur = () =&gt; keys.clear();
+canvas.onpointermove = (e) =&gt; {
+  const r = canvas.getBoundingClientRect();
+  paddle = Math.max(45, Math.min(555, ((e.clientX - r.left) * 600) / r.width));
+};
+// Recreate the initial state together so restarting cannot carry stale values into the next attempt.
+function reset() {
+  cancelAnimationFrame(frame);
+  x = 300;
+  y = 220;
+  vx = 145;
+  vy = -190;
+  paddle = 300;
+  bricks = Array.from({ length: 24 }, (_, i) =&gt; ({
+    x: 8 + (i % 8) * 74,
+    y: 22 + Math.floor(i / 8) * 24,
+    alive: true,
+  }));
+  paint();
+}
+// Paint the current model onto the canvas. Clearing or repainting the background erases the previous frame.
+function paint() {
+  ctx.fillStyle = &quot;#243348&quot;;
+  ctx.fillRect(0, 0, 600, 320);
+  ctx.fillStyle = &quot;#f2a579&quot;;
+  bricks.filter((b) =&gt; b.alive).forEach((b) =&gt; ctx.fillRect(b.x, b.y, 68, 16));
+  ctx.fillStyle = &quot;#8addc6&quot;;
+  ctx.fillRect(paddle - 45, 293, 90, 9);
+  ctx.beginPath();
+  ctx.arc(x, y, 6, 0, Math.PI * 2);
+  ctx.fill();
+}
+// Advance from the last clock reading. Rendering may run at different intervals on different devices.
+function tick(now) {
+  const dt = Math.min(0.025, (now - last) / 1000);
+  last = now;
+  paddle = Math.min(
+    555,
+    Math.max(
+      45,
+      paddle +
+        (Number(keys.has(&quot;ArrowRight&quot;)) - Number(keys.has(&quot;ArrowLeft&quot;))) * 380 * dt,
+    ),
+  );
+  x += vx * dt;
+  y += vy * dt;
+  if ((x &lt; 6 &amp;&amp; vx &lt; 0) || (x &gt; 594 &amp;&amp; vx &gt; 0)) vx = -vx;
+  if (y &lt; 6 &amp;&amp; vy &lt; 0) vy = -vy;
+  if (vy &gt; 0 &amp;&amp; y &gt;= 287 &amp;&amp; y &lt; 300 &amp;&amp; Math.abs(x - paddle) &lt; 48) vy = -Math.abs(vy);
+  const hit = bricks.find(
+    (b) =&gt; b.alive &amp;&amp; x &gt;= b.x - 5 &amp;&amp; x &lt;= b.x + 73 &amp;&amp; y &gt;= b.y - 5 &amp;&amp; y &lt;= b.y + 21,
+  );
+  if (hit) {
+    hit.alive = false;
+    vy = -vy;
+  }
+  const count = bricks.filter((b) =&gt; !b.alive).length;
+  paint();
+  if (y &gt; 328 || count === 24) {
+    $(&quot;result&quot;).textContent =
+      (count === 24 ? &quot;Wall cleared&quot; : &quot;Round over&quot;) + &quot; · &quot; + count + &quot; bricks&quot;;
+    return;
+  }
+  $(&quot;result&quot;).textContent = count + &quot; bricks&quot;;
+  frame = requestAnimationFrame(tick);
+}
+$(&quot;go&quot;).onclick = () =&gt; {
+  reset();
+  canvas.focus();
+  last = performance.now();
+  frame = requestAnimationFrame(tick);
+};
+reset();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>A removed brick remains absent when the next frame checks collisions. Reset builds a new wall for a new round.</p>
+<h2>Check your build</h2>
+<p>Start a round and steer with the pointer or arrow keys. Clearing a brick raises the score. Restart restores the wall.</p>
+<h2>Make it yours</h2>
+<p>Add three lives while preserving the remaining bricks between serves.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Brick rehearsal</h2>
+<p>Day 099 of <em>Single Page Pete</em> · Arcade and studio capstones</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Brick rehearsal. Here’s the brief. Clear a wall of bricks using a paddle and a moving ball.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“A removed brick remains absent when the next frame checks collisions. Reset builds a new wall for a new round.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Track one ball from its velocity update through a brick hit to the score.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Resolve each brick hit once, then remove that brick from later collision checks. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Start a round and steer with the pointer or arrow keys. Clearing a brick raises the score. Restart restores the wall. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add three lives while preserving the remaining bricks between serves. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Track one ball from its velocity update through a brick hit to the score.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../098-particle-fountain/lesson.html">Previous lesson</a><a href="../100-math-bomb/lesson.html">Next lesson</a></nav></body></html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stage plotter lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 096 · Stage plotter</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/096-stage-plotter/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/096-stage-plotter/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Place labeled performers on a stage and read back the layout as text. The build is complete when you can demonstrate this check in the browser. <strong>Place a vocalist near the center. Resize the page and compare the marker with its percentage coordinates.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 10 · Arcade and studio capstones.</strong> Store relative coordinates so the stage plan scales to different screen widths.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Stage plotter — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Stage plotter — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Stage plotter — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Place two performers at different percentages, then narrow the stage.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Performer
+ &lt;input id=&quot;name&quot; type=&quot;text&quot; value=&quot;Vocal&quot;/&gt;
+&lt;/label&gt;
+&lt;button aria-label=&quot;Place performer on stage. Keyboard places at center.&quot; id=&quot;stage&quot;&gt;
+&lt;/button&gt;
+&lt;button id=&quot;undo&quot;&gt;
+ Undo placement
+&lt;/button&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>Project styling</h3>
+<pre><code>#stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2;
+  background: repeating-linear-gradient(
+    90deg,
+    #284644 0 9.6%,
+    #3c5c56 9.6% 10%
+  );
+  overflow: hidden;
+}
+#stage span {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: #fff0c3;
+  color: #233;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.3rem;
+}</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Store relative coordinates so the stage plan scales to different screen widths.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// Coordinates stored as percentages retain their place when the stage changes width. Pixel coordinates would drift.
+const placements = [];
+// Update the visible controls and readout from the current data after each change.
+function render() {
+  $(&quot;stage&quot;).replaceChildren();
+  for (const p of placements) {
+    const marker = document.createElement(&quot;span&quot;);
+    marker.textContent = p.name;
+    marker.style.left = p.x + &quot;%&quot;;
+    marker.style.top = p.y + &quot;%&quot;;
+    $(&quot;stage&quot;).append(marker);
+  }
+  $(&quot;result&quot;).textContent = placements
+    .map((p) =&gt; p.name + &quot; · &quot; + p.x + &quot;%, &quot; + p.y + &quot;%&quot;)
+    .join(&quot;\n&quot;);
+}
+$(&quot;stage&quot;).onclick = (e) =&gt; {
+  const name = $(&quot;name&quot;).value.trim();
+  if (!name) return;
+  const r = $(&quot;stage&quot;).getBoundingClientRect();
+  const x = e.detail ? Math.round((100 * (e.clientX - r.left)) / r.width) : 50;
+  const y = e.detail ? Math.round((100 * (e.clientY - r.top)) / r.height) : 50;
+  placements.push({ name, x, y });
+  render();
+};
+$(&quot;undo&quot;).onclick = () =&gt; {
+  placements.pop();
+  render();
+};
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>Coordinates stored as percentages retain their place when the stage changes width. Pixel coordinates would drift.</p>
+<h2>Check your build</h2>
+<p>Place a vocalist near the center. Resize the page and compare the marker with its percentage coordinates.</p>
+<h2>Make it yours</h2>
+<p>Add a copy-plan button for the coordinate list.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Stage plotter</h2>
+<p>Day 096 of <em>Single Page Pete</em> · Arcade and studio capstones</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Stage plotter. Here’s the brief. Place labeled performers on a stage and read back the layout as text.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Coordinates stored as percentages retain their place when the stage changes width. Pixel coordinates would drift.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Place two performers at different percentages, then narrow the stage.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Store relative coordinates so the stage plan scales to different screen widths. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Place a vocalist near the center. Resize the page and compare the marker with its percentage coordinates. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add a copy-plan button for the coordinate list. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Place two performers at different percentages, then narrow the stage.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../095-eight-step-groove/lesson.html">Previous lesson</a><a href="../097-studio-scheduler/lesson.html">Next lesson</a></nav></body></html>

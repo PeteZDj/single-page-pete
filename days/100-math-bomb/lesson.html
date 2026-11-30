@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Math Bomb lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 100 · Math Bomb</h1>
+<p><a href="index.html">Open the app</a> · <a href="lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Save the skyline by answering falling arithmetic problems before they land. The build is complete when you can demonstrate this check in the browser. <strong>Start, answer a falling sum and check the score. Let three targets land to end the round. Restart and verify score and shields reset.</strong></p>
+<p>This lesson revisits Pete’s earlier <em>Math Bomb</em> prototype with a fresh implementation.</p>
+<h2>Lesson overview</h2>
+<p><strong>Section 10 · Arcade and studio capstones.</strong> Keep input, simulation and rendering separate. A correct answer removes one matching target while an expired target costs one shield.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Math Bomb — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Math Bomb — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Math Bomb — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Catch a sum, let one land, then restart mid-round. Trace each result to a different state transition.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;button id=&quot;go&quot;&gt;
+ Start / restart
+&lt;/button&gt;
+&lt;canvas aria-label=&quot;Project drawing&quot; height=&quot;320&quot; id=&quot;canvas&quot; width=&quot;600&quot;&gt;
+&lt;/canvas&gt;
+&lt;form id=&quot;answerForm&quot;&gt;
+ &lt;label&gt;
+  Answer a falling sum
+  &lt;input id=&quot;answer&quot; inputmode=&quot;numeric&quot; required=&quot;&quot; step=&quot;1&quot; type=&quot;number&quot; value=&quot;&quot;/&gt;
+ &lt;/label&gt;
+ &lt;button&gt;
+  Catch
+ &lt;/button&gt;
+&lt;/form&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+&lt;p aria-live=&quot;polite&quot; id=&quot;questions&quot;&gt;
+&lt;/p&gt;
+</code></pre>
+
+<h3>Project styling</h3>
+<pre><code>canvas {
+  background: #182b43;
+}
+#questions {
+  font-family: monospace;
+}</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Keep input, simulation and rendering separate. A correct answer removes one matching target while an expired target costs one shield.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// The falling card stores both its label and its numeric answer. Remove exactly one matching card per correct submission, even if two sums have the same total.
+const canvas = $(&quot;canvas&quot;);
+const ctx = canvas.getContext(&quot;2d&quot;);
+let targets = [],
+  score = 0,
+  shields = 3,
+  running = false,
+  last = 0,
+  spawnIn = 0,
+  frame;
+// Choose the operands once. Keep their text and numeric result paired for the lifetime of the target.
+function spawn() {
+  const a = 1 + Math.floor(Math.random() * 9),
+    b = 1 + Math.floor(Math.random() * 9);
+  targets.push({
+    label: a + &quot; + &quot; + b,
+    answer: a + b,
+    x: 56 + Math.random() * 488,
+    y: 24,
+  });
+}
+// Derive the readout from the current state. Call this after any action that changes the values it describes.
+function report() {
+  $(&quot;result&quot;).textContent =
+    (running ? &quot;In play&quot; : shields ? &quot;Ready&quot; : &quot;Round over&quot;) +
+    &quot; · Score &quot; +
+    score +
+    &quot; · Shields &quot; +
+    shields;
+  $(&quot;questions&quot;).textContent = targets.length
+    ? &quot;Falling sums · &quot; + targets.map((t) =&gt; t.label).join(&quot; / &quot;)
+    : &quot;Sky clear&quot;;
+}
+// Paint the current model onto the canvas. Clearing or repainting the background erases the previous frame.
+function paint() {
+  ctx.fillStyle = &quot;#192e47&quot;;
+  ctx.fillRect(0, 0, 600, 320);
+  for (let i = 0; i &lt; 38; i++) {
+    ctx.fillStyle = &quot;#99bcca&quot;;
+    ctx.fillRect((i * 83) % 600, (i * 47) % 244, 2, 2);
+  }
+  for (let i = 0; i &lt; 17; i++) {
+    const h = 20 + ((i * 23) % 55);
+    ctx.fillStyle = i % 2 ? &quot;#386073&quot; : &quot;#477682&quot;;
+    ctx.fillRect(i * 36, 320 - h, 32, h);
+    ctx.fillStyle = &quot;#f2ca7b&quot;;
+    ctx.fillRect(i * 36 + 9, 327 - h, 4, 5);
+  }
+  ctx.textAlign = &quot;center&quot;;
+  ctx.font = &quot;bold 19px sans-serif&quot;;
+  for (const t of targets) {
+    ctx.fillStyle = &quot;#ffcd80&quot;;
+    ctx.fillRect(t.x - 33, t.y - 14, 66, 28);
+    ctx.fillStyle = &quot;#1e3546&quot;;
+    ctx.fillText(t.label, t.x, t.y + 6);
+  }
+}
+// Advance from the last clock reading. Rendering may run at different intervals on different devices.
+function tick(now) {
+  const dt = Math.min((now - last) / 1000, 0.05);
+  last = now;
+  spawnIn -= dt;
+  if (spawnIn &lt;= 0) {
+    spawn();
+    spawnIn = Math.max(1.35, 3 - score * 0.06);
+    report();
+  }
+  for (const t of targets) t.y += (25 + Math.min(score, 30)) * dt;
+  const safe = targets.filter((t) =&gt; t.y &lt; 254);
+  if (safe.length !== targets.length) {
+    shields = Math.max(0, shields - (targets.length - safe.length));
+    targets = safe;
+    running = shields &gt; 0;
+    report();
+  }
+  paint();
+  if (running) frame = requestAnimationFrame(tick);
+}
+$(&quot;answerForm&quot;).onsubmit = (e) =&gt; {
+  e.preventDefault();
+  if (!running) return;
+  const input = $(&quot;answer&quot;);
+  const hit = targets.findIndex((t) =&gt; t.answer === input.valueAsNumber);
+  if (hit &gt;= 0) {
+    targets.splice(hit, 1);
+    score++;
+    report();
+    paint();
+  } else
+    $(&quot;result&quot;).textContent =
+      &quot;Try another sum · Score &quot; + score + &quot; · Shields &quot; + shields;
+  input.value = &quot;&quot;;
+  input.focus();
+};
+$(&quot;go&quot;).onclick = () =&gt; {
+  cancelAnimationFrame(frame);
+  targets = [];
+  score = 0;
+  shields = 3;
+  spawnIn = 0;
+  running = true;
+  last = performance.now();
+  $(&quot;answer&quot;).value = &quot;&quot;;
+  $(&quot;answer&quot;).focus();
+  report();
+  frame = requestAnimationFrame(tick);
+};
+paint();
+report();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>The falling card stores both its label and its numeric answer. Remove exactly one matching card per correct submission, even if two sums have the same total.</p>
+<h2>Check your build</h2>
+<p>Start, answer a falling sum and check the score. Let three targets land to end the round. Restart and verify score and shields reset.</p>
+<h2>Make it yours</h2>
+<p>Add a practice mode that slows the fall while preserving the scoring rules.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Math Bomb</h2>
+<p>Day 100 of <em>Single Page Pete</em> · Arcade and studio capstones</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Math Bomb. Here’s the brief. Save the skyline by answering falling arithmetic problems before they land.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“The falling card stores both its label and its numeric answer. Remove exactly one matching card per correct submission, even if two sums have the same total.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Catch a sum, let one land, then restart mid-round. Trace each result to a different state transition.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Keep input, simulation and rendering separate. A correct answer removes one matching target while an expired target costs one shield. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Start, answer a falling sum and check the score. Let three targets land to end the round. Restart and verify score and shields reset. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add a practice mode that slows the fall while preserving the scoring rules. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Catch a sum, let one land, then restart mid-round. Trace each result to a different state transition.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../099-brick-rehearsal/lesson.html">Previous lesson</a><a href="../../index.html">Course library</a></nav></body></html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fractal orchard lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 067 · Fractal orchard</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/067-fractal-orchard/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/067-fractal-orchard/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Draw a tree by recursively splitting branches. The build is complete when you can demonstrate this check in the browser. <strong>Compare depth 1 with depth 3. Count one segment versus seven.</strong></p>
+<p>This lesson revisits Pete’s earlier <em>Growing Tree</em> prototype with a fresh implementation.</p>
+<h2>Lesson overview</h2>
+<p><strong>Section 7 · Drawing with canvas.</strong> Each recursive call shortens the branch and reduces the remaining depth until it reaches zero.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Fractal orchard — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Fractal orchard — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Fractal orchard — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Draw depth one before expanding to two children per branch.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Depth
+ &lt;input id=&quot;depth&quot; max=&quot;9&quot; min=&quot;1&quot; step=&quot;1&quot; type=&quot;range&quot; value=&quot;6&quot;/&gt;
+&lt;/label&gt;
+&lt;canvas aria-label=&quot;Project drawing&quot; height=&quot;320&quot; id=&quot;canvas&quot; width=&quot;600&quot;&gt;
+&lt;/canvas&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Each recursive call shortens the branch and reduces the remaining depth until it reaches zero.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// The depth check must happen before growing either child. Every extra level can roughly double the amount of work.
+const canvas = $(&quot;canvas&quot;);
+const ctx = canvas.getContext(&quot;2d&quot;);
+
+// Rebuild the visible result from its data so all parts of the display describe the same state.
+function draw() {
+  // Clear the previous picture before drawing the next parameter value.
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  // The stopping depth limits the number of branches and bounds the recursion.
+  function branch(x, y, length, angle, depth) {
+    if (depth === 0) return;
+    const endX = x + length * Math.cos(angle);
+    const endY = y + length * Math.sin(angle);
+    ctx.lineWidth = depth;
+    ctx.strokeStyle = depth &gt; 2 ? &quot;#654d39&quot; : &quot;#418253&quot;;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(endX, endY);
+    ctx.stroke();
+    branch(endX, endY, length * 0.71, angle - 0.47, depth - 1);
+    branch(endX, endY, length * 0.71, angle + 0.47, depth - 1);
+  }
+  const depth = Number($(&quot;depth&quot;).value);
+  branch(300, 310, 87, -Math.PI / 2, depth);
+  $(&quot;result&quot;).textContent = 2 ** depth - 1 + &quot; segments&quot;;
+}
+$(&quot;depth&quot;).oninput = draw;
+draw();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>The depth check must happen before growing either child. Every extra level can roughly double the amount of work.</p>
+<h2>Check your build</h2>
+<p>Compare depth 1 with depth 3. Count one segment versus seven.</p>
+<h2>Make it yours</h2>
+<p>Make the left and right branch angles different.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Fractal orchard</h2>
+<p>Day 067 of <em>Single Page Pete</em> · Drawing with canvas</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Fractal orchard. Here’s the brief. Draw a tree by recursively splitting branches.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“The depth check must happen before growing either child. Every extra level can roughly double the amount of work.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Draw depth one before expanding to two children per branch.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Each recursive call shortens the branch and reduces the remaining depth until it reaches zero. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Compare depth 1 with depth 3. Count one segment versus seven. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Make the left and right branch angles different. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Draw depth one before expanding to two children per branch.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../066-terrain-seed/lesson.html">Previous lesson</a><a href="../068-paper-ball-arc/lesson.html">Next lesson</a></nav></body></html>

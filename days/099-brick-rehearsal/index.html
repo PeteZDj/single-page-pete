@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Brick rehearsal · Single Page Pete</title>
+    <style>
+      /* Start with a readable page. Most exercises work at phone and desktop sizes. */
+      :root {
+        --ink: #1f3034;
+        --paper: #fffdf5;
+        --accent: #914837;
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 0 max(16px, 4vw) 3rem;
+        color: var(--ink);
+        background: #eeeede;
+        font:
+          1.05rem/1.55 "Segoe UI",
+          sans-serif;
+      }
+      nav,
+      main {
+        max-width: 820px;
+        margin: auto;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: 4rem;
+        font-size: 0.94rem;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+      main {
+        background: var(--paper);
+        border: 1px solid #c8cdbe;
+        border-radius: 1rem;
+        overflow: hidden;
+      }
+      main > header {
+        padding: clamp(1.25rem, 4vw, 3rem);
+        border-top: 8px solid var(--accent);
+        border-bottom: 1px solid #ccd1c3;
+      }
+      header small {
+        color: var(--accent);
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.1;
+        text-wrap: balance;
+      }
+      h1 {
+        font:
+          bold clamp(2rem, 6vw, 4.1rem) / 1.02 Georgia,
+          serif;
+        margin: 0.55rem 0 0.7rem;
+        letter-spacing: -0.045em;
+      }
+      header p {
+        margin: 0;
+        max-width: 60ch;
+      }
+      .lesson {
+        padding: clamp(1.25rem, 4vw, 3rem);
+      }
+      label,
+      summary {
+        font-weight: 600;
+      }
+      label {
+        display: block;
+        margin: 0.55rem 0;
+      }
+      input:not([type="checkbox"]),
+      textarea,
+      select {
+        display: block;
+        width: min(100%, 32rem);
+        font: inherit;
+        accent-color: var(--accent);
+      }
+      input:not([type="range"]):not([type="checkbox"]),
+      textarea,
+      select {
+        border: 1px solid #aeb7ac;
+        border-radius: 0.4rem;
+        padding: 0.55rem;
+        background: white;
+        color: #233;
+      }
+      input[type="color"] {
+        height: 3.5rem;
+      }
+      input[type="checkbox"]:not(label input) + label {
+        display: inline;
+      }
+      button {
+        background: var(--ink);
+        color: var(--paper);
+        font-weight: 600;
+        line-height: 1.3;
+        font-family: inherit;
+        font-size: 1rem;
+        padding: 0.7rem 1rem;
+        margin: 0.3rem 0.25rem 0.3rem 0;
+        border: 0;
+        border-radius: 0.4rem;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.55;
+      }
+      button[aria-pressed="true"] {
+        background: #f6c362;
+        color: #253931;
+      }
+      :focus-visible {
+        outline: 3px solid #218076;
+        outline-offset: 2px;
+      }
+      output {
+        display: block;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        margin-top: 1rem;
+        font-weight: 650;
+      }
+      output:not(:empty),
+      .sample {
+        border-left: 4px solid var(--accent);
+        padding: 0.8rem 1rem;
+        background: #edf0df;
+        color: #233b38;
+      }
+      .art {
+        aspect-ratio: 2;
+        margin: 1rem auto;
+        overflow: hidden;
+      }
+      canvas {
+        width: 100%;
+        display: block;
+        margin: 1rem 0;
+        background: #f4eedc;
+        border-radius: 0.5rem;
+      }
+      .grid,
+      .controls {
+        display: grid;
+        gap: 0.75rem;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+      }
+      .grid {
+        margin-top: 1rem;
+      }
+      .grid button {
+        margin: 0;
+      }
+      progress {
+        display: block;
+        width: 100%;
+        height: 1.5rem;
+        accent-color: var(--accent);
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 0.6rem;
+        border-bottom: 1px solid #bac4b7;
+      }
+      details {
+        border-bottom: 1px solid #b7bfaf;
+        padding: 1rem 0;
+      }
+      summary {
+        cursor: pointer;
+      }
+      .lead {
+        font:
+          italic 1.75rem Georgia,
+          serif;
+      }
+      .lesson > :first-child {
+        margin-top: 0;
+      }
+
+      /* Resolve each brick hit once, then remove that brick from later collision checks. */
+      canvas {
+        touch-action: none;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Course">
+      <a href="../../index.html">Single Page Pete</a
+      ><a href="lesson.html">Lesson notes</a>
+    </nav>
+    <!-- Course navigation ends here. The project heading describes the page visitors are using. -->
+    <main>
+      <header>
+        <small>DAY 099 · ARCADE AND STUDIO CAPSTONES</small>
+        <h1>Brick rehearsal</h1>
+        <p>Clear a wall of bricks using a paddle and a moving ball.</p>
+      </header>
+      <!-- Track one ball from its velocity update through a brick hit to the score. -->
+      <div class="lesson">
+        <button id="go">Start / restart</button
+        ><canvas
+          id="canvas"
+          width="600"
+          height="320"
+          aria-label="Project drawing"
+        ></canvas
+        ><output id="result" aria-live="polite"></output>
+      </div>
+    </main>
+    <script>
+      // Read controls by their stable HTML IDs after the page has been parsed.
+      const $ = (id) => document.getElementById(id);
+
+      // Resolve each brick hit once, then remove that brick from later collision checks.
+      // A removed brick remains absent when the next frame checks collisions. Reset builds a new wall for a new round.
+      const canvas = $("canvas");
+      const ctx = canvas.getContext("2d");
+      let x, y, vx, vy, paddle, bricks, frame, last, active;
+      const keys = new Set();
+      canvas.tabIndex = 0;
+      canvas.onkeydown = (e) => {
+        if (["ArrowLeft", "ArrowRight"].includes(e.key)) {
+          e.preventDefault();
+          keys.add(e.key);
+        }
+      };
+      canvas.onkeyup = (e) => keys.delete(e.key);
+      canvas.onblur = () => keys.clear();
+      canvas.onpointermove = (e) => {
+        const r = canvas.getBoundingClientRect();
+        paddle = Math.max(
+          45,
+          Math.min(555, ((e.clientX - r.left) * 600) / r.width),
+        );
+      };
+      // Recreate the initial state together so restarting cannot carry stale values into the next attempt.
+      function reset() {
+        cancelAnimationFrame(frame);
+        x = 300;
+        y = 220;
+        vx = 145;
+        vy = -190;
+        paddle = 300;
+        bricks = Array.from({ length: 24 }, (_, i) => ({
+          x: 8 + (i % 8) * 74,
+          y: 22 + Math.floor(i / 8) * 24,
+          alive: true,
+        }));
+        paint();
+      }
+      // Paint the current model onto the canvas. Clearing or repainting the background erases the previous frame.
+      function paint() {
+        ctx.fillStyle = "#243348";
+        ctx.fillRect(0, 0, 600, 320);
+        ctx.fillStyle = "#f2a579";
+        bricks
+          .filter((b) => b.alive)
+          .forEach((b) => ctx.fillRect(b.x, b.y, 68, 16));
+        ctx.fillStyle = "#8addc6";
+        ctx.fillRect(paddle - 45, 293, 90, 9);
+        ctx.beginPath();
+        ctx.arc(x, y, 6, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      // Advance from the last clock reading. Rendering may run at different intervals on different devices.
+      function tick(now) {
+        const dt = Math.min(0.025, (now - last) / 1000);
+        last = now;
+        paddle = Math.min(
+          555,
+          Math.max(
+            45,
+            paddle +
+              (Number(keys.has("ArrowRight")) - Number(keys.has("ArrowLeft"))) *
+                380 *
+                dt,
+          ),
+        );
+        x += vx * dt;
+        y += vy * dt;
+        if ((x < 6 && vx < 0) || (x > 594 && vx > 0)) vx = -vx;
+        if (y < 6 && vy < 0) vy = -vy;
+        if (vy > 0 && y >= 287 && y < 300 && Math.abs(x - paddle) < 48)
+          vy = -Math.abs(vy);
+        const hit = bricks.find(
+          (b) =>
+            b.alive &&
+            x >= b.x - 5 &&
+            x <= b.x + 73 &&
+            y >= b.y - 5 &&
+            y <= b.y + 21,
+        );
+        if (hit) {
+          hit.alive = false;
+          vy = -vy;
+        }
+        const count = bricks.filter((b) => !b.alive).length;
+        paint();
+        if (y > 328 || count === 24) {
+          $("result").textContent =
+            (count === 24 ? "Wall cleared" : "Round over") +
+            " · " +
+            count +
+            " bricks";
+          return;
+        }
+        $("result").textContent = count + " bricks";
+        frame = requestAnimationFrame(tick);
+      }
+      $("go").onclick = () => {
+        reset();
+        canvas.focus();
+        last = performance.now();
+        frame = requestAnimationFrame(tick);
+      };
+      reset();
+    </script>
+  </body>
+</html>

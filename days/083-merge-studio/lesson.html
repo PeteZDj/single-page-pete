@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Merge studio lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 083 · Merge studio</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/083-merge-studio/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/083-merge-studio/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Split a sequence and show how sorted halves combine. The build is complete when you can demonstrate this check in the browser. <strong>Try 8,3,6,1 and locate the two short merges that precede the final merge.</strong></p>
+<p>This lesson revisits Pete’s earlier <em>Merge Sort Visualization</em> prototype with a fresh implementation.</p>
+<h2>Lesson overview</h2>
+<p><strong>Section 9 · Algorithms you can see.</strong> Merging compares the front values of two already-sorted halves.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Merge studio — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Merge studio — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Merge studio — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Highlight the front value of both sorted halves before copying the smaller one.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;div class=&quot;controls&quot;&gt;
+ &lt;label&gt;
+  Values
+  &lt;input id=&quot;values&quot; type=&quot;text&quot; value=&quot;8,3,6,1&quot;/&gt;
+ &lt;/label&gt;
+&lt;/div&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Merging compares the front values of two already-sorted halves.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// When the two candidates tie, taking the left one preserves their earlier ordering. Finish by draining the surviving half.
+// Read fresh input values whenever the user edits a control. The first call also sets up the initial preview.
+function update() {
+  const tokens = $(&quot;values&quot;).value.split(&quot;,&quot;);
+  const values = tokens.map(Number);
+  if (
+    values.length &gt; 32 ||
+    tokens.some((s) =&gt; !s.trim()) ||
+    !values.every(Number.isFinite)
+  ) {
+    $(&quot;result&quot;).textContent = &quot;Use 1–32 numbers.&quot;;
+    return;
+  }
+  const log = [];
+  // Each half is sorted before the merge compares its front candidate with the other half.
+  function sort(group) {
+    if (group.length &lt; 2) return group;
+    const mid = Math.floor(group.length / 2);
+    const a = sort(group.slice(0, mid)),
+      b = sort(group.slice(mid));
+    const merged = [];
+    let i = 0,
+      j = 0;
+    while (i &lt; a.length || j &lt; b.length) {
+      if (j === b.length || (i &lt; a.length &amp;&amp; a[i] &lt;= b[j])) merged.push(a[i++]);
+      else merged.push(b[j++]);
+    }
+    log.push(a.join(&quot; &quot;) + &quot; | &quot; + b.join(&quot; &quot;) + &quot; → &quot; + merged.join(&quot; &quot;));
+    return merged;
+  }
+  const sorted = sort(values);
+  $(&quot;result&quot;).textContent = log.join(&quot;\n&quot;) + &quot;\nSorted · &quot; + sorted.join(&quot; &quot;);
+}
+
+// The same calculation runs on first paint and after every edit.
+$(&quot;values&quot;).addEventListener(&quot;input&quot;, update);
+update();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>When the two candidates tie, taking the left one preserves their earlier ordering. Finish by draining the surviving half.</p>
+<h2>Check your build</h2>
+<p>Try 8,3,6,1 and locate the two short merges that precede the final merge.</p>
+<h2>Make it yours</h2>
+<p>Count how often both halves still have a candidate.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Merge studio</h2>
+<p>Day 083 of <em>Single Page Pete</em> · Algorithms you can see</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Merge studio. Here’s the brief. Split a sequence and show how sorted halves combine.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“When the two candidates tie, taking the left one preserves their earlier ordering. Finish by draining the surviving half.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Highlight the front value of both sorted halves before copying the smaller one.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Merging compares the front values of two already-sorted halves. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Try 8,3,6,1 and locate the two short merges that precede the final merge. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Count how often both halves still have a candidate. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Highlight the front value of both sorted halves before copying the smaller one.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../082-insertion-bench/lesson.html">Previous lesson</a><a href="../084-run-length-press/lesson.html">Next lesson</a></nav></body></html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The chai card · Single Page Pete</title>
+    <style>
+      :root {
+        --accent: #a14537;
+        --ink: #273b3a;
+      }
+      body {
+        max-width: 48rem;
+        margin: 2rem auto;
+        padding: 0 1.25rem;
+        background: #fffaf0;
+        color: var(--ink);
+        font:
+          1.15rem/1.6 Georgia,
+          serif;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        font: 1rem system-ui;
+      }
+      a {
+        color: #185d57;
+      }
+      header {
+        border-bottom: 2px solid var(--accent);
+        margin: 2.5rem 0 1.5rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 7vw, 4rem);
+        line-height: 1.05;
+        margin: 0.5rem 0;
+      }
+      header small {
+        font: 600 0.9rem system-ui;
+      }
+      section {
+        padding-block: 1rem;
+      }
+      table {
+        width: 100%;
+        text-align: left;
+      }
+      details {
+        padding: 0.7rem;
+      }
+      summary {
+        cursor: pointer;
+      }
+      /* An ordered list carries sequence even when a browser reads the page aloud. */
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Course">
+      <a href="../../index.html">Single Page Pete</a
+      ><a href="lesson.html">Lesson notes</a>
+    </nav>
+    <!-- Course navigation ends here. The project heading describes the page visitors are using. -->
+    <main>
+      <header>
+        <small>DAY 002 · YOUR FIRST PAGES</small>
+        <h1>The chai card</h1>
+        <p>Publish a recipe someone can follow at the stove.</p>
+      </header>
+      <!-- Write the ingredients as a shopping list before numbering the method. -->
+      <!-- A reader can reorder the ingredients on a shopping trip. Reordering the method changes the recipe, which is why the two lists use different elements. -->
+      <div class="lesson">
+        <h2>Ginger chai for two</h2>
+        <ul>
+          <li>1 cup water</li>
+          <li>1 cup milk</li>
+          <li>2 teaspoons black tea</li>
+          <li>A slice of ginger</li>
+        </ul>
+        <h2>Method</h2>
+        <ol>
+          <li>Simmer ginger in water for two minutes.</li>
+          <li>Add milk and tea. Bring back to a simmer.</li>
+          <li>Strain into two cups.</li>
+        </ol>
+      </div>
+    </main>
+  </body>
+</html>

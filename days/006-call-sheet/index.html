@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Call sheet · Single Page Pete</title>
+    <style>
+      :root {
+        --accent: #a14537;
+        --ink: #273b3a;
+      }
+      body {
+        max-width: 48rem;
+        margin: 2rem auto;
+        padding: 0 1.25rem;
+        background: #fffaf0;
+        color: var(--ink);
+        font:
+          1.15rem/1.6 Georgia,
+          serif;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        font: 1rem system-ui;
+      }
+      a {
+        color: #185d57;
+      }
+      header {
+        border-bottom: 2px solid var(--accent);
+        margin: 2.5rem 0 1.5rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 7vw, 4rem);
+        line-height: 1.05;
+        margin: 0.5rem 0;
+      }
+      header small {
+        font: 600 0.9rem system-ui;
+      }
+      section {
+        padding-block: 1rem;
+      }
+      table {
+        width: 100%;
+        text-align: left;
+      }
+      details {
+        padding: 0.7rem;
+      }
+      summary {
+        cursor: pointer;
+      }
+      /* A description list pairs each term with its explanation or value. */
+      dt {
+        font-weight: 750;
+      }
+      dd {
+        margin: 0.2rem 0 1.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Course">
+      <a href="../../index.html">Single Page Pete</a
+      ><a href="lesson.html">Lesson notes</a>
+    </nav>
+    <!-- Course navigation ends here. The project heading describes the page visitors are using. -->
+    <main>
+      <header>
+        <small>DAY 006 · YOUR FIRST PAGES</small>
+        <h1>Call sheet</h1>
+        <p>Group a film crew’s morning into scannable label and value pairs.</p>
+      </header>
+      <!-- Make a term for Crew call and put the time in its following dd element. -->
+      <!-- Crew call names a piece of information. The following time supplies its value. A heading for every term would make this tiny document noisy to navigate. -->
+      <div class="lesson">
+        <h2>Scene 04 · Exterior</h2>
+        <dl>
+          <dt>Crew call</dt>
+          <dd>06:15</dd>
+          <dt>Meeting point</dt>
+          <dd>East gate</dd>
+          <dt>First shot</dt>
+          <dd>Sunrise wide</dd>
+        </dl>
+      </div>
+    </main>
+  </body>
+</html>

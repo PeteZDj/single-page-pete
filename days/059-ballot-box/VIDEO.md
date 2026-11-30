@@ -1,0 +1,21 @@
+# Recording script · Ballot box
+
+Day 059 of *Single Page Pete* · Saving in the browser
+
+**Recording setup.** Open the finished app and a fresh `index.html` side by side. Zoom the editor so viewers can read the code. Use the [walkthrough](README.md) for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.
+
+| Time | Picture and action | Spoken track |
+| --- | --- | --- |
+| 0:00–0:25 | Show the finished app. Demonstrate the result before opening the editor. | “Today we’re building Ballot box. Here’s the brief. Count votes and show each option’s share.” |
+| 0:25–1:00 | Highlight the lesson area. Switch to the empty file and add the main heading. | “The empty ballot has a total of zero. Handle it before division so the first screen displays a sensible share.” |
+| 1:00–2:30 | Build the project markup from the walkthrough. Refresh once before styling it. | “Run a three-vote election and explain why rounded shares can lose precision.” |
+| 2:30–4:30 | Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser. | “Derive percentages from stored counts whenever the vote total changes. Let’s test that prediction in the preview.” |
+| 4:30–5:30 | Perform the acceptance check slowly. Leave the result on screen while explaining it. | “Try this with me. Vote twice for Keys and once for Bass. Look for 67% and 33% after reloading. What in our source explains that result?” |
+| 5:30–6:15 | Put the extension on screen and give viewers a moment to predict the outcome. | “Here’s your version to build. Show the raw total vote count above the shares. Pause here, make your change, and run the original check once more.” |
+
+## Instructor notes
+
+- **Teaching move.** Run a three-vote election and explain why rounded shares can lose precision.
+- **Pause point.** Ask the viewer to describe the consequence of the next edit in plain English before you refresh.
+- **Evidence for the edit.** Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the [tutorial](README.md#screenshots) for pickups.
+- **Chapter cut.** Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.

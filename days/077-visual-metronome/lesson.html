@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visual metronome lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 077 · Visual metronome</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/077-visual-metronome/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/077-visual-metronome/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Show and sound four beats at the chosen tempo. The build is complete when you can demonstrate this check in the browser. <strong>Start at 60 BPM and count four pulses. Stop and check that the beat stays still.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 8 · Time, motion and sound.</strong> A single running interval must be cleared before starting a replacement tempo.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Visual metronome — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Visual metronome — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Visual metronome — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Count aloud over the high first beat and the three lower beats.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;label&gt;
+ Tempo in BPM
+ &lt;input id=&quot;bpm&quot; max=&quot;180&quot; min=&quot;40&quot; step=&quot;1&quot; type=&quot;range&quot; value=&quot;80&quot;/&gt;
+&lt;/label&gt;
+&lt;button id=&quot;go&quot;&gt;
+ Start / stop
+&lt;/button&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>A single running interval must be cleared before starting a replacement tempo.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// An accented first beat makes the measure audible. The other three beats can share one lower pitch.
+let audio;
+// Route the oscillator through a gain node so its volume can fade before the oscillator stops.
+function tone(frequency, duration = 0.18, shape = &quot;sine&quot;) {
+  // Create audio only after a user gesture, then fade each note to silence.
+  audio ??= new AudioContext();
+  void audio.resume();
+  const osc = audio.createOscillator();
+  const gain = audio.createGain();
+  const now = audio.currentTime;
+  osc.type = shape;
+  osc.frequency.value = frequency;
+  gain.gain.setValueAtTime(0.14, now);
+  gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+  osc.connect(gain).connect(audio.destination);
+  osc.start(now);
+  osc.stop(now + duration);
+}
+let timer = null;
+let beat = 0;
+// Schedule sound and display updates for the same beat so the visual and audible cues agree.
+function pulse() {
+  beat = (beat % 4) + 1;
+  tone(beat === 1 ? 660 : 440, 0.08);
+  $(&quot;result&quot;).textContent = &quot;Beat &quot; + beat + &quot; · &quot; + $(&quot;bpm&quot;).value + &quot; BPM&quot;;
+}
+function start() {
+  clearInterval(timer);
+  beat = 0;
+  pulse();
+  timer = setInterval(pulse, 60000 / Number($(&quot;bpm&quot;).value));
+}
+$(&quot;go&quot;).onclick = () =&gt; {
+  if (timer === null) start();
+  else {
+    clearInterval(timer);
+    timer = null;
+    $(&quot;result&quot;).textContent = &quot;Stopped&quot;;
+  }
+};
+$(&quot;bpm&quot;).oninput = () =&gt; {
+  if (timer !== null) start();
+  else $(&quot;result&quot;).textContent = $(&quot;bpm&quot;).value + &quot; BPM&quot;;
+};
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>An accented first beat makes the measure audible. The other three beats can share one lower pitch.</p>
+<h2>Check your build</h2>
+<p>Start at 60 BPM and count four pulses. Stop and check that the beat stays still.</p>
+<h2>Make it yours</h2>
+<p>Add a three-beat measure option.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Visual metronome</h2>
+<p>Day 077 of <em>Single Page Pete</em> · Time, motion and sound</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Visual metronome. Here’s the brief. Show and sound four beats at the chosen tempo.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“An accented first beat makes the measure audible. The other three beats can share one lower pitch.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Count aloud over the high first beat and the three lower beats.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“A single running interval must be cleared before starting a replacement tempo. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Start at 60 BPM and count four pulses. Stop and check that the beat stays still. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Add a three-beat measure option. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Count aloud over the high first beat and the three lower beats.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../076-pocket-piano/lesson.html">Previous lesson</a><a href="../078-echo-pads/lesson.html">Next lesson</a></nav></body></html>

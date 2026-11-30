@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Water tally lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 053 · Water tally</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/053-water-tally/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/053-water-tally/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Record glasses against a daily goal. The build is complete when you can demonstrate this check in the browser. <strong>Add two glasses, reload, then start a new tally. Expect two followed by zero.</strong></p>
+<p>This lesson revisits Pete’s earlier <em>Water Tracker</em> prototype with a fresh implementation.</p>
+<h2>Lesson overview</h2>
+<p><strong>Section 6 · Saving in the browser.</strong> A progress element gives the stored count a visual denominator.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Water tally — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Water tally — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Water tally — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Raise the tally past eight. Compare the capped bar with the numeric total.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;button id=&quot;go&quot;&gt;
+ Add a glass
+&lt;/button&gt;
+&lt;button id=&quot;reset&quot;&gt;
+ Start new tally
+&lt;/button&gt;
+&lt;progress id=&quot;gauge&quot; max=&quot;8&quot;&gt;
+&lt;/progress&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+&lt;small id=&quot;storageNote&quot; role=&quot;status&quot;&gt;
+&lt;/small&gt;
+</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>A progress element gives the stored count a visual denominator.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// The progress bar is bounded by its goal, while the number can grow past it. Both are derived from one tally.
+const storageKey = &quot;spp-water-tally&quot;;
+let state = 0;
+// Only restore records that still match this lesson’s data shape.
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (Number.isInteger(saved) &amp;&amp; saved &gt;= 0) state = saved;
+} catch {
+  $(&quot;storageNote&quot;).textContent = &quot;Starting with a fresh session.&quot;;
+}
+// Writes may fail when browser storage is unavailable. Keep the current in-memory session usable.
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+  } catch {
+    $(&quot;storageNote&quot;).textContent = &quot;Changes last for this session only.&quot;;
+  }
+}
+
+// Update the visible controls and readout from the current data after each change.
+function render() {
+  $(&quot;gauge&quot;).value = state;
+  $(&quot;result&quot;).textContent = state + &quot; glasses · goal 8&quot;;
+}
+$(&quot;go&quot;).onclick = () =&gt; {
+  state++;
+  save();
+  render();
+};
+$(&quot;reset&quot;).onclick = () =&gt; {
+  state = 0;
+  save();
+  render();
+};
+render();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>The progress bar is bounded by its goal, while the number can grow past it. Both are derived from one tally.</p>
+<h2>Check your build</h2>
+<p>Add two glasses, reload, then start a new tally. Expect two followed by zero.</p>
+<h2>Make it yours</h2>
+<p>Make the daily goal editable.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Water tally</h2>
+<p>Day 053 of <em>Single Page Pete</em> · Saving in the browser</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Water tally. Here’s the brief. Record glasses against a daily goal.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“The progress bar is bounded by its goal, while the number can grow past it. Both are derived from one tally.”</td>
+</tr>
+<tr>
+<td>1:00–2:30</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Raise the tally past eight. Compare the capped bar with the numeric total.”</td>
+</tr>
+<tr>
+<td>2:30–4:30</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“A progress element gives the stored count a visual denominator. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>4:30–5:30</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Add two glasses, reload, then start a new tally. Expect two followed by zero. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>5:30–6:15</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Make the daily goal editable. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Raise the tally past eight. Compare the capped bar with the numeric total.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../052-theme-cabinet/lesson.html">Previous lesson</a><a href="../054-packing-board/lesson.html">Next lesson</a></nav></body></html>

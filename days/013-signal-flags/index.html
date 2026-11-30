@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Signal flags · Single Page Pete</title>
+    <style>
+      /* Start with a readable page. Most exercises work at phone and desktop sizes. */
+      :root {
+        --ink: #1f3034;
+        --paper: #fffdf5;
+        --accent: #2e7360;
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 0 max(16px, 4vw) 3rem;
+        color: var(--ink);
+        background: #eeeede;
+        font:
+          1.05rem/1.55 "Segoe UI",
+          sans-serif;
+      }
+      nav,
+      main {
+        max-width: 820px;
+        margin: auto;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: 4rem;
+        font-size: 0.94rem;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+      main {
+        background: var(--paper);
+        border: 1px solid #c8cdbe;
+        border-radius: 1rem;
+        overflow: hidden;
+      }
+      main > header {
+        padding: clamp(1.25rem, 4vw, 3rem);
+        border-top: 8px solid var(--accent);
+        border-bottom: 1px solid #ccd1c3;
+      }
+      header small {
+        color: var(--accent);
+        font-weight: 700;
+      }
+      h1,
+      h2,
+      h3 {
+        line-height: 1.1;
+        text-wrap: balance;
+      }
+      h1 {
+        font:
+          bold clamp(2rem, 6vw, 4.1rem) / 1.02 Georgia,
+          serif;
+        margin: 0.55rem 0 0.7rem;
+        letter-spacing: -0.045em;
+      }
+      header p {
+        margin: 0;
+        max-width: 60ch;
+      }
+      .lesson {
+        padding: clamp(1.25rem, 4vw, 3rem);
+      }
+      label,
+      summary {
+        font-weight: 600;
+      }
+      label {
+        display: block;
+        margin: 0.55rem 0;
+      }
+      input:not([type="checkbox"]),
+      textarea,
+      select {
+        display: block;
+        width: min(100%, 32rem);
+        font: inherit;
+        accent-color: var(--accent);
+      }
+      input:not([type="range"]):not([type="checkbox"]),
+      textarea,
+      select {
+        border: 1px solid #aeb7ac;
+        border-radius: 0.4rem;
+        padding: 0.55rem;
+        background: white;
+        color: #233;
+      }
+      input[type="color"] {
+        height: 3.5rem;
+      }
+      input[type="checkbox"]:not(label input) + label {
+        display: inline;
+      }
+      button {
+        background: var(--ink);
+        color: var(--paper);
+        font-weight: 600;
+        line-height: 1.3;
+        font-family: inherit;
+        font-size: 1rem;
+        padding: 0.7rem 1rem;
+        margin: 0.3rem 0.25rem 0.3rem 0;
+        border: 0;
+        border-radius: 0.4rem;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.55;
+      }
+      button[aria-pressed="true"] {
+        background: #f6c362;
+        color: #253931;
+      }
+      :focus-visible {
+        outline: 3px solid #218076;
+        outline-offset: 2px;
+      }
+      output {
+        display: block;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        margin-top: 1rem;
+        font-weight: 650;
+      }
+      output:not(:empty),
+      .sample {
+        border-left: 4px solid var(--accent);
+        padding: 0.8rem 1rem;
+        background: #edf0df;
+        color: #233b38;
+      }
+      .art {
+        aspect-ratio: 2;
+        margin: 1rem auto;
+        overflow: hidden;
+      }
+      canvas {
+        width: 100%;
+        display: block;
+        margin: 1rem 0;
+        background: #f4eedc;
+        border-radius: 0.5rem;
+      }
+      .grid,
+      .controls {
+        display: grid;
+        gap: 0.75rem;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+      }
+      .grid {
+        margin-top: 1rem;
+      }
+      .grid button {
+        margin: 0;
+      }
+      progress {
+        display: block;
+        width: 100%;
+        height: 1.5rem;
+        accent-color: var(--accent);
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 0.6rem;
+        border-bottom: 1px solid #bac4b7;
+      }
+      details {
+        border-bottom: 1px solid #b7bfaf;
+        padding: 1rem 0;
+      }
+      summary {
+        cursor: pointer;
+      }
+      .lead {
+        font:
+          italic 1.75rem Georgia,
+          serif;
+      }
+      .lesson > :first-child {
+        margin-top: 0;
+      }
+
+      /* Two stops at the same location produce a hard edge. */
+      .signal-flag {
+        background: linear-gradient(
+          135deg,
+          #215372 0 33.33%,
+          #faf0ca 33.33% 66.66%,
+          #cf4c36 66.66%
+        );
+        border-left: 9px solid #363d43;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Course">
+      <a href="../../index.html">Single Page Pete</a
+      ><a href="lesson.html">Lesson notes</a>
+    </nav>
+    <!-- Course navigation ends here. The project heading describes the page visitors are using. -->
+    <main>
+      <header>
+        <small>DAY 013 · DRAWING WITH CSS</small>
+        <h1>Signal flags</h1>
+        <p>Draw a signal flag with diagonal color stops.</p>
+      </header>
+      <!-- Keep both sides of each stripe boundary at exactly the same percentage. -->
+      <!-- The abrupt boundary comes from adjacent colors meeting at one stop. Separate the stops and a blurred transition appears. -->
+      <div class="lesson">
+        <div class="art signal-flag" role="img" aria-label="signal flag"></div>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orbit study lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 016 · Orbit study</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/016-orbit-study/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/016-orbit-study/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Make a moon orbit around a planet. The build is complete when you can demonstrate this check in the browser. <strong>Watch one orbit and enable reduced motion to freeze the scene.</strong></p>
+<h2>Lesson overview</h2>
+<p><strong>Section 2 · Drawing with CSS.</strong> Rotating a wrapper around its center carries an off-center child along a circular path.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Orbit study — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Orbit study — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Orbit study — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.</li>
+<li>Rotate just the orbit wrapper. Leave the planet attached to the background.</li>
+<li>Place the drawing and layout rules inside a style element in the head.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;div aria-label=&quot;orbit study&quot; class=&quot;art orbit-study&quot; role=&quot;img&quot;&gt;
+ &lt;i&gt;
+ &lt;/i&gt;
+&lt;/div&gt;
+</code></pre>
+
+<h3>CSS walkthrough</h3>
+<p>Rotating a wrapper around its center carries an off-center child along a circular path.</p>
+<pre><code>.orbit-study {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle, #ee936b 0 12%, transparent 12.5%), #232a46;
+}
+.orbit-study i {
+  width: 9rem;
+  aspect-ratio: 1;
+  border: 1px solid #adc6cf;
+  border-radius: 50%;
+  animation: turn 6s linear infinite;
+}
+.orbit-study i::before {
+  content: &quot;&quot;;
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  margin: 0.85rem;
+  background: #fff5ce;
+  border-radius: 50%;
+}
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}</code></pre>
+
+<h2>Trace the result</h2>
+<p>Rotating a circle alone is invisible. The little moon makes the changing orientation observable.</p>
+<h2>Check your build</h2>
+<p>Watch one orbit and enable reduced motion to freeze the scene.</p>
+<h2>Make it yours</h2>
+<p>Double the orbital period and test the reduced-motion setting.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Orbit study</h2>
+<p>Day 016 of <em>Single Page Pete</em> · Drawing with CSS</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Orbit study. Here’s the brief. Make a moon orbit around a planet.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Rotating a circle alone is invisible. The little moon makes the changing orientation observable.”</td>
+</tr>
+<tr>
+<td>1:00–2:30</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Rotate just the orbit wrapper. Leave the planet attached to the background.”</td>
+</tr>
+<tr>
+<td>2:30–4:30</td>
+<td>Zoom into the CSS section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Rotating a wrapper around its center carries an off-center child along a circular path. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>4:30–5:30</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Watch one orbit and enable reduced motion to freeze the scene. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>5:30–6:15</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Double the orbital period and test the reduced-motion setting. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Rotate just the orbit wrapper. Leave the planet attached to the background.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../015-paper-peaks/lesson.html">Previous lesson</a><a href="../017-day-to-night/lesson.html">Next lesson</a></nav></body></html>

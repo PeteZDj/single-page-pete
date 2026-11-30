@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Memory grid lesson · Single Page Pete</title><link rel="stylesheet" href="../../course.css"></head><body class="reader"><nav><a href="../../index.html">Course library</a><a href="index.html">Open app</a></nav><main><h1>Day 091 · Memory grid</h1>
+<p><a href="https://petezdj.github.io/single-page-pete/days/091-memory-grid/">Open the app</a> · <a href="https://petezdj.github.io/single-page-pete/days/091-memory-grid/lesson.html">Read the illustrated lesson</a> · <a href="#recording">Recording script</a> · <a href="../../index.html">Course index</a></p>
+<h2>Project brief</h2>
+<p>Build a matching game with shuffled pairs and a replayable round. The build is complete when you can demonstrate this check in the browser. <strong>Reveal a mismatch and click a third tile immediately. Only the original pair should turn back over.</strong></p>
+<p>This lesson revisits Pete’s earlier <em>Memory Grid</em> prototype with a fresh implementation.</p>
+<h2>Lesson overview</h2>
+<p><strong>Section 10 · Arcade and studio capstones.</strong> Lock input during a mismatch delay so a third click cannot overwrite the pending pair.</p>
+<p>Work through the previous lesson or use its finished source as a reference. The complete working example is in <a href="https://github.com/PeteZDj/single-page-pete/blob/main/days/100-math-bomb/index.html">index.html</a>. It includes the markup, styling and any interaction code in one file.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p><img alt="Memory grid — desktop view" src="screenshots/desktop.webp" /></p>
+<p><img alt="Memory grid — phone layout" src="screenshots/mobile.webp" /></p>
+<p><img alt="Memory grid — project detail" src="screenshots/detail.webp" /></p>
+<h2>Build it</h2>
+<ol>
+<li>Create a new file called <code>index.html</code>. Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.</li>
+<li>Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.</li>
+<li>Deliberately click a third tile while a mismatch is visible, then restart during the delay.</li>
+<li>Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below.</li>
+</ol>
+<h3>Project markup</h3>
+<pre><code>&lt;button id=&quot;reset&quot;&gt;
+ New deal
+&lt;/button&gt;
+&lt;div class=&quot;grid&quot; id=&quot;board&quot;&gt;
+&lt;/div&gt;
+&lt;output aria-live=&quot;polite&quot; id=&quot;result&quot;&gt;
+&lt;/output&gt;
+</code></pre>
+
+<h3>Project styling</h3>
+<pre><code>#board {
+  grid-template-columns: repeat(4, 1fr);
+}
+#board button {
+  font-size: 2rem;
+}</code></pre>
+
+<h3>JavaScript walkthrough</h3>
+<p>Lock input during a mismatch delay so a third click cannot overwrite the pending pair.</p>
+<pre><code>const $ = id =&gt; document.getElementById(id);
+// Two open indices belong to one attempt. Keep them locked until the pair is either matched or hidden.
+const faces = [&quot;☀&quot;, &quot;☂&quot;, &quot;♫&quot;, &quot;★&quot;, &quot;☕&quot;, &quot;♜&quot;];
+let deck, opened, matched, timeout;
+// Cancel the outstanding mismatch timeout before replacing a deck. An old callback must never hide new cards.
+function deal() {
+  clearTimeout(timeout);
+  deck = [...faces, ...faces];
+  for (let i = deck.length - 1; i &gt; 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [deck[i], deck[j]] = [deck[j], deck[i]];
+  }
+  opened = [];
+  matched = new Set();
+  render();
+}
+function reveal(i) {
+  if (opened.length === 2 || opened.includes(i) || matched.has(i)) return;
+  opened.push(i);
+  render();
+  if (opened.length &lt; 2) return;
+  const [a, b] = opened;
+  if (deck[a] === deck[b]) {
+    matched.add(a);
+    matched.add(b);
+    opened = [];
+    render();
+  } else
+    timeout = setTimeout(() =&gt; {
+      opened = [];
+      render();
+    }, 850);
+}
+// Update the visible controls and readout from the current data after each change.
+function render() {
+  $(&quot;board&quot;).replaceChildren(
+    ...deck.map((face, i) =&gt; {
+      const b = document.createElement(&quot;button&quot;);
+      const visible = matched.has(i) || opened.includes(i);
+      b.textContent = visible ? face : &quot;?&quot;;
+      b.setAttribute(
+        &quot;aria-label&quot;,
+        &quot;Tile &quot; + (i + 1) + &quot; &quot; + (visible ? face : &quot;hidden&quot;),
+      );
+      b.disabled = matched.has(i);
+      b.onclick = () =&gt; reveal(i);
+      return b;
+    }),
+  );
+  $(&quot;result&quot;).textContent =
+    matched.size === deck.length ? &quot;All pairs found&quot; : matched.size / 2 + &quot; of 6 pairs&quot;;
+}
+$(&quot;reset&quot;).onclick = deal;
+deal();
+</code></pre>
+
+<h2>Trace the result</h2>
+<p>Two open indices belong to one attempt. Keep them locked until the pair is either matched or hidden.</p>
+<h2>Check your build</h2>
+<p>Reveal a mismatch and click a third tile immediately. Only the original pair should turn back over.</p>
+<h2>Make it yours</h2>
+<p>Count attempts only after two different tiles have been opened.</p>
+<p><strong>AI practice.</strong> Ask an assistant for a hint on that change. Predict its visible effect, edit the smallest relevant block, and rerun the original check before keeping the change.</p><section id="recording"><h2>Recording script · Memory grid</h2>
+<p>Day 091 of <em>Single Page Pete</em> · Arcade and studio capstones</p>
+<p><strong>Recording setup.</strong> Open the finished app and a fresh <code>index.html</code> side by side. Zoom the editor so viewers can read the code. Use the <a href="lesson.html">walkthrough</a> for the exact source. The times below are editing targets. Pause during typing and cut repetitive markup.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Picture and action</th>
+<th>Spoken track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:25</td>
+<td>Show the finished app. Demonstrate the result before opening the editor.</td>
+<td>“Today we’re building Memory grid. Here’s the brief. Build a matching game with shuffled pairs and a replayable round.”</td>
+</tr>
+<tr>
+<td>0:25–1:00</td>
+<td>Highlight the lesson area. Switch to the empty file and add the main heading.</td>
+<td>“Two open indices belong to one attempt. Keep them locked until the pair is either matched or hidden.”</td>
+</tr>
+<tr>
+<td>1:00–3:00</td>
+<td>Build the project markup from the walkthrough. Refresh once before styling it.</td>
+<td>“Deliberately click a third tile while a mismatch is visible, then restart during the delay.”</td>
+</tr>
+<tr>
+<td>3:00–8:00</td>
+<td>Zoom into the JavaScript section. Type the part responsible for the behavior, then switch back to the browser.</td>
+<td>“Lock input during a mismatch delay so a third click cannot overwrite the pending pair. Let’s test that prediction in the preview.”</td>
+</tr>
+<tr>
+<td>8:00–10:00</td>
+<td>Perform the acceptance check slowly. Leave the result on screen while explaining it.</td>
+<td>“Try this with me. Reveal a mismatch and click a third tile immediately. Only the original pair should turn back over. What in our source explains that result?”</td>
+</tr>
+<tr>
+<td>10:00–11:30</td>
+<td>Put the extension on screen and give viewers a moment to predict the outcome.</td>
+<td>“Here’s your version to build. Count attempts only after two different tiles have been opened. Pause here, make your change, and run the original check once more.”</td>
+</tr>
+</tbody>
+</table>
+<h2>Instructor notes</h2>
+<ul>
+<li><strong>Teaching move.</strong> Deliberately click a third tile while a mismatch is visible, then restart during the delay.</li>
+<li><strong>Pause point.</strong> Ask the viewer to describe the consequence of the next edit in plain English before you refresh.</li>
+<li><strong>Evidence for the edit.</strong> Capture the working desktop state, the phone layout and a close-up of the project area. Use the stills below the <a href="lesson.html#screenshots">tutorial</a> for pickups.</li>
+<li><strong>Chapter cut.</strong> Use the first demo as a short YouTube cold open. For the course version, leave room after the extension for an independent attempt.</li>
+</ul></section></main><nav aria-label="Course order"><a href="../090-life-garden/lesson.html">Previous lesson</a><a href="../092-lights-out-studio/lesson.html">Next lesson</a></nav></body></html>
