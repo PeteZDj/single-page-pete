@@ -88,6 +88,14 @@ def verify(browser, base):
       await verifyStep(60,'state','const storageKey="spp-pocket-kanban"; let state=[];',false);
       await verifyStep(70,'coordinates','function point(){return [300,160]}',false);
       await verifyStep(90,'cells','#board{display:grid;grid-template-columns:repeat(9,1fr)}',false);
+      // A new sandbox can briefly have a zero-width viewport after its load event.
+      const style=document.createElement("style");
+      style.textContent=".test-frame{width:0!important;height:0!important}";
+      document.head.append(style);
+      const {execute}=await import("/build/checks.js");
+      const ready=execute("<!doctype html><body></body>",({assert})=>assert("Measured viewport",innerWidth>0 && innerHeight>0));
+      setTimeout(()=>style.remove(),450);
+      if(!(await ready).ok)failures.push("Preview ran before it had a viewport");
       return failures;
     }""")
     assert not problems, problems

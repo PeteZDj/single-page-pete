@@ -245,7 +245,9 @@ export function execute(source, test, storage = {}) {
         }),
       6000,
     );
-    frame.srcdoc = buildDocument(source, id, storage, test);
+    // Establish the host's viewport before navigating to the learner's document.
     document.body.append(frame);
+    frame.getBoundingClientRect();
+    frame.srcdoc = buildDocument(source, id, storage, test);
   });
 }

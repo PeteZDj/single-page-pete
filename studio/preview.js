@@ -131,6 +131,23 @@ async function runChecks(check, runId) {
         }),
       );
     });
+    // Chrome can dispatch load and animation frames before it sends the first
+    // nonzero viewport into a newly attached, cross-origin sandbox.
+    if (!innerWidth || !innerHeight) {
+      await new Promise((resolve) => {
+        function finish() {
+          clearTimeout(timer);
+          window.removeEventListener("resize", resized);
+          resolve();
+        }
+        function resized() {
+          if (innerWidth && innerHeight) finish();
+        }
+        const timer = setTimeout(finish, 1500);
+        window.addEventListener("resize", resized);
+        resized();
+      });
+    }
     document.documentElement.getBoundingClientRect();
     await check(helpers);
   } catch (error) {
