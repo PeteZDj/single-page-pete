@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Click counter — desktop view](screenshots/desktop.webp)
+![Click counter — desktop view](screenshots/desktop.png)
 
-![Click counter — phone layout](screenshots/mobile.webp)
+![Click counter — phone layout](screenshots/mobile.png)
 
-![Click counter — project detail](screenshots/detail.webp)
+![Click counter — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Tide trace — desktop view](screenshots/desktop.webp)
+![Tide trace — desktop view](screenshots/desktop.png)
 
-![Tide trace — phone layout](screenshots/mobile.webp)
+![Tide trace — phone layout](screenshots/mobile.png)
 
-![Tide trace — project detail](screenshots/detail.webp)
+![Tide trace — project detail](screenshots/detail.png)
 
 ## Build it
 

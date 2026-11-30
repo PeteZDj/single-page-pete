@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Terrain seed — desktop view](screenshots/desktop.webp)
+![Terrain seed — desktop view](screenshots/desktop.png)
 
-![Terrain seed — phone layout](screenshots/mobile.webp)
+![Terrain seed — phone layout](screenshots/mobile.png)
 
-![Terrain seed — project detail](screenshots/detail.webp)
+![Terrain seed — project detail](screenshots/detail.png)
 
 ## Build it
 

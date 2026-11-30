@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Polar clockface — desktop view](screenshots/desktop.webp)
+![Polar clockface — desktop view](screenshots/desktop.png)
 
-![Polar clockface — phone layout](screenshots/mobile.webp)
+![Polar clockface — phone layout](screenshots/mobile.png)
 
-![Polar clockface — project detail](screenshots/detail.webp)
+![Polar clockface — project detail](screenshots/detail.png)
 
 ## Build it
 

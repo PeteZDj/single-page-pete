@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Sound library — desktop view](screenshots/desktop.webp)
+![Sound library — desktop view](screenshots/desktop.png)
 
-![Sound library — phone layout](screenshots/mobile.webp)
+![Sound library — phone layout](screenshots/mobile.png)
 
-![Sound library — project detail](screenshots/detail.webp)
+![Sound library — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Fractal orchard — desktop view](screenshots/desktop.webp)
+![Fractal orchard — desktop view](screenshots/desktop.png)
 
-![Fractal orchard — phone layout](screenshots/mobile.webp)
+![Fractal orchard — phone layout](screenshots/mobile.png)
 
-![Fractal orchard — project detail](screenshots/detail.webp)
+![Fractal orchard — project detail](screenshots/detail.png)
 
 ## Build it
 

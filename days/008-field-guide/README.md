@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Field guide — desktop view](screenshots/desktop.webp)
+![Field guide — desktop view](screenshots/desktop.png)
 
-![Field guide — phone layout](screenshots/mobile.webp)
+![Field guide — phone layout](screenshots/mobile.png)
 
-![Field guide — project detail](screenshots/detail.webp)
+![Field guide — project detail](screenshots/detail.png)
 
 ## Build it
 

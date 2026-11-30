@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Pocket piano — desktop view](screenshots/desktop.webp)
+![Pocket piano — desktop view](screenshots/desktop.png)
 
-![Pocket piano — phone layout](screenshots/mobile.webp)
+![Pocket piano — phone layout](screenshots/mobile.png)
 
-![Pocket piano — project detail](screenshots/detail.webp)
+![Pocket piano — project detail](screenshots/detail.png)
 
 ## Build it
 

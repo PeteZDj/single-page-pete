@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Rhythm lane — desktop view](screenshots/desktop.webp)
+![Rhythm lane — desktop view](screenshots/desktop.png)
 
-![Rhythm lane — phone layout](screenshots/mobile.webp)
+![Rhythm lane — phone layout](screenshots/mobile.png)
 
-![Rhythm lane — project detail](screenshots/detail.webp)
+![Rhythm lane — project detail](screenshots/detail.png)
 
 ## Build it
 

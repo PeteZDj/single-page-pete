@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Echo pads — desktop view](screenshots/desktop.webp)
+![Echo pads — desktop view](screenshots/desktop.png)
 
-![Echo pads — phone layout](screenshots/mobile.webp)
+![Echo pads — phone layout](screenshots/mobile.png)
 
-![Echo pads — project detail](screenshots/detail.webp)
+![Echo pads — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Border workshop — desktop view](screenshots/desktop.webp)
+![Border workshop — desktop view](screenshots/desktop.png)
 
-![Border workshop — phone layout](screenshots/mobile.webp)
+![Border workshop — phone layout](screenshots/mobile.png)
 
-![Border workshop — project detail](screenshots/detail.webp)
+![Border workshop — project detail](screenshots/detail.png)
 
 ## Build it
 

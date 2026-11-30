@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Tempo translator — desktop view](screenshots/desktop.webp)
+![Tempo translator — desktop view](screenshots/desktop.png)
 
-![Tempo translator — phone layout](screenshots/mobile.webp)
+![Tempo translator — phone layout](screenshots/mobile.png)
 
-![Tempo translator — project detail](screenshots/detail.webp)
+![Tempo translator — project detail](screenshots/detail.png)
 
 ## Build it
 

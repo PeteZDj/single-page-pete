@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Change desk — desktop view](screenshots/desktop.webp)
+![Change desk — desktop view](screenshots/desktop.png)
 
-![Change desk — phone layout](screenshots/mobile.webp)
+![Change desk — phone layout](screenshots/mobile.png)
 
-![Change desk — project detail](screenshots/detail.webp)
+![Change desk — project detail](screenshots/detail.png)
 
 ## Build it
 

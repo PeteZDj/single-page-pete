@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Lights out studio — desktop view](screenshots/desktop.webp)
+![Lights out studio — desktop view](screenshots/desktop.png)
 
-![Lights out studio — phone layout](screenshots/mobile.webp)
+![Lights out studio — phone layout](screenshots/mobile.png)
 
-![Lights out studio — project detail](screenshots/detail.webp)
+![Lights out studio — project detail](screenshots/detail.png)
 
 ## Build it
 

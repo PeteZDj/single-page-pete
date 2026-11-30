@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Pocket kanban — desktop view](screenshots/desktop.webp)
+![Pocket kanban — desktop view](screenshots/desktop.png)
 
-![Pocket kanban — phone layout](screenshots/mobile.webp)
+![Pocket kanban — phone layout](screenshots/mobile.png)
 
-![Pocket kanban — project detail](screenshots/detail.webp)
+![Pocket kanban — project detail](screenshots/detail.png)
 
 ## Build it
 

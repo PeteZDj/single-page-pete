@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Scratch journal — desktop view](screenshots/desktop.webp)
+![Scratch journal — desktop view](screenshots/desktop.png)
 
-![Scratch journal — phone layout](screenshots/mobile.webp)
+![Scratch journal — phone layout](screenshots/mobile.png)
 
-![Scratch journal — project detail](screenshots/detail.webp)
+![Scratch journal — project detail](screenshots/detail.png)
 
 ## Build it
 

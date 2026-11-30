@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Sprite stamp — desktop view](screenshots/desktop.webp)
+![Sprite stamp — desktop view](screenshots/desktop.png)
 
-![Sprite stamp — phone layout](screenshots/mobile.webp)
+![Sprite stamp — phone layout](screenshots/mobile.png)
 
-![Sprite stamp — project detail](screenshots/detail.webp)
+![Sprite stamp — project detail](screenshots/detail.png)
 
 ## Build it
 

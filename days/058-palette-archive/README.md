@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Palette archive — desktop view](screenshots/desktop.webp)
+![Palette archive — desktop view](screenshots/desktop.png)
 
-![Palette archive — phone layout](screenshots/mobile.webp)
+![Palette archive — phone layout](screenshots/mobile.png)
 
-![Palette archive — project detail](screenshots/detail.webp)
+![Palette archive — project detail](screenshots/detail.png)
 
 ## Build it
 

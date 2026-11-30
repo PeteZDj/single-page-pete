@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Reaction light — desktop view](screenshots/desktop.webp)
+![Reaction light — desktop view](screenshots/desktop.png)
 
-![Reaction light — phone layout](screenshots/mobile.webp)
+![Reaction light — phone layout](screenshots/mobile.png)
 
-![Reaction light — project detail](screenshots/detail.webp)
+![Reaction light — project detail](screenshots/detail.png)
 
 ## Build it
 

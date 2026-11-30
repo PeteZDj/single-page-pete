@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Weekly rhythm — desktop view](screenshots/desktop.webp)
+![Weekly rhythm — desktop view](screenshots/desktop.png)
 
-![Weekly rhythm — phone layout](screenshots/mobile.webp)
+![Weekly rhythm — phone layout](screenshots/mobile.png)
 
-![Weekly rhythm — project detail](screenshots/detail.webp)
+![Weekly rhythm — project detail](screenshots/detail.png)
 
 ## Build it
 

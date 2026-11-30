@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Temperature desk — desktop view](screenshots/desktop.webp)
+![Temperature desk — desktop view](screenshots/desktop.png)
 
-![Temperature desk — phone layout](screenshots/mobile.webp)
+![Temperature desk — phone layout](screenshots/mobile.png)
 
-![Temperature desk — project detail](screenshots/detail.webp)
+![Temperature desk — project detail](screenshots/detail.png)
 
 ## Build it
 

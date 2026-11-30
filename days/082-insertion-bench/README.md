@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Insertion bench — desktop view](screenshots/desktop.webp)
+![Insertion bench — desktop view](screenshots/desktop.png)
 
-![Insertion bench — phone layout](screenshots/mobile.webp)
+![Insertion bench — phone layout](screenshots/mobile.png)
 
-![Insertion bench — project detail](screenshots/detail.webp)
+![Insertion bench — project detail](screenshots/detail.png)
 
 ## Build it
 

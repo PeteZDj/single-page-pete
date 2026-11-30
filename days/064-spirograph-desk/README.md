@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Spirograph desk — desktop view](screenshots/desktop.webp)
+![Spirograph desk — desktop view](screenshots/desktop.png)
 
-![Spirograph desk — phone layout](screenshots/mobile.webp)
+![Spirograph desk — phone layout](screenshots/mobile.png)
 
-![Spirograph desk — project detail](screenshots/detail.webp)
+![Spirograph desk — project detail](screenshots/detail.png)
 
 ## Build it
 

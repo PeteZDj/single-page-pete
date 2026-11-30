@@ -1,14 +1,5 @@
-:root {
-  color-scheme: light;
-  --ink: #1b302b;
-  --muted: #51655b;
-  --line: #cad1c5;
-  --paper: #f8f9ef;
-  --lime: #d7f582;
-  font-family: "Segoe UI", Arial, sans-serif;
-  color: var(--ink);
-  background: var(--paper);
-}
+@import url("theme.css");
+:root { color-scheme: light; --paper: #f5f6fc; color: var(--ink); background: var(--paper); font-family: var(--sans); }
 * {
   box-sizing: border-box;
 }
@@ -28,7 +19,7 @@ a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 button:focus-visible {
-  outline: 3px solid #a8441e;
+  outline: 3px solid #6252df;
   outline-offset: 3px;
 }
 .wrap {
@@ -57,8 +48,8 @@ button:focus-visible {
   width: 2.2rem;
   height: 2.2rem;
   border-radius: 0.55rem;
-  background: var(--ink);
-  color: var(--lime);
+  background: var(--blue);
+  color: white;
   font:
     bold 1rem "Courier New",
     monospace;
@@ -89,14 +80,13 @@ button:focus-visible {
 }
 .hero h1 {
   font:
-    normal clamp(3.3rem, 7vw, 7.8rem) / 0.87 Georgia,
-    serif;
+    normal clamp(3.3rem, 7vw, 7.8rem) / 0.87 var(--display);
   letter-spacing: -0.08em;
   margin: 0.23em 0;
 }
 .hero h1 em {
   font-weight: normal;
-  color: #35764f;
+  color: #d2ccff;
 }
 .hero p {
   font-size: clamp(1.05rem, 1.6vw, 1.35rem);
@@ -111,7 +101,7 @@ button:focus-visible {
   margin-top: 1.6rem;
 }
 .primary {
-  background: var(--ink);
+  background: var(--blue);
   color: var(--paper);
   text-decoration: none;
   padding: 0.8rem 1.15rem;
@@ -119,13 +109,13 @@ button:focus-visible {
   font-weight: 650;
 }
 .feature {
-  background: #dce6d3;
-  border: 1px solid #a9b9a7;
+  background: #ffffff;
+  border: 1px solid #bdb9f3;
   border-radius: 1.15rem;
   overflow: hidden;
   text-decoration: none;
   display: block;
-  box-shadow: 6px 7px 0 #becdbb;
+  box-shadow: 6px 7px 0 #231b602f;
   transform: rotate(1deg);
 }
 .feature img {
@@ -144,8 +134,7 @@ button:focus-visible {
 }
 .feature strong {
   font:
-    700 1.4rem Georgia,
-    serif;
+    700 1.4rem var(--display);
 }
 .feature figure {
   margin: 0;
@@ -156,8 +145,7 @@ button:focus-visible {
 }
 .catalog h2 {
   font:
-    normal clamp(2.1rem, 4vw, 3.5rem) / 1 Georgia,
-    serif;
+    normal clamp(2.1rem, 4vw, 3.5rem) / 1 var(--display);
   letter-spacing: -0.055em;
   margin: 0;
 }
@@ -177,9 +165,9 @@ button:focus-visible {
 }
 .tools input,
 .tools select {
-  background: #fffef9;
+  background: #ffffff;
   color: var(--ink);
-  border: 1px solid #9eaea0;
+  border: 1px solid #b8bbcf;
   border-radius: 0.4rem;
   padding: 0.7rem;
   max-width: 100%;
@@ -199,18 +187,18 @@ button:focus-visible {
 .card {
   border: 1px solid var(--line);
   border-radius: 0.85rem;
-  background: #fffefa;
+  background: #ffffff;
   overflow: hidden;
   display: flex;
   flex-direction: column;
 }
 @media (hover: hover) {
   .card:hover {
-    border-color: #91a298;
-    box-shadow: 0 5px 15px #243a3010;
+    border-color: #b2a6ff;
+    box-shadow: 0 5px 15px #3830681a;
   }
 }
-.card:focus-within { border-color: #53856b; }
+.card:focus-within { border-color: #7465df; }
 .preview:focus-visible { outline-offset: -4px; }
 .card[hidden] {
   display: none;
@@ -230,12 +218,12 @@ button:focus-visible {
   color: var(--ink);
   background: transparent;
 }
-.thumb-view button[aria-pressed="true"] { color: white; background: var(--ink); }
+.thumb-view button[aria-pressed="true"] { color: white; background: var(--blue); }
 .card footer { flex-wrap: wrap; }
 .preview {
   display: block;
   overflow: hidden;
-  background: #eeeede;
+  background: #eeedfc;
   border-bottom: 1px solid var(--line);
 }
 .preview img {
@@ -252,8 +240,7 @@ button:focus-visible {
 }
 .card h3 {
   font:
-    600 1.45rem/1.15 Georgia,
-    serif;
+    600 1.45rem/1.15 var(--display);
   margin: 0.4rem 0;
 }
 .card p {
@@ -272,12 +259,12 @@ button:focus-visible {
   display: inline-block;
   padding: .44rem .8rem;
   border-radius: .45rem;
-  background: #223d33;
+  background: #4538bc;
   color: white;
   text-decoration: none;
 }
 .card footer a { font-size: .92rem; }
-.card footer a:first-child:hover { background: #32624b; }
+.card footer a:first-child:hover { background: #382b9a; }
 .empty {
   padding: 1rem;
   border: 1px dashed var(--line);
@@ -299,7 +286,7 @@ button:focus-visible {
 .reader h1,
 .reader h2,
 .reader h3 {
-  font-family: Georgia, serif;
+  font-family: var(--display);
   line-height: 1.12;
 }
 .reader h1 {
@@ -320,8 +307,8 @@ button:focus-visible {
 }
 .reader pre {
   padding: 1rem;
-  background: #20372f;
-  color: #effad8;
+  background: #1b1e35;
+  color: #eeeefe;
   overflow: auto;
   line-height: 1.5;
   border-radius: 0.5rem;
@@ -395,7 +382,7 @@ button:focus-visible {
 .lesson-shots a {
   display: grid;
   place-items: center;
-  background: #edf0e6;
+  background: #efeff9;
   border: 1px solid var(--line);
   border-radius: .6rem;
   padding: .5rem;
@@ -414,3 +401,20 @@ button:focus-visible {
   .lesson-shots { grid-template-columns: 1fr; }
   .lesson-shots img { height: auto; max-height: 22rem; }
 }
+
+/* The library and lesson notes share the studio identity. Each demo keeps its own design. */
+.wrap {max-width:1540px;padding-inline:clamp(1rem,4vw,4rem)}
+.mast {padding-block:1rem}.brand {font:700 1.3rem var(--display);letter-spacing:-.05em}
+.mark.icon {font:500 1.45rem/1 "Studio Icons";background:linear-gradient(135deg,#7869f9,#4538bc);transform:none;border-radius:10px}
+.mast-links a {text-decoration:none;color:var(--blue)}.mast-links a:hover{text-decoration:underline}
+.hero {margin:1.6rem 0 2rem;padding:clamp(1.5rem,4vw,4rem);border-radius:24px;color:white;
+background:radial-gradient(ellipse at 96% 10%,#8c7fea66,transparent 55%),linear-gradient(112deg,#24225d,#4039ab 58%,#6154d6);gap:clamp(1.6rem,4vw,5rem)}
+.hero .kicker,.meta{font:700 .73rem/1.5 var(--sans);letter-spacing:.09em}
+.hero h1{font:700 clamp(3.6rem,6.4vw,6.8rem)/.94 var(--display);letter-spacing:-.075em}.hero h1 em{font-weight:700;font-style:normal}.hero .primary{background:white;color:var(--blue)}
+.hero .feature {color:var(--ink);transform:rotate(1.5deg);box-shadow:0 16px 38px #17153952}
+.hero .course-progress{font-size:.86rem;color:#e6e2ff;margin:.8rem 0 0}.catalog {border-top:0;padding-top:0}.catalog h2{font-weight:700}
+.card h3,.feature strong{font-family:var(--display);font-weight:700;letter-spacing:-.035em}.card .meta,.reader .meta{color:#514497}
+.card.complete{border-color:#a3d6c8}.card.complete footer a:first-child{background:#175f53}
+.reader{background:white;border-inline:1px solid var(--line)}.reader .lesson-intro{background:linear-gradient(105deg,#292564,#4940ae);padding:clamp(1.2rem,3vw,2rem);border-radius:18px;color:white;margin-top:1rem;gap:1rem}
+.reader .lesson-intro .meta{color:#d5d2ff}.reader .lesson-intro a.primary{background:white;color:var(--blue)}.reader nav{border-color:var(--line)}
+@media(max-width:760px){.hero{margin:.8rem 0 1.3rem}.hero .feature{transform:none}.mast-links a:first-child{display:inline}.mast-links{gap:.6rem}.brand{font-size:1.05rem}}

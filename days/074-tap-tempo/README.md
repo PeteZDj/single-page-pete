@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Tap tempo — desktop view](screenshots/desktop.webp)
+![Tap tempo — desktop view](screenshots/desktop.png)
 
-![Tap tempo — phone layout](screenshots/mobile.webp)
+![Tap tempo — phone layout](screenshots/mobile.png)
 
-![Tap tempo — project detail](screenshots/detail.webp)
+![Tap tempo — project detail](screenshots/detail.png)
 
 ## Build it
 

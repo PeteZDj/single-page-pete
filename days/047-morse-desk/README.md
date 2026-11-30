@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Morse desk — desktop view](screenshots/desktop.webp)
+![Morse desk — desktop view](screenshots/desktop.png)
 
-![Morse desk — phone layout](screenshots/mobile.webp)
+![Morse desk — phone layout](screenshots/mobile.png)
 
-![Morse desk — project detail](screenshots/detail.webp)
+![Morse desk — project detail](screenshots/detail.png)
 
 ## Build it
 

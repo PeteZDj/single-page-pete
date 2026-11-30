@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Branching postcard — desktop view](screenshots/desktop.webp)
+![Branching postcard — desktop view](screenshots/desktop.png)
 
-![Branching postcard — phone layout](screenshots/mobile.webp)
+![Branching postcard — phone layout](screenshots/mobile.png)
 
-![Branching postcard — project detail](screenshots/detail.webp)
+![Branching postcard — project detail](screenshots/detail.png)
 
 ## Build it
 

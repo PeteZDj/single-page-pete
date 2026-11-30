@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Item list manager — desktop view](screenshots/desktop.webp)
+![Item list manager — desktop view](screenshots/desktop.png)
 
-![Item list manager — phone layout](screenshots/mobile.webp)
+![Item list manager — phone layout](screenshots/mobile.png)
 
-![Item list manager — project detail](screenshots/detail.webp)
+![Item list manager — project detail](screenshots/detail.png)
 
 ## Build it
 

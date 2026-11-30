@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Contrast checker — desktop view](screenshots/desktop.webp)
+![Contrast checker — desktop view](screenshots/desktop.png)
 
-![Contrast checker — phone layout](screenshots/mobile.webp)
+![Contrast checker — phone layout](screenshots/mobile.png)
 
-![Contrast checker — project detail](screenshots/detail.webp)
+![Contrast checker — project detail](screenshots/detail.png)
 
 ## Build it
 

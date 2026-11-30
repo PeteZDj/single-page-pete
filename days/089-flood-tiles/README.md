@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Flood tiles — desktop view](screenshots/desktop.webp)
+![Flood tiles — desktop view](screenshots/desktop.png)
 
-![Flood tiles — phone layout](screenshots/mobile.webp)
+![Flood tiles — phone layout](screenshots/mobile.png)
 
-![Flood tiles — project detail](screenshots/detail.webp)
+![Flood tiles — project detail](screenshots/detail.png)
 
 ## Build it
 

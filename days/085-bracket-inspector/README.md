@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Bracket inspector — desktop view](screenshots/desktop.webp)
+![Bracket inspector — desktop view](screenshots/desktop.png)
 
-![Bracket inspector — phone layout](screenshots/mobile.webp)
+![Bracket inspector — phone layout](screenshots/mobile.png)
 
-![Bracket inspector — project detail](screenshots/detail.webp)
+![Bracket inspector — project detail](screenshots/detail.png)
 
 ## Build it
 

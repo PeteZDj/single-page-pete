@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Alphabet shelf — desktop view](screenshots/desktop.webp)
+![Alphabet shelf — desktop view](screenshots/desktop.png)
 
-![Alphabet shelf — phone layout](screenshots/mobile.webp)
+![Alphabet shelf — phone layout](screenshots/mobile.png)
 
-![Alphabet shelf — project detail](screenshots/detail.webp)
+![Alphabet shelf — project detail](screenshots/detail.png)
 
 ## Build it
 

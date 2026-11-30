@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Studio handbook — desktop view](screenshots/desktop.webp)
+![Studio handbook — desktop view](screenshots/desktop.png)
 
-![Studio handbook — phone layout](screenshots/mobile.webp)
+![Studio handbook — phone layout](screenshots/mobile.png)
 
-![Studio handbook — project detail](screenshots/detail.webp)
+![Studio handbook — project detail](screenshots/detail.png)
 
 ## Build it
 

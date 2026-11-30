@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Gig timetable — desktop view](screenshots/desktop.webp)
+![Gig timetable — desktop view](screenshots/desktop.png)
 
-![Gig timetable — phone layout](screenshots/mobile.webp)
+![Gig timetable — phone layout](screenshots/mobile.png)
 
-![Gig timetable — project detail](screenshots/detail.webp)
+![Gig timetable — project detail](screenshots/detail.png)
 
 ## Build it
 

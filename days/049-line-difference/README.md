@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Line difference — desktop view](screenshots/desktop.webp)
+![Line difference — desktop view](screenshots/desktop.png)
 
-![Line difference — phone layout](screenshots/mobile.webp)
+![Line difference — phone layout](screenshots/mobile.png)
 
-![Line difference — project detail](screenshots/detail.webp)
+![Line difference — project detail](screenshots/detail.png)
 
 ## Build it
 

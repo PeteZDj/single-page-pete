@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Reading bookmark — desktop view](screenshots/desktop.webp)
+![Reading bookmark — desktop view](screenshots/desktop.png)
 
-![Reading bookmark — phone layout](screenshots/mobile.webp)
+![Reading bookmark — phone layout](screenshots/mobile.png)
 
-![Reading bookmark — project detail](screenshots/detail.webp)
+![Reading bookmark — project detail](screenshots/detail.png)
 
 ## Build it
 

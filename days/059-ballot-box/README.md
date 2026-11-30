@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Ballot box — desktop view](screenshots/desktop.webp)
+![Ballot box — desktop view](screenshots/desktop.png)
 
-![Ballot box — phone layout](screenshots/mobile.webp)
+![Ballot box — phone layout](screenshots/mobile.png)
 
-![Ballot box — project detail](screenshots/detail.webp)
+![Ballot box — project detail](screenshots/detail.png)
 
 ## Build it
 

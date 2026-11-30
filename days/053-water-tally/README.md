@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Water tally — desktop view](screenshots/desktop.webp)
+![Water tally — desktop view](screenshots/desktop.png)
 
-![Water tally — phone layout](screenshots/mobile.webp)
+![Water tally — phone layout](screenshots/mobile.png)
 
-![Water tally — project detail](screenshots/detail.webp)
+![Water tally — project detail](screenshots/detail.png)
 
 ## Build it
 

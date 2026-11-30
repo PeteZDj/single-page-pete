@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Paper peaks — desktop view](screenshots/desktop.webp)
+![Paper peaks — desktop view](screenshots/desktop.png)
 
-![Paper peaks — phone layout](screenshots/mobile.webp)
+![Paper peaks — phone layout](screenshots/mobile.png)
 
-![Paper peaks — project detail](screenshots/detail.webp)
+![Paper peaks — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -4,94 +4,304 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Lesson studio · Single Page Pete</title>
+    <link rel="stylesheet" href="../theme.css" />
     <link rel="stylesheet" href="vendor/codemirror/lib/codemirror.css" />
     <link rel="stylesheet" href="studio.css" />
   </head>
   <body>
     <header class="mast">
-      <a class="brand" href="../index.html#projects"
-        ><b aria-hidden="true">sp</b>Single Page Pete</a
-      >
-      <label class="switcher"
-        >Lesson
-        <select id="day" aria-label="Choose lesson" disabled></select
-      ></label>
+      <div class="mast-inner">
+        <a class="brand" href="../"
+          ><span class="brand-icon"
+            ><span class="icon" aria-hidden="true">code</span></span
+          >Single Page Pete<span class="brand-dot">.</span></a
+        >
+        <nav aria-label="Course">
+          <a href="#workspace" aria-current="page"
+            ><span class="icon" aria-hidden="true">terminal</span> Studio</a
+          ><a href="../#projects"
+            ><span class="icon" aria-hidden="true">folder_open</span> Library</a
+          >
+        </nav>
+        <div class="stats">
+          <span title="XP earned by solving lessons"
+            ><span class="icon" aria-hidden="true">bolt</span
+            ><b id="xp">0 XP</b></span
+          ><span title="Consecutive days of successful practice"
+            ><span class="icon" aria-hidden="true">local_fire_department</span
+            ><b id="streak">0 days</b></span
+          >
+        </div>
+      </div>
     </header>
     <main>
-      <header class="heading">
-        <div>
-          <small id="section">Lesson studio</small>
+      <div class="trail">
+        <a href="../#projects">Course library</a
+        ><span class="icon" aria-hidden="true">chevron_right</span
+        ><button id="open-map" disabled>Learning path</button
+        ><span class="icon" aria-hidden="true">chevron_right</span
+        ><strong id="crumb">Studio</strong>
+      </div>
+      <section class="heading">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="signal"></span
+            ><span id="section">Interactive studio</span>
+          </div>
           <h1 id="title">Opening lesson…</h1>
+          <p id="goal"></p>
+          <div class="hero-actions">
+            <button id="path" disabled>
+              <span class="icon" aria-hidden="true">route</span> Course map</button
+            ><button id="practice" disabled>
+              <span class="icon" aria-hidden="true">bolt</span> Quick practice</button
+            ><a id="demo" hidden
+              >Finished website
+              <span class="icon" aria-hidden="true">open_in_new</span></a
+            >
+          </div>
         </div>
-        <div class="navlinks">
-          <a id="notes" hidden>Lesson notes</a
-          ><a id="demo" hidden>Finished website</a>
+        <div class="art-space" aria-hidden="true">
+          <div class="orbit one"></div>
+          <div class="orbit two"></div>
+          <i class="spark spark-a">✦</i><i class="spark spark-b">✧</i
+          ><span class="code-glyph">&lt;/&gt;</span
+          ><img src="assets/loop.png" alt="" class="hero-loop" /><span
+            class="mascot-label"
+            >Loop</span
+          >
         </div>
-      </header>
+      </section>
       <p id="load-error" role="alert" hidden></p>
-      <div id="workspace" class="workspace" hidden>
-        <aside class="brief panel">
-          <div class="panel-title"><h2>Lesson brief</h2></div>
-          <div class="brief-body">
-            <img
-              id="goal-image"
-              alt="Finished project preview"
-              width="800"
-              height="480"
-            />
-            <p id="goal"></p>
-            <h3>Your exercise</h3>
-            <p id="task"></p>
-            <button class="quiet" id="locate">Find the edit in code</button>
-            <details>
-              <summary>Hint</summary>
-              <p id="hint"></p>
-            </details>
-            <details>
-              <summary>Build walkthrough</summary>
-              <ol id="steps"></ol>
-              <a id="tutorial">Full illustrated tutorial</a>
-            </details>
-            <h3>Try it yourself</h3>
-            <p id="manual"></p>
+      <div id="workspace" hidden>
+        <div class="station">
+          <div>
+            <span class="station-icon"
+              ><span class="icon" aria-hidden="true">terminal</span></span
+            >
+            <h2>Lesson workspace</h2>
           </div>
-        </aside>
-        <section class="editor panel" aria-label="Code editor">
-          <div class="panel-title">
-            <h2>index.html</h2>
-            <span id="saved"></span>
+          <div class="section-progress">
+            <span id="unit-count"></span>
+            <div id="segments" aria-hidden="true"></div>
           </div>
-          <textarea id="source" aria-label="Edit project HTML"></textarea>
-          <div class="code-tools">
-            <button id="solution" class="quiet">View solution</button
-            ><button id="reset" class="quiet">Reset draft</button
-            ><button id="download" class="quiet">Download HTML</button>
-          </div>
-        </section>
-        <section class="output panel" aria-label="Preview and checks">
-          <div class="panel-title">
-            <h2>Preview</h2>
-            <span id="preview-state" role="status"></span>
-          </div>
-          <div id="screen"></div>
-          <div class="run-bar">
-            <button id="run">Run preview</button
-            ><button id="check" class="primary">Run checks</button>
-          </div>
-          <div class="results">
-            <h3>Checks</h3>
-            <p id="summary" role="status">
-              Run your checks to see the results.
-            </p>
-            <ul id="reports"></ul>
-            <a id="next" hidden>Next lesson</a>
-          </div>
-        </section>
+        </div>
+        <div
+          id="mobile-panes"
+          class="mobile-panes"
+          role="group"
+          aria-label="Workspace panel"
+        >
+          <button data-panel="brief" aria-pressed="true">Coach</button
+          ><button data-panel="editor" aria-pressed="false">Code</button
+          ><button data-panel="output" aria-pressed="false">Preview</button>
+        </div>
+        <div class="workspace" data-pane="brief">
+          <aside class="brief panel">
+            <div class="panel-title">
+              <span class="badge-icon lilac"
+                ><span class="icon" aria-hidden="true">school</span></span
+              >
+              <h2>Coach</h2>
+              <span class="small-tag">Loop</span>
+            </div>
+            <div class="brief-body">
+              <div class="coach-line">
+                <span class="portrait"
+                  ><img src="assets/loop.png" alt="Loop the paperclip" /></span
+                ><strong id="coach-title">Let’s build it.</strong>
+              </div>
+              <p id="task"></p>
+              <p id="coach-speech" aria-live="polite" hidden></p>
+              <button class="locate" id="locate">
+                <span class="icon" aria-hidden="true">filter_center_focus</span>
+                Find the edit
+              </button>
+              <button class="hint-button" id="ask" aria-expanded="false">
+                <span class="icon" aria-hidden="true">lightbulb</span> Ask for a
+                hint
+              </button>
+              <div class="mission-foot">
+                <h3>Test it yourself</h3>
+                <p id="manual"></p>
+              </div>
+              <details class="walk">
+                <summary>Build walkthrough</summary>
+                <ol id="steps"></ol>
+                <a id="tutorial">Illustrated tutorial</a>
+              </details>
+              <details class="walk">
+                <summary>Project brief</summary>
+                <img
+                  id="goal-image"
+                  width="800"
+                  height="480"
+                  alt="Finished project preview"
+                /><a id="notes" hidden>Lesson notes</a>
+              </details>
+            </div>
+          </aside>
+          <section class="editor panel" aria-label="Code editor">
+            <div class="panel-title">
+              <span class="badge-icon ink-icon"
+                ><span class="icon" aria-hidden="true">code</span></span
+              >
+              <h2>Code editor</h2>
+              <div class="head-tools">
+                <button
+                  class="icon-btn"
+                  id="search-toggle"
+                  title="Find in file"
+                  aria-label="Find in file"
+                  aria-expanded="false"
+                >
+                  <span class="icon" aria-hidden="true">search</span></button
+                ><button
+                  class="icon-btn"
+                  id="expand"
+                  aria-label="Expand editor"
+                  title="Expand editor"
+                  aria-pressed="false"
+                >
+                  <span class="icon" aria-hidden="true">expand_content</span>
+                </button>
+              </div>
+            </div>
+            <div class="filebar">
+              <strong
+                ><span class="icon" aria-hidden="true">code</span>
+                index.html</strong
+              ><span class="file-state" id="saved"></span>
+            </div>
+            <form id="find-bar" hidden>
+              <input
+                id="query"
+                type="search"
+                aria-label="Find text"
+                placeholder="Find in index.html"
+              /><button>Find next</button
+              ><button type="button" id="find-close" aria-label="Close find">
+                <span class="icon" aria-hidden="true">close</span></button
+              ><output id="find-count"></output>
+            </form>
+            <div class="source-wrap">
+              <textarea id="source" aria-label="Edit project HTML"></textarea>
+            </div>
+            <div class="edit-status">
+              <span id="cursor">Ln 1, Col 1</span
+              ><button id="context" type="button">Show full file</button
+              ><button id="font" title="Change editor text size">
+                <span class="icon" aria-hidden="true">format_size</span>
+                <span>14 px</span>
+              </button>
+            </div>
+            <div class="code-tools">
+              <button id="solution">
+                <span class="icon" aria-hidden="true">visibility</span>
+                Solution</button
+              ><button id="reset">
+                <span class="icon" aria-hidden="true">undo</span> Reset draft</button
+              ><button id="download">
+                <span class="icon" aria-hidden="true">download</span> HTML
+              </button>
+            </div>
+          </section>
+          <section class="output panel" aria-label="Preview and checks">
+            <div class="panel-title">
+              <span class="badge-icon mint"
+                ><span class="icon" aria-hidden="true">play_arrow</span></span
+              >
+              <h2>Live preview</h2>
+              <button
+                id="device"
+                class="icon-btn"
+                aria-label="Switch to phone preview"
+                title="Switch to phone preview"
+                aria-pressed="false"
+              >
+                <span class="icon" aria-hidden="true">smartphone</span>
+              </button>
+            </div>
+            <div class="browserbar">
+              <span class="traffic" aria-hidden="true"
+                ><i></i><i></i><i></i></span
+              ><span id="preview-state" role="status">Opening</span
+              ><label class="live-switch"
+                ><input type="checkbox" id="live" /> Auto-run</label
+              >
+            </div>
+            <div id="screen"></div>
+            <div class="run-bar">
+              <button id="run" title="Ctrl or Cmd + Enter">
+                <span class="icon" aria-hidden="true">play_arrow</span> Run
+                preview</button
+              ><button
+                id="check"
+                class="primary"
+                title="Ctrl or Cmd + Shift + Enter"
+              >
+                <span class="icon" aria-hidden="true">check_circle</span> Run
+                checks
+              </button>
+            </div>
+            <div class="results">
+              <div class="result-heading">
+                <h3>Lesson checks</h3>
+                <span id="reward"
+                  ><span class="icon" aria-hidden="true">bolt</span> 25 XP</span
+                >
+              </div>
+              <p id="summary" role="status">
+                Run checks when your edit is ready.
+              </p>
+              <ul id="reports"></ul>
+              <a id="next" hidden>Next lesson →</a>
+            </div>
+          </section>
+        </div>
       </div>
       <noscript>Enable JavaScript to use the interactive editor.</noscript>
     </main>
+    <dialog id="map">
+      <div class="dialog-heading">
+        <div>
+          <small>YOUR LEARNING PATH</small>
+          <h2>Course map</h2>
+        </div>
+        <form method="dialog">
+          <button aria-label="Close course map">
+            <span class="icon" aria-hidden="true">close</span>
+          </button>
+        </form>
+      </div>
+      <p id="map-stats"></p>
+      <label class="switcher"
+        >Jump to lesson
+        <select id="day" disabled></select
+      ></label>
+      <div id="map-units"></div>
+    </dialog>
+    <dialog id="drill" aria-labelledby="drill-heading">
+      <div class="dialog-heading">
+        <div>
+          <small id="drill-unit"></small>
+          <h2 id="drill-heading">Quick practice</h2>
+        </div>
+        <form method="dialog">
+          <button aria-label="Close practice">
+            <span class="icon" aria-hidden="true">close</span>
+          </button>
+        </form>
+      </div>
+      <div class="drill-progress" aria-hidden="true"><i></i><i></i></div>
+      <p id="drill-position"></p>
+      <h3 id="drill-question"></h3>
+      <div id="drill-answers"></div>
+      <p id="drill-feedback" aria-live="polite"></p>
+      <button id="drill-next" class="drill-next" hidden>Next question</button>
+    </dialog>
     <dialog id="reference">
-      <div class="panel-title">
+      <div class="dialog-heading">
         <h2>Working solution</h2>
         <button id="close-solution">Back to my code</button>
       </div>
@@ -101,8 +311,8 @@
       <h2>Restore the starter?</h2>
       <p>This replaces your saved code for this lesson.</p>
       <form method="dialog">
-        <button value="cancel">Keep my draft</button
-        ><button value="reset">Restore starter</button>
+        <button value="cancel">Keep my draft</button>
+        <button value="reset">Restore starter</button>
       </form>
     </dialog>
     <script src="vendor/codemirror/lib/codemirror.js"></script>

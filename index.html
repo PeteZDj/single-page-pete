@@ -10,32 +10,33 @@
     <div class="wrap">
       <nav class="mast">
         <a class="brand" href="index.html"
-          ><span class="mark" aria-hidden="true">sp</span> Single Page Pete</a
+          ><span class="mark icon" aria-hidden="true">code</span> Single Page Pete.</a
         >
         <div class="mast-links">
-          <a href="#projects">Browse lessons</a
+          <a href="studio/">Lesson studio</a
           ><a href="https://github.com/PeteZDj/single-page-pete">GitHub</a>
         </div>
       </nav>
       <main>
         <section class="hero">
           <div>
-            <small class="kicker">100 days of coding</small>
-            <h1>Single Page<br /><em>Pete.</em></h1>
+            <small class="kicker">Single Page Pete · 100 days of coding</small>
+            <h1>One page.<br /><em>Every day.</em></h1>
             <p>
               Build one small website a day. Start with a line of HTML and
               finish with an arcade game of your own.
             </p>
             <div class="actions">
-              <a class="primary" href="studio/?day=1"
+              <a class="primary" id="continue" href="studio/?day=1"
                 >Start day 1</a
               ><a href="#projects">Explore all 100 projects</a>
             </div>
+            <p class="course-progress" id="course-progress" hidden></p>
           </div>
           <a class="feature" href="days/100-math-bomb/index.html"
             ><figure>
               <img
-                src="days/100-math-bomb/preview.webp" data-art="days/100-math-bomb/cover.webp"
+                src="days/100-math-bomb/preview.png" data-art="days/100-math-bomb/cover.png"
                 width="800"
                 height="480"
                 alt="Math Bomb project preview"
@@ -80,7 +81,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/001-petes-first-page/preview.webp" data-art="days/001-petes-first-page/cover.webp"
+                  src="days/001-petes-first-page/preview.png" data-art="days/001-petes-first-page/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -108,7 +109,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/002-the-chai-card/preview.webp" data-art="days/002-the-chai-card/cover.webp"
+                  src="days/002-the-chai-card/preview.png" data-art="days/002-the-chai-card/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -131,7 +132,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/003-listening-notes/preview.webp" data-art="days/003-listening-notes/cover.webp"
+                  src="days/003-listening-notes/preview.png" data-art="days/003-listening-notes/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -156,7 +157,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/004-gig-timetable/preview.webp" data-art="days/004-gig-timetable/cover.webp"
+                  src="days/004-gig-timetable/preview.png" data-art="days/004-gig-timetable/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -179,7 +180,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/005-studio-handbook/preview.webp" data-art="days/005-studio-handbook/cover.webp"
+                  src="days/005-studio-handbook/preview.png" data-art="days/005-studio-handbook/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -204,7 +205,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/006-call-sheet/preview.webp" data-art="days/006-call-sheet/cover.webp"
+                  src="days/006-call-sheet/preview.png" data-art="days/006-call-sheet/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -230,7 +231,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/007-lunch-counter/preview.webp" data-art="days/007-lunch-counter/cover.webp"
+                  src="days/007-lunch-counter/preview.png" data-art="days/007-lunch-counter/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -253,7 +254,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/008-field-guide/preview.webp" data-art="days/008-field-guide/cover.webp"
+                  src="days/008-field-guide/preview.png" data-art="days/008-field-guide/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -276,7 +277,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/009-print-ticket/preview.webp" data-art="days/009-print-ticket/cover.webp"
+                  src="days/009-print-ticket/preview.png" data-art="days/009-print-ticket/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -299,7 +300,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/010-contact-sheet/preview.webp" data-art="days/010-contact-sheet/cover.webp"
+                  src="days/010-contact-sheet/preview.png" data-art="days/010-contact-sheet/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -325,7 +326,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/011-paper-sunrise/preview.webp" data-art="days/011-paper-sunrise/cover.webp"
+                  src="days/011-paper-sunrise/preview.png" data-art="days/011-paper-sunrise/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -348,7 +349,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/012-vinyl-sleeve/preview.webp" data-art="days/012-vinyl-sleeve/cover.webp"
+                  src="days/012-vinyl-sleeve/preview.png" data-art="days/012-vinyl-sleeve/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -371,7 +372,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/013-signal-flags/preview.webp" data-art="days/013-signal-flags/cover.webp"
+                  src="days/013-signal-flags/preview.png" data-art="days/013-signal-flags/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -394,7 +395,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/014-city-silhouette/preview.webp" data-art="days/014-city-silhouette/cover.webp"
+                  src="days/014-city-silhouette/preview.png" data-art="days/014-city-silhouette/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -419,7 +420,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/015-paper-peaks/preview.webp" data-art="days/015-paper-peaks/cover.webp"
+                  src="days/015-paper-peaks/preview.png" data-art="days/015-paper-peaks/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -442,7 +443,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/016-orbit-study/preview.webp" data-art="days/016-orbit-study/cover.webp"
+                  src="days/016-orbit-study/preview.png" data-art="days/016-orbit-study/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -465,7 +466,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/017-day-to-night/preview.webp" data-art="days/017-day-to-night/cover.webp"
+                  src="days/017-day-to-night/preview.png" data-art="days/017-day-to-night/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -488,7 +489,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/018-flip-exhibit/preview.webp" data-art="days/018-flip-exhibit/cover.webp"
+                  src="days/018-flip-exhibit/preview.png" data-art="days/018-flip-exhibit/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -511,7 +512,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/019-type-specimen/preview.webp" data-art="days/019-type-specimen/cover.webp"
+                  src="days/019-type-specimen/preview.png" data-art="days/019-type-specimen/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -537,7 +538,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/020-studio-mixing-desk/preview.webp" data-art="days/020-studio-mixing-desk/cover.webp"
+                  src="days/020-studio-mixing-desk/preview.png" data-art="days/020-studio-mixing-desk/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -568,7 +569,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/021-greeting-booth/preview.webp" data-art="days/021-greeting-booth/cover.webp"
+                  src="days/021-greeting-booth/preview.png" data-art="days/021-greeting-booth/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -597,7 +598,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/022-tempo-translator/preview.webp" data-art="days/022-tempo-translator/cover.webp"
+                  src="days/022-tempo-translator/preview.png" data-art="days/022-tempo-translator/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -626,7 +627,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/023-bill-splitter/preview.webp" data-art="days/023-bill-splitter/cover.webp"
+                  src="days/023-bill-splitter/preview.png" data-art="days/023-bill-splitter/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -653,7 +654,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/024-temperature-desk/preview.webp" data-art="days/024-temperature-desk/cover.webp"
+                  src="days/024-temperature-desk/preview.png" data-art="days/024-temperature-desk/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -682,7 +683,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/025-reading-clock/preview.webp" data-art="days/025-reading-clock/cover.webp"
+                  src="days/025-reading-clock/preview.png" data-art="days/025-reading-clock/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -709,7 +710,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/026-swatch-mixer/preview.webp" data-art="days/026-swatch-mixer/cover.webp"
+                  src="days/026-swatch-mixer/preview.png" data-art="days/026-swatch-mixer/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -736,7 +737,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/027-border-workshop/preview.webp" data-art="days/027-border-workshop/cover.webp"
+                  src="days/027-border-workshop/preview.png" data-art="days/027-border-workshop/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -765,7 +766,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/028-frame-counter/preview.webp" data-art="days/028-frame-counter/cover.webp"
+                  src="days/028-frame-counter/preview.png" data-art="days/028-frame-counter/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -792,7 +793,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/029-panorama-crop/preview.webp" data-art="days/029-panorama-crop/cover.webp"
+                  src="days/029-panorama-crop/preview.png" data-art="days/029-panorama-crop/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -819,7 +820,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/030-poster-press/preview.webp" data-art="days/030-poster-press/cover.webp"
+                  src="days/030-poster-press/preview.png" data-art="days/030-poster-press/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -842,7 +843,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/031-click-counter/preview.webp" data-art="days/031-click-counter/cover.webp"
+                  src="days/031-click-counter/preview.png" data-art="days/031-click-counter/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -865,7 +866,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/032-item-list-manager/preview.webp" data-art="days/032-item-list-manager/cover.webp"
+                  src="days/032-item-list-manager/preview.png" data-art="days/032-item-list-manager/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -890,7 +891,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/033-cue-deck/preview.webp" data-art="days/033-cue-deck/cover.webp"
+                  src="days/033-cue-deck/preview.png" data-art="days/033-cue-deck/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -913,7 +914,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/034-pocket-die/preview.webp" data-art="days/034-pocket-die/cover.webp"
+                  src="days/034-pocket-die/preview.png" data-art="days/034-pocket-die/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -936,7 +937,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/035-guess-the-number/preview.webp" data-art="days/035-guess-the-number/cover.webp"
+                  src="days/035-guess-the-number/preview.png" data-art="days/035-guess-the-number/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -964,7 +965,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/036-flashcard-pocket/preview.webp" data-art="days/036-flashcard-pocket/cover.webp"
+                  src="days/036-flashcard-pocket/preview.png" data-art="days/036-flashcard-pocket/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -989,7 +990,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/037-setlist-queue/preview.webp" data-art="days/037-setlist-queue/cover.webp"
+                  src="days/037-setlist-queue/preview.png" data-art="days/037-setlist-queue/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1012,7 +1013,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/038-undo-pad/preview.webp" data-art="days/038-undo-pad/cover.webp"
+                  src="days/038-undo-pad/preview.png" data-art="days/038-undo-pad/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1035,7 +1036,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/039-seat-picker/preview.webp" data-art="days/039-seat-picker/cover.webp"
+                  src="days/039-seat-picker/preview.png" data-art="days/039-seat-picker/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1058,7 +1059,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/040-branching-postcard/preview.webp" data-art="days/040-branching-postcard/cover.webp"
+                  src="days/040-branching-postcard/preview.png" data-art="days/040-branching-postcard/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1089,7 +1090,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/041-title-slugger/preview.webp" data-art="days/041-title-slugger/cover.webp"
+                  src="days/041-title-slugger/preview.png" data-art="days/041-title-slugger/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1116,7 +1117,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/042-alphabet-shelf/preview.webp" data-art="days/042-alphabet-shelf/cover.webp"
+                  src="days/042-alphabet-shelf/preview.png" data-art="days/042-alphabet-shelf/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1145,7 +1146,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/043-tag-press/preview.webp" data-art="days/043-tag-press/cover.webp"
+                  src="days/043-tag-press/preview.png" data-art="days/043-tag-press/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1172,7 +1173,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/044-sound-library/preview.webp" data-art="days/044-sound-library/cover.webp"
+                  src="days/044-sound-library/preview.png" data-art="days/044-sound-library/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1199,7 +1200,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/045-score-bench/preview.webp" data-art="days/045-score-bench/cover.webp"
+                  src="days/045-score-bench/preview.png" data-art="days/045-score-bench/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1226,7 +1227,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/046-word-census/preview.webp" data-art="days/046-word-census/cover.webp"
+                  src="days/046-word-census/preview.png" data-art="days/046-word-census/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1253,7 +1254,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/047-morse-desk/preview.webp" data-art="days/047-morse-desk/cover.webp"
+                  src="days/047-morse-desk/preview.png" data-art="days/047-morse-desk/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1280,7 +1281,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/048-receipt-reader/preview.webp" data-art="days/048-receipt-reader/cover.webp"
+                  src="days/048-receipt-reader/preview.png" data-art="days/048-receipt-reader/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1309,7 +1310,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/049-line-difference/preview.webp" data-art="days/049-line-difference/cover.webp"
+                  src="days/049-line-difference/preview.png" data-art="days/049-line-difference/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1338,7 +1339,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/050-contrast-checker/preview.webp" data-art="days/050-contrast-checker/cover.webp"
+                  src="days/050-contrast-checker/preview.png" data-art="days/050-contrast-checker/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1367,7 +1368,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/051-scratch-journal/preview.webp" data-art="days/051-scratch-journal/cover.webp"
+                  src="days/051-scratch-journal/preview.png" data-art="days/051-scratch-journal/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1396,7 +1397,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/052-theme-cabinet/preview.webp" data-art="days/052-theme-cabinet/cover.webp"
+                  src="days/052-theme-cabinet/preview.png" data-art="days/052-theme-cabinet/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1423,7 +1424,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/053-water-tally/preview.webp" data-art="days/053-water-tally/cover.webp"
+                  src="days/053-water-tally/preview.png" data-art="days/053-water-tally/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1450,7 +1451,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/054-packing-board/preview.webp" data-art="days/054-packing-board/cover.webp"
+                  src="days/054-packing-board/preview.png" data-art="days/054-packing-board/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1477,7 +1478,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/055-budget-envelopes/preview.webp" data-art="days/055-budget-envelopes/cover.webp"
+                  src="days/055-budget-envelopes/preview.png" data-art="days/055-budget-envelopes/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1506,7 +1507,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/056-weekly-rhythm/preview.webp" data-art="days/056-weekly-rhythm/cover.webp"
+                  src="days/056-weekly-rhythm/preview.png" data-art="days/056-weekly-rhythm/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1533,7 +1534,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/057-reading-bookmark/preview.webp" data-art="days/057-reading-bookmark/cover.webp"
+                  src="days/057-reading-bookmark/preview.png" data-art="days/057-reading-bookmark/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1562,7 +1563,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/058-palette-archive/preview.webp" data-art="days/058-palette-archive/cover.webp"
+                  src="days/058-palette-archive/preview.png" data-art="days/058-palette-archive/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1591,7 +1592,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/059-ballot-box/preview.webp" data-art="days/059-ballot-box/cover.webp"
+                  src="days/059-ballot-box/preview.png" data-art="days/059-ballot-box/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1618,7 +1619,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/060-pocket-kanban/preview.webp" data-art="days/060-pocket-kanban/cover.webp"
+                  src="days/060-pocket-kanban/preview.png" data-art="days/060-pocket-kanban/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1645,7 +1646,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/061-graph-paper/preview.webp" data-art="days/061-graph-paper/cover.webp"
+                  src="days/061-graph-paper/preview.png" data-art="days/061-graph-paper/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1672,7 +1673,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/062-rosette-wheel/preview.webp" data-art="days/062-rosette-wheel/cover.webp"
+                  src="days/062-rosette-wheel/preview.png" data-art="days/062-rosette-wheel/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1699,7 +1700,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/063-tide-trace/preview.webp" data-art="days/063-tide-trace/cover.webp"
+                  src="days/063-tide-trace/preview.png" data-art="days/063-tide-trace/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1726,7 +1727,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/064-spirograph-desk/preview.webp" data-art="days/064-spirograph-desk/cover.webp"
+                  src="days/064-spirograph-desk/preview.png" data-art="days/064-spirograph-desk/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1755,7 +1756,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/065-dot-halftone/preview.webp" data-art="days/065-dot-halftone/cover.webp"
+                  src="days/065-dot-halftone/preview.png" data-art="days/065-dot-halftone/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1782,7 +1783,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/066-terrain-seed/preview.webp" data-art="days/066-terrain-seed/cover.webp"
+                  src="days/066-terrain-seed/preview.png" data-art="days/066-terrain-seed/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1809,7 +1810,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/067-fractal-orchard/preview.webp" data-art="days/067-fractal-orchard/cover.webp"
+                  src="days/067-fractal-orchard/preview.png" data-art="days/067-fractal-orchard/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1838,7 +1839,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/068-paper-ball-arc/preview.webp" data-art="days/068-paper-ball-arc/cover.webp"
+                  src="days/068-paper-ball-arc/preview.png" data-art="days/068-paper-ball-arc/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1870,7 +1871,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/069-polar-clockface/preview.webp" data-art="days/069-polar-clockface/cover.webp"
+                  src="days/069-polar-clockface/preview.png" data-art="days/069-polar-clockface/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1899,7 +1900,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/070-ink-pad/preview.webp" data-art="days/070-ink-pad/cover.webp"
+                  src="days/070-ink-pad/preview.png" data-art="days/070-ink-pad/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1926,7 +1927,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/071-split-stopwatch/preview.webp" data-art="days/071-split-stopwatch/cover.webp"
+                  src="days/071-split-stopwatch/preview.png" data-art="days/071-split-stopwatch/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1955,7 +1956,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/072-pocket-pomodoro/preview.webp" data-art="days/072-pocket-pomodoro/cover.webp"
+                  src="days/072-pocket-pomodoro/preview.png" data-art="days/072-pocket-pomodoro/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -1984,7 +1985,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/073-reaction-light/preview.webp" data-art="days/073-reaction-light/cover.webp"
+                  src="days/073-reaction-light/preview.png" data-art="days/073-reaction-light/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2013,7 +2014,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/074-tap-tempo/preview.webp" data-art="days/074-tap-tempo/cover.webp"
+                  src="days/074-tap-tempo/preview.png" data-art="days/074-tap-tempo/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2040,7 +2041,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/075-tuning-fork/preview.webp" data-art="days/075-tuning-fork/cover.webp"
+                  src="days/075-tuning-fork/preview.png" data-art="days/075-tuning-fork/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2067,7 +2068,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/076-pocket-piano/preview.webp" data-art="days/076-pocket-piano/cover.webp"
+                  src="days/076-pocket-piano/preview.png" data-art="days/076-pocket-piano/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2094,7 +2095,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/077-visual-metronome/preview.webp" data-art="days/077-visual-metronome/cover.webp"
+                  src="days/077-visual-metronome/preview.png" data-art="days/077-visual-metronome/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2123,7 +2124,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/078-echo-pads/preview.webp" data-art="days/078-echo-pads/cover.webp"
+                  src="days/078-echo-pads/preview.png" data-art="days/078-echo-pads/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2153,7 +2154,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/079-easing-race/preview.webp" data-art="days/079-easing-race/cover.webp"
+                  src="days/079-easing-race/preview.png" data-art="days/079-easing-race/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2180,7 +2181,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/080-rhythm-lane/preview.webp" data-art="days/080-rhythm-lane/cover.webp"
+                  src="days/080-rhythm-lane/preview.png" data-art="days/080-rhythm-lane/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2207,7 +2208,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/081-binary-hunt/preview.webp" data-art="days/081-binary-hunt/cover.webp"
+                  src="days/081-binary-hunt/preview.png" data-art="days/081-binary-hunt/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2234,7 +2235,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/082-insertion-bench/preview.webp" data-art="days/082-insertion-bench/cover.webp"
+                  src="days/082-insertion-bench/preview.png" data-art="days/082-insertion-bench/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2263,7 +2264,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/083-merge-studio/preview.webp" data-art="days/083-merge-studio/cover.webp"
+                  src="days/083-merge-studio/preview.png" data-art="days/083-merge-studio/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2290,7 +2291,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/084-run-length-press/preview.webp" data-art="days/084-run-length-press/cover.webp"
+                  src="days/084-run-length-press/preview.png" data-art="days/084-run-length-press/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2321,7 +2322,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/085-bracket-inspector/preview.webp" data-art="days/085-bracket-inspector/cover.webp"
+                  src="days/085-bracket-inspector/preview.png" data-art="days/085-bracket-inspector/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2350,7 +2351,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/086-change-desk/preview.webp" data-art="days/086-change-desk/cover.webp"
+                  src="days/086-change-desk/preview.png" data-art="days/086-change-desk/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2377,7 +2378,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/087-transit-finder/preview.webp" data-art="days/087-transit-finder/cover.webp"
+                  src="days/087-transit-finder/preview.png" data-art="days/087-transit-finder/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2406,7 +2407,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/088-edit-distance/preview.webp" data-art="days/088-edit-distance/cover.webp"
+                  src="days/088-edit-distance/preview.png" data-art="days/088-edit-distance/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2433,7 +2434,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/089-flood-tiles/preview.webp" data-art="days/089-flood-tiles/cover.webp"
+                  src="days/089-flood-tiles/preview.png" data-art="days/089-flood-tiles/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2460,7 +2461,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/090-life-garden/preview.webp" data-art="days/090-life-garden/cover.webp"
+                  src="days/090-life-garden/preview.png" data-art="days/090-life-garden/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2487,7 +2488,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/091-memory-grid/preview.webp" data-art="days/091-memory-grid/cover.webp"
+                  src="days/091-memory-grid/preview.png" data-art="days/091-memory-grid/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2519,7 +2520,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/092-lights-out-studio/preview.webp" data-art="days/092-lights-out-studio/cover.webp"
+                  src="days/092-lights-out-studio/preview.png" data-art="days/092-lights-out-studio/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2550,7 +2551,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/093-maze-carver/preview.webp" data-art="days/093-maze-carver/cover.webp"
+                  src="days/093-maze-carver/preview.png" data-art="days/093-maze-carver/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2579,7 +2580,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/094-sprite-stamp/preview.webp" data-art="days/094-sprite-stamp/cover.webp"
+                  src="days/094-sprite-stamp/preview.png" data-art="days/094-sprite-stamp/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2608,7 +2609,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/095-eight-step-groove/preview.webp" data-art="days/095-eight-step-groove/cover.webp"
+                  src="days/095-eight-step-groove/preview.png" data-art="days/095-eight-step-groove/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2639,7 +2640,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/096-stage-plotter/preview.webp" data-art="days/096-stage-plotter/cover.webp"
+                  src="days/096-stage-plotter/preview.png" data-art="days/096-stage-plotter/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2671,7 +2672,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/097-studio-scheduler/preview.webp" data-art="days/097-studio-scheduler/cover.webp"
+                  src="days/097-studio-scheduler/preview.png" data-art="days/097-studio-scheduler/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2702,7 +2703,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/098-particle-fountain/preview.webp" data-art="days/098-particle-fountain/cover.webp"
+                  src="days/098-particle-fountain/preview.png" data-art="days/098-particle-fountain/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2736,7 +2737,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/099-brick-rehearsal/preview.webp" data-art="days/099-brick-rehearsal/cover.webp"
+                  src="days/099-brick-rehearsal/preview.png" data-art="days/099-brick-rehearsal/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2767,7 +2768,7 @@
                   loading="lazy"
                   width="800"
                   height="480"
-                  src="days/100-math-bomb/preview.webp" data-art="days/100-math-bomb/cover.webp"
+                  src="days/100-math-bomb/preview.png" data-art="days/100-math-bomb/cover.png"
                   alt=""
               /></a>
               <div class="copy">
@@ -2820,5 +2821,6 @@
       document.querySelector("#section").onchange = filter;
     </script>
   <script src="thumbnails.js"></script>
+  <script type="module" src="library.js"></script>
   </body>
 </html>

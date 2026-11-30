@@ -14,11 +14,11 @@ Start with any modern browser and a text editor. The complete working example is
 
 ## Screenshots
 
-![Pete’s first page — desktop view](screenshots/desktop.webp)
+![Pete’s first page — desktop view](screenshots/desktop.png)
 
-![Pete’s first page — phone layout](screenshots/mobile.webp)
+![Pete’s first page — phone layout](screenshots/mobile.png)
 
-![Pete’s first page — project detail](screenshots/detail.webp)
+![Pete’s first page — project detail](screenshots/detail.png)
 
 ## Build it
 

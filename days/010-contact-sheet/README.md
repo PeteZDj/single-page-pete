@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Contact sheet — desktop view](screenshots/desktop.webp)
+![Contact sheet — desktop view](screenshots/desktop.png)
 
-![Contact sheet — phone layout](screenshots/mobile.webp)
+![Contact sheet — phone layout](screenshots/mobile.png)
 
-![Contact sheet — project detail](screenshots/detail.webp)
+![Contact sheet — project detail](screenshots/detail.png)
 
 ## Build it
 

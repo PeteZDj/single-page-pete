@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Pocket Pomodoro — desktop view](screenshots/desktop.webp)
+![Pocket Pomodoro — desktop view](screenshots/desktop.png)
 
-![Pocket Pomodoro — phone layout](screenshots/mobile.webp)
+![Pocket Pomodoro — phone layout](screenshots/mobile.png)
 
-![Pocket Pomodoro — project detail](screenshots/detail.webp)
+![Pocket Pomodoro — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -1,6 +1,6 @@
 // Edited HTML executes inside an opaque-origin iframe. Only the current frame can report results.
 // Its storage is scoped to this project, including while it tests the persistence lessons.
-function connectPreview(runId, initialStorage) {
+function connectPreview(runId, initialStorage, initialScroll) {
   const send = (type, value) =>
     parent.postMessage({ channel: "spp-studio", runId, type, value }, "*");
   const data = new Map(Object.entries(initialStorage));
@@ -44,6 +44,37 @@ function connectPreview(runId, initialStorage) {
     if (courseNav?.querySelector('a[href="../../index.html"]'))
       courseNav.style.display = "none";
   });
+  // Live edits rebuild the document. Keep the part the learner was inspecting in view.
+  window.addEventListener("load", () => {
+    if (initialScroll > 0) window.scrollTo(0, initialScroll);
+    let pending = false;
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (pending) return;
+        pending = true;
+        requestAnimationFrame(() => {
+          pending = false;
+          send("scroll", window.scrollY);
+        });
+      },
+      { passive: true },
+    );
+  });
+  window.addEventListener("message", (event) => {
+    if (
+      event.source !== parent ||
+      event.data?.channel !== "spp-studio" ||
+      event.data.action !== "show-project"
+    )
+      return;
+    const project = document.querySelector(".lesson");
+    if (project)
+      window.scrollTo(
+        0,
+        window.scrollY + project.getBoundingClientRect().top - 12,
+      );
+  });
 }
 
 async function runChecks(check, runId) {
@@ -85,7 +116,13 @@ function script(body) {
   return "<script>" + body.replace(/<\/script/gi, "<\\/script") + "</script>";
 }
 
-export function buildDocument(source, runId, initialStorage, check) {
+export function buildDocument(
+  source,
+  runId,
+  initialStorage,
+  check,
+  initialScroll = 0,
+) {
   const policy =
     "<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data:; form-action 'none'; base-uri 'none'\">";
   const bridge = script(
@@ -95,6 +132,8 @@ export function buildDocument(source, runId, initialStorage, check) {
       runId +
       "," +
       JSON.stringify(initialStorage) +
+      "," +
+      JSON.stringify(initialScroll) +
       ")",
   );
   const before = source.match(/<head(?:\s[^>]*)?>/i);

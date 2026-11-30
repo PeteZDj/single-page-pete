@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Studio mixing desk — desktop view](screenshots/desktop.webp)
+![Studio mixing desk — desktop view](screenshots/desktop.png)
 
-![Studio mixing desk — phone layout](screenshots/mobile.webp)
+![Studio mixing desk — phone layout](screenshots/mobile.png)
 
-![Studio mixing desk — project detail](screenshots/detail.webp)
+![Studio mixing desk — project detail](screenshots/detail.png)
 
 ## Build it
 

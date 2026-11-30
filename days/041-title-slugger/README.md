@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Title slugger — desktop view](screenshots/desktop.webp)
+![Title slugger — desktop view](screenshots/desktop.png)
 
-![Title slugger — phone layout](screenshots/mobile.webp)
+![Title slugger — phone layout](screenshots/mobile.png)
 
-![Title slugger — project detail](screenshots/detail.webp)
+![Title slugger — project detail](screenshots/detail.png)
 
 ## Build it
 

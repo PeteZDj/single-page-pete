@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Ink pad — desktop view](screenshots/desktop.webp)
+![Ink pad — desktop view](screenshots/desktop.png)
 
-![Ink pad — phone layout](screenshots/mobile.webp)
+![Ink pad — phone layout](screenshots/mobile.png)
 
-![Ink pad — project detail](screenshots/detail.webp)
+![Ink pad — project detail](screenshots/detail.png)
 
 ## Build it
 

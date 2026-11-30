@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Bill splitter — desktop view](screenshots/desktop.webp)
+![Bill splitter — desktop view](screenshots/desktop.png)
 
-![Bill splitter — phone layout](screenshots/mobile.webp)
+![Bill splitter — phone layout](screenshots/mobile.png)
 
-![Bill splitter — project detail](screenshots/detail.webp)
+![Bill splitter — project detail](screenshots/detail.png)
 
 ## Build it
 

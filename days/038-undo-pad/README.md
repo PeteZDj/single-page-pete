@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Undo pad — desktop view](screenshots/desktop.webp)
+![Undo pad — desktop view](screenshots/desktop.png)
 
-![Undo pad — phone layout](screenshots/mobile.webp)
+![Undo pad — phone layout](screenshots/mobile.png)
 
-![Undo pad — project detail](screenshots/detail.webp)
+![Undo pad — project detail](screenshots/detail.png)
 
 ## Build it
 

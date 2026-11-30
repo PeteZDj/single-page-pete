@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Lunch counter — desktop view](screenshots/desktop.webp)
+![Lunch counter — desktop view](screenshots/desktop.png)
 
-![Lunch counter — phone layout](screenshots/mobile.webp)
+![Lunch counter — phone layout](screenshots/mobile.png)
 
-![Lunch counter — project detail](screenshots/detail.webp)
+![Lunch counter — project detail](screenshots/detail.png)
 
 ## Build it
 

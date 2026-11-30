@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Transit finder — desktop view](screenshots/desktop.webp)
+![Transit finder — desktop view](screenshots/desktop.png)
 
-![Transit finder — phone layout](screenshots/mobile.webp)
+![Transit finder — phone layout](screenshots/mobile.png)
 
-![Transit finder — project detail](screenshots/detail.webp)
+![Transit finder — project detail](screenshots/detail.png)
 
 ## Build it
 

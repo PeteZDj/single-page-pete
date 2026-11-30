@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Score bench — desktop view](screenshots/desktop.webp)
+![Score bench — desktop view](screenshots/desktop.png)
 
-![Score bench — phone layout](screenshots/mobile.webp)
+![Score bench — phone layout](screenshots/mobile.png)
 
-![Score bench — project detail](screenshots/detail.webp)
+![Score bench — project detail](screenshots/detail.png)
 
 ## Build it
 

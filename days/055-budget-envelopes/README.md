@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Budget envelopes — desktop view](screenshots/desktop.webp)
+![Budget envelopes — desktop view](screenshots/desktop.png)
 
-![Budget envelopes — phone layout](screenshots/mobile.webp)
+![Budget envelopes — phone layout](screenshots/mobile.png)
 
-![Budget envelopes — project detail](screenshots/detail.webp)
+![Budget envelopes — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Packing board — desktop view](screenshots/desktop.webp)
+![Packing board — desktop view](screenshots/desktop.png)
 
-![Packing board — phone layout](screenshots/mobile.webp)
+![Packing board — phone layout](screenshots/mobile.png)
 
-![Packing board — project detail](screenshots/detail.webp)
+![Packing board — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Studio scheduler — desktop view](screenshots/desktop.webp)
+![Studio scheduler — desktop view](screenshots/desktop.png)
 
-![Studio scheduler — phone layout](screenshots/mobile.webp)
+![Studio scheduler — phone layout](screenshots/mobile.png)
 
-![Studio scheduler — project detail](screenshots/detail.webp)
+![Studio scheduler — project detail](screenshots/detail.png)
 
 ## Build it
 

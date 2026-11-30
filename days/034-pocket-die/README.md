@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Pocket die — desktop view](screenshots/desktop.webp)
+![Pocket die — desktop view](screenshots/desktop.png)
 
-![Pocket die — phone layout](screenshots/mobile.webp)
+![Pocket die — phone layout](screenshots/mobile.png)
 
-![Pocket die — project detail](screenshots/detail.webp)
+![Pocket die — project detail](screenshots/detail.png)
 
 ## Build it
 

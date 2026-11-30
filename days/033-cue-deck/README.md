@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Cue deck — desktop view](screenshots/desktop.webp)
+![Cue deck — desktop view](screenshots/desktop.png)
 
-![Cue deck — phone layout](screenshots/mobile.webp)
+![Cue deck — phone layout](screenshots/mobile.png)
 
-![Cue deck — project detail](screenshots/detail.webp)
+![Cue deck — project detail](screenshots/detail.png)
 
 ## Build it
 

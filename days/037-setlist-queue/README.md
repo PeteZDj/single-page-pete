@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Setlist queue — desktop view](screenshots/desktop.webp)
+![Setlist queue — desktop view](screenshots/desktop.png)
 
-![Setlist queue — phone layout](screenshots/mobile.webp)
+![Setlist queue — phone layout](screenshots/mobile.png)
 
-![Setlist queue — project detail](screenshots/detail.webp)
+![Setlist queue — project detail](screenshots/detail.png)
 
 ## Build it
 

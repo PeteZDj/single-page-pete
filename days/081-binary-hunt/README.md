@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Binary hunt — desktop view](screenshots/desktop.webp)
+![Binary hunt — desktop view](screenshots/desktop.png)
 
-![Binary hunt — phone layout](screenshots/mobile.webp)
+![Binary hunt — phone layout](screenshots/mobile.png)
 
-![Binary hunt — project detail](screenshots/detail.webp)
+![Binary hunt — project detail](screenshots/detail.png)
 
 ## Build it
 

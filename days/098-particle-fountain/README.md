@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Particle fountain — desktop view](screenshots/desktop.webp)
+![Particle fountain — desktop view](screenshots/desktop.png)
 
-![Particle fountain — phone layout](screenshots/mobile.webp)
+![Particle fountain — phone layout](screenshots/mobile.png)
 
-![Particle fountain — project detail](screenshots/detail.webp)
+![Particle fountain — project detail](screenshots/detail.png)
 
 ## Build it
 

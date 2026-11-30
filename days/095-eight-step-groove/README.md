@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Eight-step groove — desktop view](screenshots/desktop.webp)
+![Eight-step groove — desktop view](screenshots/desktop.png)
 
-![Eight-step groove — phone layout](screenshots/mobile.webp)
+![Eight-step groove — phone layout](screenshots/mobile.png)
 
-![Eight-step groove — project detail](screenshots/detail.webp)
+![Eight-step groove — project detail](screenshots/detail.png)
 
 ## Build it
 

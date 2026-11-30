@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Seat picker — desktop view](screenshots/desktop.webp)
+![Seat picker — desktop view](screenshots/desktop.png)
 
-![Seat picker — phone layout](screenshots/mobile.webp)
+![Seat picker — phone layout](screenshots/mobile.png)
 
-![Seat picker — project detail](screenshots/detail.webp)
+![Seat picker — project detail](screenshots/detail.png)
 
 ## Build it
 

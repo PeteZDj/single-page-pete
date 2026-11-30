@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Edit distance — desktop view](screenshots/desktop.webp)
+![Edit distance — desktop view](screenshots/desktop.png)
 
-![Edit distance — phone layout](screenshots/mobile.webp)
+![Edit distance — phone layout](screenshots/mobile.png)
 
-![Edit distance — project detail](screenshots/detail.webp)
+![Edit distance — project detail](screenshots/detail.png)
 
 ## Build it
 

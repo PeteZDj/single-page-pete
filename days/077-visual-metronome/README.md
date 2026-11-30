@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Visual metronome — desktop view](screenshots/desktop.webp)
+![Visual metronome — desktop view](screenshots/desktop.png)
 
-![Visual metronome — phone layout](screenshots/mobile.webp)
+![Visual metronome — phone layout](screenshots/mobile.png)
 
-![Visual metronome — project detail](screenshots/detail.webp)
+![Visual metronome — project detail](screenshots/detail.png)
 
 ## Build it
 

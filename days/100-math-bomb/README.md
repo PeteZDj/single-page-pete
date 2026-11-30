@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Math Bomb — desktop view](screenshots/desktop.webp)
+![Math Bomb — desktop view](screenshots/desktop.png)
 
-![Math Bomb — phone layout](screenshots/mobile.webp)
+![Math Bomb — phone layout](screenshots/mobile.png)
 
-![Math Bomb — project detail](screenshots/detail.webp)
+![Math Bomb — project detail](screenshots/detail.png)
 
 ## Build it
 

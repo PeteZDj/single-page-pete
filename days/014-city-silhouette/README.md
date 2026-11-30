@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![City silhouette — desktop view](screenshots/desktop.webp)
+![City silhouette — desktop view](screenshots/desktop.png)
 
-![City silhouette — phone layout](screenshots/mobile.webp)
+![City silhouette — phone layout](screenshots/mobile.png)
 
-![City silhouette — project detail](screenshots/detail.webp)
+![City silhouette — project detail](screenshots/detail.png)
 
 ## Build it
 

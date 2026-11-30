@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Flashcard pocket — desktop view](screenshots/desktop.webp)
+![Flashcard pocket — desktop view](screenshots/desktop.png)
 
-![Flashcard pocket — phone layout](screenshots/mobile.webp)
+![Flashcard pocket — phone layout](screenshots/mobile.png)
 
-![Flashcard pocket — project detail](screenshots/detail.webp)
+![Flashcard pocket — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Merge studio — desktop view](screenshots/desktop.webp)
+![Merge studio — desktop view](screenshots/desktop.png)
 
-![Merge studio — phone layout](screenshots/mobile.webp)
+![Merge studio — phone layout](screenshots/mobile.png)
 
-![Merge studio — project detail](screenshots/detail.webp)
+![Merge studio — project detail](screenshots/detail.png)
 
 ## Build it
 

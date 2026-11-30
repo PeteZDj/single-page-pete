@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Rosette wheel — desktop view](screenshots/desktop.webp)
+![Rosette wheel — desktop view](screenshots/desktop.png)
 
-![Rosette wheel — phone layout](screenshots/mobile.webp)
+![Rosette wheel — phone layout](screenshots/mobile.png)
 
-![Rosette wheel — project detail](screenshots/detail.webp)
+![Rosette wheel — project detail](screenshots/detail.png)
 
 ## Build it
 

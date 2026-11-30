@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Greeting booth — desktop view](screenshots/desktop.webp)
+![Greeting booth — desktop view](screenshots/desktop.png)
 
-![Greeting booth — phone layout](screenshots/mobile.webp)
+![Greeting booth — phone layout](screenshots/mobile.png)
 
-![Greeting booth — project detail](screenshots/detail.webp)
+![Greeting booth — project detail](screenshots/detail.png)
 
 ## Build it
 

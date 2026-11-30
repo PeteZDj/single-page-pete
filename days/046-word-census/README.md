@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Word census — desktop view](screenshots/desktop.webp)
+![Word census — desktop view](screenshots/desktop.png)
 
-![Word census — phone layout](screenshots/mobile.webp)
+![Word census — phone layout](screenshots/mobile.png)
 
-![Word census — project detail](screenshots/detail.webp)
+![Word census — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Stage plotter — desktop view](screenshots/desktop.webp)
+![Stage plotter — desktop view](screenshots/desktop.png)
 
-![Stage plotter — phone layout](screenshots/mobile.webp)
+![Stage plotter — phone layout](screenshots/mobile.png)
 
-![Stage plotter — project detail](screenshots/detail.webp)
+![Stage plotter — project detail](screenshots/detail.png)
 
 ## Build it
 

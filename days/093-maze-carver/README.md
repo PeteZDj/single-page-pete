@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Maze carver — desktop view](screenshots/desktop.webp)
+![Maze carver — desktop view](screenshots/desktop.png)
 
-![Maze carver — phone layout](screenshots/mobile.webp)
+![Maze carver — phone layout](screenshots/mobile.png)
 
-![Maze carver — project detail](screenshots/detail.webp)
+![Maze carver — project detail](screenshots/detail.png)
 
 ## Build it
 

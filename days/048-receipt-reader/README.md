@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Receipt reader — desktop view](screenshots/desktop.webp)
+![Receipt reader — desktop view](screenshots/desktop.png)
 
-![Receipt reader — phone layout](screenshots/mobile.webp)
+![Receipt reader — phone layout](screenshots/mobile.png)
 
-![Receipt reader — project detail](screenshots/detail.webp)
+![Receipt reader — project detail](screenshots/detail.png)
 
 ## Build it
 

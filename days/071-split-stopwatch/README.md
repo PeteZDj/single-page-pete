@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Split stopwatch — desktop view](screenshots/desktop.webp)
+![Split stopwatch — desktop view](screenshots/desktop.png)
 
-![Split stopwatch — phone layout](screenshots/mobile.webp)
+![Split stopwatch — phone layout](screenshots/mobile.png)
 
-![Split stopwatch — project detail](screenshots/detail.webp)
+![Split stopwatch — project detail](screenshots/detail.png)
 
 ## Build it
 

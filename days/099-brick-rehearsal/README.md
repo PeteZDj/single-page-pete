@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Brick rehearsal — desktop view](screenshots/desktop.webp)
+![Brick rehearsal — desktop view](screenshots/desktop.png)
 
-![Brick rehearsal — phone layout](screenshots/mobile.webp)
+![Brick rehearsal — phone layout](screenshots/mobile.png)
 
-![Brick rehearsal — project detail](screenshots/detail.webp)
+![Brick rehearsal — project detail](screenshots/detail.png)
 
 ## Build it
 

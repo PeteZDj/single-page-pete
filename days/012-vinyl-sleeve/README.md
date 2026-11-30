@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Vinyl sleeve — desktop view](screenshots/desktop.webp)
+![Vinyl sleeve — desktop view](screenshots/desktop.png)
 
-![Vinyl sleeve — phone layout](screenshots/mobile.webp)
+![Vinyl sleeve — phone layout](screenshots/mobile.png)
 
-![Vinyl sleeve — project detail](screenshots/detail.webp)
+![Vinyl sleeve — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Listening notes — desktop view](screenshots/desktop.webp)
+![Listening notes — desktop view](screenshots/desktop.png)
 
-![Listening notes — phone layout](screenshots/mobile.webp)
+![Listening notes — phone layout](screenshots/mobile.png)
 
-![Listening notes — project detail](screenshots/detail.webp)
+![Listening notes — project detail](screenshots/detail.png)
 
 ## Build it
 

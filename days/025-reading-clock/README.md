@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Reading clock — desktop view](screenshots/desktop.webp)
+![Reading clock — desktop view](screenshots/desktop.png)
 
-![Reading clock — phone layout](screenshots/mobile.webp)
+![Reading clock — phone layout](screenshots/mobile.png)
 
-![Reading clock — project detail](screenshots/detail.webp)
+![Reading clock — project detail](screenshots/detail.png)
 
 ## Build it
 

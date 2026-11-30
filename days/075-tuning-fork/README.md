@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Tuning fork — desktop view](screenshots/desktop.webp)
+![Tuning fork — desktop view](screenshots/desktop.png)
 
-![Tuning fork — phone layout](screenshots/mobile.webp)
+![Tuning fork — phone layout](screenshots/mobile.png)
 
-![Tuning fork — project detail](screenshots/detail.webp)
+![Tuning fork — project detail](screenshots/detail.png)
 
 ## Build it
 

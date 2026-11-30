@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Easing race — desktop view](screenshots/desktop.webp)
+![Easing race — desktop view](screenshots/desktop.png)
 
-![Easing race — phone layout](screenshots/mobile.webp)
+![Easing race — phone layout](screenshots/mobile.png)
 
-![Easing race — project detail](screenshots/detail.webp)
+![Easing race — project detail](screenshots/detail.png)
 
 ## Build it
 

@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Swatch mixer — desktop view](screenshots/desktop.webp)
+![Swatch mixer — desktop view](screenshots/desktop.png)
 
-![Swatch mixer — phone layout](screenshots/mobile.webp)
+![Swatch mixer — phone layout](screenshots/mobile.png)
 
-![Swatch mixer — project detail](screenshots/detail.webp)
+![Swatch mixer — project detail](screenshots/detail.png)
 
 ## Build it
 

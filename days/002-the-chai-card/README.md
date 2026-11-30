@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![The chai card — desktop view](screenshots/desktop.webp)
+![The chai card — desktop view](screenshots/desktop.png)
 
-![The chai card — phone layout](screenshots/mobile.webp)
+![The chai card — phone layout](screenshots/mobile.png)
 
-![The chai card — project detail](screenshots/detail.webp)
+![The chai card — project detail](screenshots/detail.png)
 
 ## Build it
 

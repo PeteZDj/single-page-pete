@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Signal flags — desktop view](screenshots/desktop.webp)
+![Signal flags — desktop view](screenshots/desktop.png)
 
-![Signal flags — phone layout](screenshots/mobile.webp)
+![Signal flags — phone layout](screenshots/mobile.png)
 
-![Signal flags — project detail](screenshots/detail.webp)
+![Signal flags — project detail](screenshots/detail.png)
 
 ## Build it
 

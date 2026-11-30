@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Dot halftone — desktop view](screenshots/desktop.webp)
+![Dot halftone — desktop view](screenshots/desktop.png)
 
-![Dot halftone — phone layout](screenshots/mobile.webp)
+![Dot halftone — phone layout](screenshots/mobile.png)
 
-![Dot halftone — project detail](screenshots/detail.webp)
+![Dot halftone — project detail](screenshots/detail.png)
 
 ## Build it
 

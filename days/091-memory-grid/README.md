@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Memory grid — desktop view](screenshots/desktop.webp)
+![Memory grid — desktop view](screenshots/desktop.png)
 
-![Memory grid — phone layout](screenshots/mobile.webp)
+![Memory grid — phone layout](screenshots/mobile.png)
 
-![Memory grid — project detail](screenshots/detail.webp)
+![Memory grid — project detail](screenshots/detail.png)
 
 ## Build it
 

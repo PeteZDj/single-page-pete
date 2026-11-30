@@ -1,10 +1,21 @@
 import { exercises } from "./exercises.js";
 import { buildDocument } from "./preview.js";
+import { createCoach } from "./coach.js";
+import { attachEditorTools } from "./editor-tools.js";
 
 const byId = (id) => document.getElementById(id);
 const day = Number(new URLSearchParams(location.search).get("day") || 1);
 const draftKey = "spp-studio:draft:" + day;
 const previewKey = "spp-studio:storage:" + day;
+let coach, editorTools, targetAnchor, previewTimer;
+let previewScroll = 0;
+function showPane(name) {
+  document.querySelector(".workspace").dataset.pane = name;
+  for (const button of byId("mobile-panes").querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.panel === name));
+  }
+  if (editor) editor.refresh();
+}
 let editor,
   exercise,
   finished,
@@ -55,6 +66,7 @@ function stopCheck() {
   byId("check").disabled = false;
 }
 function startFrame(test = false) {
+  clearTimeout(previewTimer);
   stopCheck();
   const id = ++runId;
   errors = [];
@@ -68,6 +80,7 @@ function startFrame(test = false) {
     id,
     test ? {} : previewData,
     test ? exercise.check : null,
+    test ? 0 : previewScroll,
   );
   frame.onload = () => {
     if (id === runId && !checking && !errors.length)
@@ -95,6 +108,13 @@ window.addEventListener("message", (event) => {
     message.runId !== runId
   )
     return;
+  if (
+    message.type === "scroll" &&
+    !checking &&
+    Number.isFinite(message.value)
+  ) {
+    previewScroll = Math.max(0, message.value);
+  }
   if (
     message.type === "storage" &&
     !checking &&
@@ -128,6 +148,7 @@ window.addEventListener("message", (event) => {
     byId("summary").textContent =
       passed + " of " + rows.length + " checks passed.";
     byId("next").hidden = !rows.length || passed !== rows.length;
+    coach.result(rows);
   }
 });
 
@@ -135,11 +156,6 @@ async function fetchText(path) {
   const res = await fetch(path);
   if (!res.ok) throw new Error("Could not load " + path);
   return res.text();
-}
-function locate(focus = true) {
-  editor.setCursor({ line: Math.min(targetLine, editor.lastLine()), ch: 0 });
-  editor.scrollIntoView(editor.getCursor(), 90);
-  if (focus) editor.focus();
 }
 function openReference() {
   byId("reference-code").textContent = finished;
@@ -190,10 +206,10 @@ async function init() {
   byId("title").textContent = lesson.title;
   byId("section").textContent =
     "Day " + String(day).padStart(3, "0") + " / " + lesson.section;
-  for (const key of ["goal", "manual", "hint"])
-    byId(key).textContent = lesson[key];
+  for (const key of ["goal", "manual"]) byId(key).textContent = lesson[key];
   byId("task").textContent = exercise.task;
-  byId("goal-image").src = folder + "preview.webp";
+  coach = createCoach(lessons, day, exercise);
+  byId("goal-image").src = folder + "preview.png";
   for (const step of lesson.steps) {
     const li = document.createElement("li");
     li.textContent = step;
@@ -228,13 +244,59 @@ async function init() {
     extraKeys: {
       "Ctrl-Enter": () => startFrame(),
       "Cmd-Enter": () => startFrame(),
+      "Shift-Ctrl-Enter": () => {
+        editorTools.restoreWorkspace();
+        showPane("output");
+        startFrame(true);
+      },
+      "Shift-Cmd-Enter": () => {
+        editorTools.restoreWorkspace();
+        showPane("output");
+        startFrame(true);
+      },
       Esc: () => byId("solution").focus(),
     },
   });
   byId("saved").textContent =
     saved === null ? "Starter code" : "Draft restored";
-  editor.addLineClass(targetLine, "background", "exercise-line");
-  locate(false);
+  // The preceding line also anchors a restored draft when the learner inserted lines above the edit.
+  function markTarget() {
+    const previous = starter.split("\n")[targetLine - 1];
+    const lines = editor.getValue().split("\n");
+    const near = lines.reduce(
+      (best, line, i) =>
+        previous?.trim() &&
+        line === previous &&
+        Math.abs(i + 1 - targetLine) < Math.abs(best - targetLine)
+          ? i + 1
+          : best,
+      Infinity,
+    );
+    const line = Math.min(
+      Number.isFinite(near) ? near : targetLine,
+      editor.lastLine(),
+    );
+    if (targetAnchor)
+      editor.removeLineClass(targetAnchor, "background", "exercise-line");
+    targetAnchor = editor.addLineClass(line, "background", "exercise-line");
+    return line;
+  }
+  markTarget();
+  editorTools = attachEditorTools(
+    editor,
+    () => editor.getLineNumber(targetAnchor) ?? markTarget(),
+    exercise.starter.split("\n").length,
+    read,
+    write,
+  );
+  editorTools.focusEdit(false);
+  const live = byId("live");
+  live.checked = read("spp-editor:live") !== "off";
+  live.onchange = () => {
+    write("spp-editor:live", live.checked ? "on" : "off");
+    clearTimeout(previewTimer);
+    if (live.checked) startFrame();
+  };
   editor.on("change", () => {
     revision++;
     byId("saved").textContent = write(draftKey, editor.getValue())
@@ -247,10 +309,26 @@ async function init() {
     }
     byId("preview-state").textContent = "Edits to run";
     clearResults("Run checks for this version.");
+    clearTimeout(previewTimer);
+    if (live.checked) previewTimer = setTimeout(() => startFrame(), 600);
   });
   byId("run").onclick = () => startFrame();
   byId("check").onclick = () => startFrame(true);
-  byId("locate").onclick = () => locate();
+  for (const button of byId("mobile-panes").querySelectorAll("button")) {
+    button.onclick = () => {
+      editorTools.restoreWorkspace();
+      showPane(button.dataset.panel);
+    };
+  }
+  byId("locate").onclick = () => {
+    showPane("editor");
+    editorTools.focusEdit();
+    if (!checking)
+      activeFrame?.contentWindow.postMessage(
+        { channel: "spp-studio", action: "show-project" },
+        "*",
+      );
+  };
   byId("solution").onclick = openReference;
   byId("close-solution").onclick = () => byId("reference").close();
   byId("reset").onclick = () => {
@@ -259,8 +337,10 @@ async function init() {
   };
   byId("confirm-reset").onclose = () => {
     if (byId("confirm-reset").returnValue !== "reset") return;
+    editorTools.fullFile();
     editor.setValue(starter);
-    locate(false);
+    markTarget();
+    editorTools.focusEdit(false);
     startFrame();
   };
   byId("download").onclick = () => {

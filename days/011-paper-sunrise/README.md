@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Paper sunrise — desktop view](screenshots/desktop.webp)
+![Paper sunrise — desktop view](screenshots/desktop.png)
 
-![Paper sunrise — phone layout](screenshots/mobile.webp)
+![Paper sunrise — phone layout](screenshots/mobile.png)
 
-![Paper sunrise — project detail](screenshots/detail.webp)
+![Paper sunrise — project detail](screenshots/detail.png)
 
 ## Build it
 

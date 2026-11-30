@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Panorama crop — desktop view](screenshots/desktop.webp)
+![Panorama crop — desktop view](screenshots/desktop.png)
 
-![Panorama crop — phone layout](screenshots/mobile.webp)
+![Panorama crop — phone layout](screenshots/mobile.png)
 
-![Panorama crop — project detail](screenshots/detail.webp)
+![Panorama crop — project detail](screenshots/detail.png)
 
 ## Build it
 

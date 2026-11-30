@@ -14,11 +14,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Orbit study — desktop view](screenshots/desktop.webp)
+![Orbit study — desktop view](screenshots/desktop.png)
 
-![Orbit study — phone layout](screenshots/mobile.webp)
+![Orbit study — phone layout](screenshots/mobile.png)
 
-![Orbit study — project detail](screenshots/detail.webp)
+![Orbit study — project detail](screenshots/detail.png)
 
 ## Build it
 

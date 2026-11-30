@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Paper ball arc — desktop view](screenshots/desktop.webp)
+![Paper ball arc — desktop view](screenshots/desktop.png)
 
-![Paper ball arc — phone layout](screenshots/mobile.webp)
+![Paper ball arc — phone layout](screenshots/mobile.png)
 
-![Paper ball arc — project detail](screenshots/detail.webp)
+![Paper ball arc — project detail](screenshots/detail.png)
 
 ## Build it
 

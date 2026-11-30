@@ -16,11 +16,11 @@ Work through the previous lesson or use its finished source as a reference. The 
 
 ## Screenshots
 
-![Guess the number — desktop view](screenshots/desktop.webp)
+![Guess the number — desktop view](screenshots/desktop.png)
 
-![Guess the number — phone layout](screenshots/mobile.webp)
+![Guess the number — phone layout](screenshots/mobile.png)
 
-![Guess the number — project detail](screenshots/detail.webp)
+![Guess the number — project detail](screenshots/detail.png)
 
 ## Build it
 
