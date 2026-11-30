@@ -10,6 +10,8 @@
 
 Each new step earns 5 XP. Completing the project earns its original 25 XP completion award once. The daily check-in earns 10 XP once per local calendar day. Choose Milo, Amara, or Loop using the floating coach. Drafts, preferences, and rewards live in this browser. All original project folders retain their demos and teaching materials. For the original single-edit exercise on a featured day, append `&mode=exercise` to its studio URL.
 
+In a guided build, open **Full file** to see your complete draft or the worked solution. The spotlight marks the lines for the current step, including the insertion point before you type. Select **Find step** to return to those lines. Click the floating 2D Milo or Amara, or Loop, to check your edit, find its place, or compare it with the worked file.
+
 ## Challenge practice and finished websites
 
 Use **Challenges** in the sidebar to open a problem brief, requirements, example, and editable starter. **Run tests** checks your current draft. **Submit code** saves the result and that version of your code in this browser. Your first accepted submission per challenge earns 15 XP. Use **Websites** to open any of the eleven finished milestone demos directly.

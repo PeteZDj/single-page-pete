@@ -520,7 +520,7 @@ export const exercises = [
       tap("#board button");
       assert(
         "River route reaches the ferry",
-        get("#scene").textContent.includes("ferry"),
+        /ferry/i.test(get("#scene").textContent),
       );
     },
   },

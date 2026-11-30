@@ -123,12 +123,27 @@
               </button>
             </div>
           </div>
-          <pre
-            id="file"
-            class="full-code"
-            aria-label="Assembled index.html"
-            hidden
-          ></pre>
+          <section id="file-view" hidden aria-label="Full file">
+            <div class="file-tools">
+              <select id="file-source" aria-label="File to inspect">
+                <option value="draft">Your full file</option>
+                <option value="worked">Worked solution</option>
+              </select>
+              <label
+                ><input id="spotlight" type="checkbox" checked />
+                Spotlight</label
+              >
+              <button id="locate-step">Find step</button>
+            </div>
+            <p id="file-heading"></p>
+            <pre
+              id="file"
+              class="full-code"
+              aria-label="Full index.html source"
+              aria-describedby="file-heading"
+              tabindex="0"
+            ></pre>
+          </section>
           <div id="goal" hidden>
             <img id="goal-image" alt="The finished showcase site" /><a
               id="demo-link"
@@ -141,7 +156,7 @@
             <button id="run">
               <i class="icon" aria-hidden="true">refresh</i> Run preview</button
             ><button id="download">
-              <i class="icon" aria-hidden="true">download</i> Download HTML
+              <i class="icon" aria-hidden="true">download</i> Download my HTML
             </button>
           </div>
         </section>

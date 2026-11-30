@@ -1,16 +1,16 @@
 import { read, save } from "./state.js";
 export const people = {
-  milo: { name: "Milo", src: new URL("assets/milo.png", import.meta.url).href },
+  milo: { name: "Milo", src: new URL("assets/milo.svg", import.meta.url).href },
   amara: {
     name: "Amara",
-    src: new URL("assets/amara.png", import.meta.url).href,
+    src: new URL("assets/amara.svg", import.meta.url).href,
   },
   loop: {
     name: "Loop",
     src: new URL("../studio/assets/loop.png", import.meta.url).href,
   },
 };
-export function companion(advice) {
+export function companion(advice, actions = []) {
   let selected = read("companion", "milo");
   if (!people[selected]) selected = "milo";
   const root = document.createElement("aside");
@@ -36,9 +36,29 @@ export function companion(advice) {
   const pop = root.querySelector("section"),
     orb = root.querySelector(".coach-orb"),
     speech = root.querySelector("p");
+  const portrait = new Image();
+  portrait.alt = "";
+  portrait.className = "coach-portrait";
+  pop.querySelector("header").prepend(portrait);
+  const actionsBox = document.createElement("div");
+  actionsBox.className = "coach-actions";
+  pop.querySelector("fieldset").before(actionsBox);
+  const actionButtons = actions.map((action) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = action.label;
+    button.onclick = () => action.run();
+    actionsBox.append(button);
+    return button;
+  });
+  function updateActions() {
+    actions.forEach((action, i) => {
+      actionButtons[i].hidden = action.available && !action.available();
+    });
+  }
   function render() {
     const p = people[selected];
-    orb.querySelector("img").src = p.src;
+    portrait.src = orb.querySelector("img").src = p.src;
     orb.setAttribute("aria-label", "Talk to " + p.name);
     root.querySelector("strong").textContent = p.name + " · Your coach";
     root
@@ -51,7 +71,10 @@ export function companion(advice) {
     tip.hidden = true;
     pop.hidden = !on;
     orb.setAttribute("aria-expanded", String(on));
-    if (on) speech.textContent = advice();
+    if (on) {
+      speech.textContent = advice();
+      updateActions();
+    }
   }
   for (const [key, p] of Object.entries(people)) {
     const b = document.createElement("button");
@@ -85,6 +108,7 @@ export function companion(advice) {
     open,
     speak(text) {
       speech.textContent = text;
+      updateActions();
       if (!pop.hidden) return;
       words.textContent = text;
       tip.hidden = false;
@@ -98,7 +122,10 @@ export function companion(advice) {
     },
     refresh() {
       tip.hidden = true;
-      if (!pop.hidden) speech.textContent = advice();
+      if (!pop.hidden) {
+        speech.textContent = advice();
+        updateActions();
+      }
     },
   };
 }

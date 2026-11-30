@@ -45,7 +45,7 @@ const gridCss = css(
   "On .grid, set display to grid, add three equal columns and a gap.",
   ".grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }",
   "Use repeat(3, 1fr) so each stage gets the same share.",
-  'style(".grid").display==="grid" && style(".grid").gridTemplateColumns.split(" ").length===3',
+  'equalColumns(".grid",3) && parseFloat(style(".grid").gap)>0',
 );
 const canvasCss = css(
   "surface",
@@ -53,7 +53,7 @@ const canvasCss = css(
   "Make the canvas responsive with width: 100%. Set touch-action: none so dragging draws on the surface.",
   "canvas { display: block; width: 100%; background: #edf1fb; touch-action: none; }",
   "The drawing buffer has its own pixel size. CSS controls its size on screen.",
-  'style("canvas").touchAction==="none" && style("canvas").display==="block"',
+  'style("canvas").touchAction==="none" && fillsParent("canvas")',
 );
 const markup = {
   1: [
@@ -102,10 +102,10 @@ const markup = {
     css(
       "grid",
       "Build a responsive gallery",
-      "Turn .studies into a grid. Use auto-fit and minmax to fit the cards to the available width.",
+      "Turn .studies into a responsive grid using auto-fit and minmax. Show one column at 120px wide and all three studies in a row at 800px.",
       ".studies { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 1rem; }\nfigure { margin: 0; }",
       "1fr gives extra room to each column.",
-      'style(".studies").display==="grid" && parseFloat(style(".studies").gap)>0',
+      '(()=>{const g=get(".studies");g.style.width="120px";const narrow=new Set(all(".studies figure").map(f=>f.offsetLeft)).size;g.style.width="800px";return style(".studies").display==="grid" && narrow===1 && new Set(all(".studies figure").map(f=>f.offsetLeft)).size===3;})()',
     ),
     css(
       "swatch",
@@ -138,7 +138,7 @@ const markup = {
       "Make .channels a three-column grid. Keep the tracks equal.",
       ".channels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }\nfigure { margin: 0; }",
       "Use one fractional track for each instrument.",
-      'style(".channels").display==="grid" && style(".channels").gridTemplateColumns.split(" ").length===3',
+      'equalColumns(".channels",3)',
     ),
     css(
       "levels",
@@ -167,7 +167,7 @@ const markup = {
     widget(
       "poster",
       "Make a printable area",
-      "Add a poster div with id poster and a live output with id result.",
+      "Add a div with id poster and an output with id result and aria-live='polite'.",
       '<div id="poster"></div>\n' + output,
       "The script updates both the artwork and its readout.",
     ),
@@ -240,7 +240,7 @@ const markup = {
     widget(
       "board",
       "Reserve space for saved work",
-      "Create #board with class grid and a small status element with id storageNote and role status.",
+      "Create a div with id board and class grid. Follow it with a small element with id storageNote and role status.",
       board + '\n<small id="storageNote" role="status"></small>',
       "The status line can explain when browser storage is unavailable.",
     ),
@@ -274,7 +274,7 @@ const markup = {
     widget(
       "beat",
       "Display the beat phase",
-      "Add a progress element with id phase and max 600, followed by a live result output.",
+      "Add a progress element with id phase and max 600, then an output with id result and aria-live set to polite.",
       '<progress id="phase" max="600"></progress>\n' + output,
       "The progress value represents milliseconds since the last beat.",
     ),
@@ -284,7 +284,7 @@ const markup = {
       "Make #phase a block element at full width and at least 16px high.",
       "#phase { display: block; width: 100%; height: 24px; accent-color: #5c4fd1; }",
       "A wide progress bar makes a repeating cycle easier to see.",
-      'style("#phase").display==="block" && parseFloat(style("#phase").height)>=16',
+      'style("#phase").display==="block" && parseFloat(style("#phase").height)>=16 && fillsParent("#phase")',
     ),
   ],
   90: [
@@ -298,17 +298,17 @@ const markup = {
     widget(
       "grid",
       "Reserve the garden",
-      "Add a board with id board and class grid. Add an aria-live result output.",
+      "Add a div with id board and class grid, then an output with id result and aria-live set to polite.",
       board + "\n" + output,
       "The script creates one button per cell.",
     ),
     css(
       "cells",
       "Lay out nine columns",
-      "Make #board a nine-column grid. Give cells a square shape and color the aria-pressed=true state.",
+      "Make #board a grid with nine equal columns. Give each button a square shape and use a different background for its aria-pressed=true state.",
       "#board { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; }\n#board button { aspect-ratio: 1; padding: 0; }\n#board [aria-pressed=true] { background: #43b59a; }",
       "repeat(9, 1fr) gives each row nine equal slots.",
-      'style("#board").display==="grid" && style("#board").gridTemplateColumns.split(" ").length===9',
+      '(()=>{const cell=document.createElement("button");get("#board").append(cell);cell.setAttribute("aria-pressed","false");const off=getComputedStyle(cell).backgroundColor;cell.setAttribute("aria-pressed","true");return equalColumns("#board",9) && cell.offsetWidth>0 && Math.abs(cell.offsetWidth-cell.offsetHeight)<2 && getComputedStyle(cell).backgroundColor!==off;})()',
     ),
   ],
   100: [
@@ -329,7 +329,7 @@ const markup = {
     widget(
       "score",
       "Announce the game state",
-      "Add a live output with id result and a live paragraph with id questions.",
+      "Add an output with id result and a paragraph with id questions. Give both aria-live set to polite.",
       output + '\n<p id="questions" aria-live="polite"></p>',
       "The text readout lets players follow the same questions shown on the canvas.",
     ),
@@ -417,7 +417,7 @@ export function makeSteps(project, source) {
       "lesson",
       "main",
       "Group the project",
-      "Add an empty div with class lesson below the heading.",
+      "Add an empty div with class lesson after the header, inside main.",
       '<div class="lesson">\n</div>',
       "A class names a group for styling. The project controls go inside this div.",
     ),
@@ -433,14 +433,14 @@ export function makeSteps(project, source) {
     css(
       "page-style",
       "Style the page",
-      "Give body a background, set a readable font and add at least 12px of padding.",
+      "Give body a background color, choose a font family, and add at least 12px of padding on every side.",
       "body {\n  background: " +
         (project.day <= 10 ? "#fffaf0" : "#fffdf5") +
         ";\n  color: #273b3a;\n  font-family: " +
         (project.day <= 10 ? "Georgia, serif" : "system-ui, sans-serif") +
         ";\n  padding: 20px;\n  max-width: 48rem;\n  margin: auto;\n}",
       "Try background, font-family and padding inside one body rule.",
-      'parseFloat(getComputedStyle(document.body).paddingTop)>=12 && getComputedStyle(document.body).backgroundColor!=="rgba(0, 0, 0, 0)" && getComputedStyle(document.body).fontFamily!=="Times New Roman"',
+      '["paddingTop","paddingRight","paddingBottom","paddingLeft"].every(p=>parseFloat(style("body")[p])>=12) && style("body").backgroundColor!=="rgba(0, 0, 0, 0)" && [...document.styleSheets].some(sheet=>[...sheet.cssRules].some(rule=>rule.selectorText && document.body.matches(rule.selectorText) && !!rule.style.fontFamily))',
     ),
     css(
       "banner",
@@ -516,39 +516,40 @@ export function makeSteps(project, source) {
   });
 }
 
-// Each submission is real source. Insert it into the parent the learner has already written.
-export function assemble(steps, drafts, limit = steps.length - 1) {
-  const values = new Map(
-    steps.slice(0, limit + 1).map((s) => [s.id, drafts[s.id] || ""]),
-  );
-  function render(s) {
-    let src = values.get(s.id) || "";
-    if (!src) return "";
-    const children = steps
-      .slice(0, limit + 1)
-      .filter((child) => child.place === s.id)
-      .map(render)
-      .filter(Boolean);
-    if (children.length) {
-      const close = s.block ? src.lastIndexOf("}") : src.lastIndexOf("</");
-      if (close >= 0)
-        src =
-          src.slice(0, close).trimEnd() +
-          "\n" +
-          children
-            .join("\n")
-            .split("\n")
-            .map((line) => "  " + line)
-            .join("\n") +
-          "\n" +
-          src.slice(close);
-    }
-    return src;
+// Keep ownership alongside each line as fragments are nested. The preview,
+// download and spotlight therefore agree even if two steps contain identical code.
+export function assembleLines(
+  steps,
+  drafts,
+  limit = steps.length - 1,
+  blankStep = null,
+) {
+  const children = new Map();
+  for (const step of steps.slice(0, limit + 1)) {
+    if (!children.has(step.place)) children.set(step.place, []);
+    children.get(step.place).push(step);
   }
-  return steps
-    .slice(0, limit + 1)
-    .filter((s) => s.place === "document")
-    .map(render)
-    .filter(Boolean)
+  function render(step) {
+    const src = drafts[step.id] || "";
+    const own = (text) =>
+      text.split("\n").map((text) => ({ text, owner: step.id }));
+    if (!src) return step.id === blankStep ? own("") : [];
+    const nested = (children.get(step.id) || []).flatMap(render);
+    const close = step.block ? src.lastIndexOf("}") : src.lastIndexOf("</");
+    if (!nested.length || close < 0) return own(src);
+    return [
+      ...own(src.slice(0, close).trimEnd()),
+      ...nested.map((line) => ({
+        text: "  " + line.text,
+        owner: line.owner,
+      })),
+      ...own(src.slice(close)),
+    ];
+  }
+  return (children.get("document") || []).flatMap(render);
+}
+export function assemble(steps, drafts, limit) {
+  return assembleLines(steps, drafts, limit)
+    .map((line) => line.text)
     .join("\n");
 }

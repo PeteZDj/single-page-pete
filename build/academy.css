@@ -1299,3 +1299,133 @@ dialog::backdrop {
   font-weight: bold;
   color: #57516e;
 }
+#file-view {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+  background: #171c31;
+  color: #e8eaff;
+}
+.file-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #262b49;
+  font-size: 12px;
+}
+.file-tools select,
+.file-tools button,
+.coach-actions button {
+  font: inherit;
+  font-weight: 700;
+  border-radius: 7px;
+  padding: 4px 8px;
+}
+.file-tools select,
+.file-tools button {
+  background: #353b5d;
+  border: 1px solid #676d94;
+  color: #fff;
+}
+.file-tools label {
+  margin-left: auto;
+  cursor: pointer;
+}
+.file-tools input {
+  accent-color: #a69aff;
+  vertical-align: middle;
+}
+#file-heading {
+  margin: 0;
+  padding: 7px 13px;
+  border-block: 1px solid #414867;
+  color: #e2defc;
+  font: 650 12px var(--sans);
+}
+#file {
+  padding: 10px 0 30px;
+  position: relative;
+  background: #181d30;
+  tab-size: 2;
+  height: 0;
+  min-height: clamp(240px, 38vh, 440px);
+  max-height: 68vh;
+  overflow: auto;
+  scrollbar-color: #697191 #20253c;
+}
+.file-line {
+  display: block;
+  min-height: 1.6em;
+  position: relative;
+  padding: 0 12px 0 4.3em;
+  color: #e3e6f7;
+  border-left: 3px solid transparent;
+}
+.file-line::before {
+  position: absolute;
+  left: 0;
+  width: 3em;
+  text-align: right;
+  content: attr(data-number);
+  color: #a4aec5;
+  user-select: none;
+}
+.lit .file-line {
+  color: #a5afc7;
+}
+.lit .file-line[data-current] {
+  background: linear-gradient(90deg, #48406c, #302f50);
+  border-left-color: #bba1ff;
+  color: #fff;
+}
+.lit .file-line[data-current]::before {
+  color: #e9ddff;
+  font-weight: bold;
+}
+.insert-here::after {
+  content: "Write this step here";
+  color: #e0c8ff;
+  font-style: italic;
+}
+.coach-portrait {
+  width: 42px;
+  height: 48px;
+  object-fit: contain;
+  background: #f0edff;
+  border-radius: 10px;
+}
+.companion-pop header strong {
+  flex: 1;
+  font-size: 15px;
+}
+.companion-pop {
+  max-height: calc(100dvh - 100px);
+  overflow: auto;
+}
+.coach-actions {
+  display: grid;
+  gap: 5px;
+}
+.coach-actions:not(:empty) {
+  margin-bottom: 12px;
+}
+.coach-actions button {
+  background: #f1efff;
+  border: 1px solid #d9d2fa;
+  text-align: left;
+  color: #43348c;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+.coach-actions button:hover {
+  background: #e6e0ff;
+}
+@media (forced-colors: active) {
+  .lit .file-line[data-current] {
+    border-left: 4px solid Highlight;
+    text-decoration: underline;
+  }
+}

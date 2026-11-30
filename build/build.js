@@ -2,7 +2,8 @@ import { milestone, milestones } from "./path.js";
 import { makeSteps, assemble } from "./curriculum.js";
 import { read, save, score, credit, finish, finished } from "./state.js";
 import { companion } from "./companion.js";
-import { runTest, structure } from "./checks.js";
+import { runTest, structure, markupIssue } from "./checks.js";
+import { fileView } from "./file-view.js";
 import { buildDocument } from "../studio/preview.js";
 import {
   editorEssentials,
@@ -33,6 +34,8 @@ async function load() {
     const rec = read(key(s.id), {});
     drafts[s.id] = rec?.code || "";
     accepted[s.id] = rec?.proof || "";
+    if (accepted[s.id] && !s.test && !structure(s, drafts[s.id]))
+      accepted[s.id] = "";
   }
   // Bind a pass to the exact preceding code. Changing a prerequisite reopens its dependent steps.
   function proof(i) {
@@ -62,13 +65,48 @@ async function load() {
     doneView = false;
   const step = () => steps[index],
     assembleNow = () => assemble(steps, drafts, index);
-  const coach = companion(() =>
-    doneView
-      ? "You built " +
+  const fullFile = fileView(steps, drafts);
+  function advice() {
+    if (doneView)
+      return (
+        "You built " +
         project.title +
-        ". Download the HTML to run your own copy."
-      : step().hint,
-  );
+        ". Open the full file to revisit any step."
+      );
+    const s = step();
+    if (index < frontier())
+      return (
+        "You’ve completed “" +
+        s.title +
+        "”. Find its lines in your file or continue to the next step."
+      );
+    if (!drafts[s.id].trim()) return s.task + " " + s.hint;
+    if ($("feedback").classList.contains("incorrect"))
+      return $("feedback").textContent;
+    if (!s.test) {
+      const issue = markupIssue(s, drafts[s.id]);
+      if (issue) return issue + " " + s.hint;
+    }
+    return s.hint + " Choose Check my code to try your edit.";
+  }
+  function spotlight(mode) {
+    coach.open(false);
+    if (doneView) go(steps.length - 1);
+    setView("file");
+    fullFile.show(mode, index);
+    $("file").focus({ preventScroll: true });
+    if (matchMedia("(max-width: 720px)").matches)
+      $("file-view").scrollIntoView({ block: "center" });
+  }
+  const coach = companion(advice, [
+    { label: "Find my code in the file", run: () => spotlight("draft") },
+    { label: "Compare with the worked file", run: () => spotlight("worked") },
+    {
+      label: "Check my code",
+      available: () => !doneView && index >= frontier(),
+      run: () => check(),
+    },
+  ]);
   const editor = CodeMirror.fromTextArea($("source"), {
     mode: "htmlmixed",
     lineNumbers: true,
@@ -108,13 +146,15 @@ async function load() {
   }
   function setView(name) {
     view = name;
-    for (const n of ["preview", "file", "goal"]) $(n).hidden = n !== name;
+    document.querySelector(".mini-browser").hidden = name !== "preview";
+    for (const n of ["preview", "file", "goal"])
+      $(n === "file" ? "file-view" : n).hidden = n !== name;
     document
       .querySelectorAll(".view-tabs button")
       .forEach((b) =>
         b.setAttribute("aria-pressed", String(b.dataset.view === name)),
       );
-    if (name === "file") $("file").textContent = assembleNow();
+    if (name === "file") fullFile.draw(index, true);
   }
   document
     .querySelectorAll(".view-tabs button")
@@ -122,7 +162,7 @@ async function load() {
   function renderPreview() {
     clearTimeout(typingTimer);
     const html = assembleNow();
-    $("file").textContent = html;
+    if (view === "file") fullFile.draw(index);
     const frame = document.createElement("iframe");
     frame.title = "Your website";
     frame.setAttribute("sandbox", "allow-scripts allow-forms allow-downloads");
@@ -284,6 +324,7 @@ async function load() {
     stats();
     recognizeDoctype();
     renderPreview();
+    if (view === "file") fullFile.draw(index, true);
     coach.refresh();
     armIdle();
     requestAnimationFrame(() => editor.refresh());
@@ -321,6 +362,7 @@ async function load() {
       id = ++checkJob;
     if (!drafts[s.id].trim()) {
       setFeedback("Write the code for this step first.", "incorrect");
+      coach.speak(step().hint);
       armIdle();
       return;
     }
@@ -330,7 +372,10 @@ async function load() {
     let ok = true,
       why = "";
     try {
-      if (!s.test) ok = structure(s, drafts[s.id]);
+      if (!s.test) {
+        why = markupIssue(s, drafts[s.id]);
+        ok = !why;
+      }
       if (ok && (s.test || index === steps.length - 1))
         ({ ok, error: why } = await runTest(
           assembleNow(),
@@ -362,7 +407,10 @@ async function load() {
       coach.speak(msg);
       stats();
     } else {
-      const msg = (why && why !== "Current step" ? why + ". " : "") + s.hint;
+      const msg =
+        (why && why !== "Current step"
+          ? why.replace(/[.!?]$/, "") + ". "
+          : "") + s.hint;
       setFeedback(msg, "incorrect");
       coach.speak(msg);
       armIdle();
@@ -405,7 +453,7 @@ async function load() {
     $("outline").showModal();
   };
   function download() {
-    const blob = new Blob([assembleNow()], { type: "text/html" }),
+    const blob = new Blob([assemble(steps, drafts)], { type: "text/html" }),
       url = URL.createObjectURL(blob),
       a = document.createElement("a");
     a.href = url;
@@ -473,7 +521,9 @@ async function load() {
     }
   };
   go(index);
-  if (frontier() === steps.length && finished(day)) celebrate();
+  if (new URLSearchParams(location.search).get("view") === "file")
+    setView("file");
+  else if (frontier() === steps.length && finished(day)) celebrate();
   window.addEventListener("storage", stats);
 }
 load().catch((e) => {

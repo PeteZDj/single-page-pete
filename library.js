@@ -11,7 +11,10 @@ const guide = companion(() =>
 );
 const startDaily = daily(get("daily"), refresh);
 get("daily-start").onclick = get("daily-nav").onclick = startDaily;
-get("choose").onclick = get("coach-nav").onclick = () => guide.open();
+get("hero-coach").onclick =
+  get("choose").onclick =
+  get("coach-nav").onclick =
+    () => guide.open();
 const thumb = get("thumb-style");
 let previous = "website";
 try {
@@ -48,7 +51,10 @@ function refresh() {
   const p = people[read("companion", "milo")] || people.milo;
   get("rail-avatar").src = p.src;
   get("hero-avatar").src = p.src;
-  get("hero-avatar").alt = p.name + ", your course coach";
+  get("hero-coach").setAttribute(
+    "aria-label",
+    "Open " + p.name + "’s coaching panel",
+  );
   get("rail-name").textContent = p.name + " · Your coach";
   get("path-list").replaceChildren(
     ...milestones.map((m, i) => {

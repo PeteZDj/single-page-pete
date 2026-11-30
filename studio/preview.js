@@ -91,6 +91,24 @@ async function runChecks(check, runId) {
     get,
     all: (selector) => [...document.querySelectorAll(selector)],
     style: (selector) => getComputedStyle(get(selector)),
+    equalColumns(selector, count) {
+      const css = getComputedStyle(get(selector)),
+        tracks = css.gridTemplateColumns.split(" ").map(parseFloat);
+      return (
+        css.display === "grid" &&
+        tracks.length === count &&
+        tracks.every((n) => n > 0 && Math.abs(n - tracks[0]) < 1)
+      );
+    },
+    // Vary the containing block so a fixed width cannot pass a responsive-size check.
+    fillsParent(selector) {
+      const el = get(selector),
+        parent = el.parentElement;
+      return [280, 390].every((w) => {
+        parent.style.width = w + "px";
+        return Math.abs(parseFloat(getComputedStyle(el).width) - w) < 2;
+      });
+    },
     result: () => get("#result")?.textContent.trim() || "",
     tap: (selector) => get(selector).click(),
     enter(selector, value, event = "input") {

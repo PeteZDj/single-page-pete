@@ -7,8 +7,8 @@ const plans = {
       "function update()",
       "Print the current values",
       "Write update(). Copy the headline into #poster, fall back to Untitled, apply the chosen ink, and report it.",
-      "Use textContent to display typed characters literally.",
-      'get("#headline").value="Moon";get("#ink").value="#ff0000";update();return get("#poster").textContent==="Moon" && style("#poster").color==="rgb(255, 0, 0)" && result().includes("#ff0000");',
+      "Read both inputs using $. A blank headline should show Untitled. Set the poster’s textContent and style.color, then put the ink value in #result.",
+      'get("#headline").value="Moon";get("#ink").value="#ff0000";update();if(get("#poster").textContent!=="Moon" || style("#poster").color!=="rgb(255, 0, 0)" || !result().includes("#ff0000"))return false;get("#headline").value="";update();return get("#poster").textContent==="Untitled";',
     ],
     [
       "events",
@@ -16,7 +16,7 @@ const plans = {
       "Wire the live poster",
       "Listen for input on both controls and call update once to paint the first poster.",
       "Pass the function itself as the input listener.",
-      'enter("#headline","Sun");enter("#ink","#00ff00");return get("#poster").textContent==="Sun" && style("#poster").color==="rgb(0, 255, 0)";',
+      'if(get("#poster").textContent!=="Open Studio")return false;enter("#headline","Sun");if(get("#poster").textContent!=="Sun")return false;enter("#ink","#00ff00");return get("#poster").textContent==="Sun" && style("#poster").color==="rgb(0, 255, 0)";',
     ],
   ],
   40: [
@@ -24,7 +24,7 @@ const plans = {
       "scenes",
       "const scenes",
       "Write a branching story",
-      "Create a scenes table with trail, river and ridge. Keep story text and [label, destination] choices together. Put a ferry at the river.",
+      "Create a scenes table keyed by trail, river and ridge. Each entry holds [story text, choices]. At the station, list the river first and the ridge second. Each choice is [label, destination]. Mention a ferry at the river.",
       "Give each ending a route back to trail.",
       'return scenes.trail[1].length===2 && scenes.river[0].toLowerCase().includes("ferry") && scenes.ridge[1][0][1]==="trail";',
     ],
@@ -34,7 +34,7 @@ const plans = {
       "Render a scene",
       "Write visit(id). Set the heading from the table, clear old choices and make each new button visit its destination.",
       "Loop over [label, destination] pairs.",
-      'visit("trail");tap("#board button");return get("#scene").textContent.includes("ferry") && all("#board button").length===1;',
+      'visit("trail");tap("#board button");return /ferry/i.test(get("#scene").textContent) && all("#board button").length===1;',
     ],
     [
       "begin",
@@ -94,7 +94,7 @@ const plans = {
       "Add and clear a task",
       "Handle Add task. Ignore empty names, append a stage-zero record, clear the input, save and draw. Call draw once on load.",
       "Trim the name before deciding whether it is empty.",
-      'enter("#task","  First take  ");tap("#go");return state.length===1 && state[0].name==="First take" && !get("#task").value && all("#board section").length===3;',
+      'enter("#task","  ");tap("#go");if(state.length!==0)return false;enter("#task","  First take  ");tap("#go");return state.length===1 && state[0].name==="First take" && !get("#task").value && all("#board section").length===3;',
     ],
   ],
   70: [
@@ -112,7 +112,7 @@ const plans = {
       "Convert pointer coordinates",
       "Write point(event) to return [x,y] in canvas pixels. Subtract the element’s left and top, then scale by its buffer-to-display ratio.",
       "Test the center of the visible rectangle. It maps to half the buffer width and height.",
-      'const r=get("canvas").getBoundingClientRect();const [x,y]=point({clientX:r.left+r.width/2,clientY:r.top+r.height/2});return Math.abs(x-300)<1 && Math.abs(y-160)<1;',
+      'const r=get("canvas").getBoundingClientRect();return [0,.25,.5,.8].every(f=>{const [x,y]=point({clientX:r.left+r.width*f,clientY:r.top+r.height*f});return Math.abs(x-600*f)<1 && Math.abs(y-320*f)<1;});',
     ],
     [
       "start",
@@ -120,7 +120,7 @@ const plans = {
       "Start a stroke",
       "On pointerdown, capture the pointer, start a new path and move to point(event).",
       "Capturing the pointer keeps the stroke attached to the drawing surface.",
-      "let capture=false,begin=false,move=false;canvas.setPointerCapture=()=>capture=true;ctx.beginPath=()=>begin=true;ctx.moveTo=()=>move=true;canvas.onpointerdown({pointerId:1,clientX:2,clientY:2});return capture&&begin&&move;",
+      'let capture=false,begin=false,move=false;canvas.setPointerCapture=()=>capture=true;ctx.beginPath=()=>begin=true;ctx.moveTo=()=>move=true;canvas.dispatchEvent(new PointerEvent("pointerdown",{pointerId:1,clientX:2,clientY:2}));return capture&&begin&&move;',
     ],
     [
       "stroke",
@@ -128,7 +128,7 @@ const plans = {
       "Draw as the pointer moves",
       "Ignore uncaptured pointers. Use the ink input, a round four-pixel line and the scaled point to draw a stroke.",
       "After stroking, begin the next segment at the current point.",
-      'let strokes=0;ctx.stroke=()=>strokes++;canvas.hasPointerCapture=()=>false;const e={pointerId:1,clientX:12,clientY:12};canvas.onpointermove(e);canvas.hasPointerCapture=()=>true;canvas.onpointermove(e);return strokes===1 && ctx.lineWidth===4 && ctx.lineCap==="round";',
+      'let strokes=0;ctx.stroke=()=>strokes++;canvas.hasPointerCapture=()=>false;const move=()=>canvas.dispatchEvent(new PointerEvent("pointermove",{pointerId:1,clientX:12,clientY:12}));move();canvas.hasPointerCapture=()=>true;move();return strokes===1 && ctx.lineWidth===4 && ctx.lineCap==="round";',
     ],
     [
       "clear",
@@ -154,7 +154,7 @@ const plans = {
       "Animate the beat meter",
       "Write draw(now). Set the bar to elapsed time modulo period and request another frame.",
       "The remainder wraps back to zero on every beat.",
-      'start=1000;draw(1730);cancelAnimationFrame(frame);return get("#phase").value===130;',
+      'start=1000;draw(1730);cancelAnimationFrame(frame);return get("#phase").value===130 && frame!=null;',
     ],
     [
       "restart",
@@ -180,7 +180,7 @@ const plans = {
       "Seed a blinker",
       "Declare cells and generation. Write reset() to seed a nine-by-nine grid with cells 39, 40 and 41 alive, set generation zero, and call render().",
       "Represent dead and living cells with booleans. render arrives in the next step.",
-      "window.render=()=>{};reset();return cells.length===81 && cells.filter(Boolean).length===3 && generation===0;",
+      "let draws=0;window.render=()=>draws++;reset();return draws===1 && cells.length===81 && cells.every((v,i)=>v===(i>=39 && i<=41)) && generation===0;",
     ],
     [
       "render",
@@ -311,6 +311,31 @@ export function scriptSteps(day, source) {
 }
 
 function breakDown(day, s) {
+  if (day === 60 && s.id === "state") {
+    const storageKey = "spp-pocket-kanban";
+    return [
+      {
+        ...s,
+        cases: [
+          {
+            label: "Restore the saved task and its stage",
+            storage: { [storageKey]: '[{"name":"Soundcheck","stage":1}]' },
+            test: 'state.length===1 && state[0].name==="Soundcheck" && state[0].stage===1',
+          },
+          {
+            label: "Recover with an empty board when saved JSON is broken",
+            storage: { [storageKey]: "{" },
+            test: "Array.isArray(state) && state.length===0",
+          },
+          {
+            label: "Ignore tasks with an invalid stage",
+            storage: { [storageKey]: '[{"name":"Soundcheck","stage":9}]' },
+            test: "Array.isArray(state) && state.length===0",
+          },
+        ],
+      },
+    ];
+  }
   // The long capstone functions grow inside a learner-written function shell.
   // Each addition runs against the code built in the preceding steps.
   if (day === 50 && s.id === "compute") {
@@ -321,15 +346,15 @@ function breakDown(day, s) {
         ...s,
         id: "luminance",
         title: "Decode a color",
-        task: "Define luminance(hex). Decode the three channels, convert to linear light and return their weighted sum.",
+        task: "Write luminance(hex). Split the six hex digits into red, green and blue pairs. Parse each pair in base 16 and divide by 255. For each value v, use v / 12.92 when v ≤ 0.04045; otherwise use ((v + 0.055) / 1.055) ** 2.4. Return the weighted sum of the three results.",
         hint: "The red, green and blue weights are 0.2126, 0.7152 and 0.0722.",
         example: s.example.slice(start, end).trim().replace(/\n  /g, "\n"),
-        test: 'Math.abs(luminance("#000000"))<0.00001 && Math.abs(luminance("#ffffff")-1)<0.00001 && Math.abs(luminance("#ff0000")-.2126)<.001',
+        test: 'Math.abs(luminance("#000000"))<0.00001 && Math.abs(luminance("#ffffff")-1)<0.00001 && Math.abs(luminance("#ff0000")-.2126)<.001 && Math.abs(luminance("#808080")-.21586)<.001',
       },
       {
         ...s,
         title: "Compare the two inks",
-        task: "In update(), read the two color values, sort luminances bright-first, paint the sample and display the ratio.",
+        task: "In update(), read #front and #back, call luminance on each, and paint #sample with the selected colors. Divide (lighter + 0.05) by (darker + 0.05). Display two decimals followed by “ to 1” in #result.",
         hint: "Black on white should give 21.00 to 1.",
         example: "function update() {\n  " + s.example.slice(end),
       },
@@ -347,16 +372,16 @@ function breakDown(day, s) {
     [
       "for (let i = 0; i < 38",
       "Scatter the stars",
-      "Draw 38 small stars. Use the loop index to spread the positions across the sky.",
+      "Draw 38 small stars, each at most five pixels across and tall. Use the loop index to spread the positions across the sky.",
       "The remainder operator wraps coordinates into the drawing area.",
-      "(()=>{let n=0;ctx.fillRect=(x,y,w,h)=>{if(w===2&&h===2)n++};paint();return n===38})()",
+      "(()=>{let n=0;ctx.fillRect=(x,y,w,h)=>{if(w>0&&w<=5&&h>0&&h<=5)n++};paint();return n===38})()",
     ],
     [
       "for (let i = 0; i < 17",
       "Build the skyline",
       "Draw a row of 17 buildings at the bottom. Give each a window and vary the height with its index.",
       "Subtract a building’s height from 320 to anchor its base.",
-      "(()=>{let n=0;ctx.fillRect=(x,y,w,h)=>{if(w===32&&y+h===320)n++};paint();return n===17})()",
+      "(()=>{let n=0;ctx.fillRect=(x,y,w,h)=>{if(w>0&&w<canvas.width&&h>0&&y>0&&Math.abs(y+h-canvas.height)<1)n++};paint();return n===17})()",
     ],
     [
       "ctx.textAlign",

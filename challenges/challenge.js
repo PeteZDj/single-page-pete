@@ -1,4 +1,5 @@
 import { challenges } from "./catalog.js";
+import { companion } from "../build/companion.js";
 import { historyFor, recordSubmission } from "./submissions.js";
 import { exercises } from "../studio/exercises.js";
 import { buildDocument } from "../studio/preview.js";
@@ -208,6 +209,25 @@ async function openChallenge() {
       get("run").disabled = get("submit").disabled = false;
     }
   }
+  const coach = companion(() => {
+    const failed = get("results").querySelector(".failed");
+    return failed ? failed.textContent + " " + lesson.hint : lesson.hint;
+  }, [
+    {
+      label: "Find the edit in my code",
+      run: () => {
+        coach.open(false);
+        locate(true);
+      },
+    },
+    {
+      label: "Test my current code",
+      run: () => {
+        coach.open(false);
+        check(false);
+      },
+    },
+  ]);
   get("run").onclick = () => check(false);
   get("submit").onclick = () => check(true);
 }
