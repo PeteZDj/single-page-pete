@@ -6,9 +6,9 @@
 
 ## Interactive studio
 
-[Open the first exercise](https://petezdj.github.io/single-page-pete/studio/?day=1) or choose **Open editor** on any library card. Each exercise opens a single HTML file at the line to change. Follow the brief, edit the highlighted code, then choose **Run preview** or **Run checks**. Ctrl+Enter (Cmd+Enter on Mac) refreshes the preview. The **View solution** button opens a read-only reference. Each lesson keeps its own draft in this browser. Download HTML to keep a separate copy.
+[Start the guided path](https://petezdj.github.io/single-page-pete/#projects). Day 1 and every tenth day through Day 100 have guided builds. Start with an empty document, write each step in the left editor, and inspect the live website or assembled file on the right. Check a step with Ctrl+Enter or Cmd+Enter. Optional autocomplete works as you type or with Ctrl+Space. Download the assembled HTML to keep your own website.
 
-The library opens with screenshots of the working websites. Choose **Illustrations** beside the section filter to see the alternate covers. For the editor locally, serve the project over HTTP using the command below. The static GitHub Pages host serves the editor and its bundled CodeMirror 5.65.20 dependency directly.
+Each new step earns 5 XP. Completing the project earns its original 25 XP completion award once. The daily check-in earns 10 XP once per local calendar day. Choose Milo, Amara, or Loop using the floating coach. Drafts, preferences, and rewards live in this browser. All original project folders retain their demos and teaching materials. For the original single-edit exercise on a featured day, append `&mode=exercise` to its studio URL.
 
 ## How to take the course
 
@@ -16,7 +16,7 @@ Open an app, predict how it works, and rebuild it in a fresh HTML file using the
 
 ## Run locally
 
-Open `index.html` directly, or run `python -m http.server 8000` in this folder and visit `http://localhost:8000`. Use the same local address between sessions for lessons about saved data. All apps are self-contained.
+Run `python -m http.server 8000` in this folder and visit `http://localhost:8000`. Use the same local address between sessions for saved drafts and progress. Each downloaded project runs as a single HTML file.
 
 ## 1. Your first pages
 

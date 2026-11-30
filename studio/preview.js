@@ -1,9 +1,16 @@
 // Edited HTML executes inside an opaque-origin iframe. Only the current frame can report results.
 // Its storage is scoped to this project, including while it tests the persistence lessons.
-function connectPreview(runId, initialStorage, initialScroll) {
+function connectPreview(runId, initialStorage, initialScroll, reportActivity) {
   const send = (type, value) =>
     parent.postMessage({ channel: "spp-studio", runId, type, value }, "*");
   const data = new Map(Object.entries(initialStorage));
+  if (reportActivity) {
+    for (const name of ["pointerdown", "keydown", "wheel"]) {
+      window.addEventListener(name, () => send("activity", true), {
+        passive: true,
+      });
+    }
+  }
   function persist() {
     send("storage", Object.fromEntries(data));
   }
@@ -122,6 +129,7 @@ export function buildDocument(
   initialStorage,
   check,
   initialScroll = 0,
+  reportActivity = false,
 ) {
   const policy =
     "<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data:; form-action 'none'; base-uri 'none'\">";
@@ -134,6 +142,8 @@ export function buildDocument(
       JSON.stringify(initialStorage) +
       "," +
       JSON.stringify(initialScroll) +
+      "," +
+      JSON.stringify(reportActivity) +
       ")",
   );
   const before = source.match(/<head(?:\s[^>]*)?>/i);

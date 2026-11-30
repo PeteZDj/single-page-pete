@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Guided build · Single Page Pete</title>
+    <link rel="stylesheet" href="../theme.css" />
+    <link
+      rel="stylesheet"
+      href="../studio/vendor/codemirror/lib/codemirror.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../studio/vendor/codemirror/addon/hint/show-hint.css"
+    />
+    <link rel="stylesheet" href="academy.css" />
+  </head>
+  <body class="workbench">
+    <header class="workbar">
+      <a class="wordmark" href="../#projects"
+        ><b>&lt;/&gt;</b> Single Page Pete<span>.</span></a
+      ><a href="../#projects" class="back-path">← Learning path</a>
+      <div class="work-stats">
+        <i class="icon xp-icon" aria-hidden="true">bolt</i><b id="xp">0 XP</b
+        ><i class="icon streak-icon" aria-hidden="true">local_fire_department</i
+        ><b id="streak">0 days</b>
+      </div>
+    </header>
+    <main id="work">
+      <header class="build-hero">
+        <div>
+          <small id="day-label" class="overline">GUIDED BUILD</small>
+          <h1 id="project-title">Opening build…</h1>
+          <p id="project-goal"></p>
+        </div>
+        <div class="build-meter">
+          <span id="meter-label"></span
+          ><progress id="meter" value="0" max="1"></progress
+          ><button class="link-btn" id="outline-open">
+            View steps <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </header>
+      <p id="error" role="alert" hidden></p>
+      <div class="split" id="split" hidden>
+        <section class="writing">
+          <div class="instruction">
+            <div class="step-kicker">
+              <small class="overline" id="step-number"></small
+              ><span id="step-value"></span>
+            </div>
+            <h2 id="step-title"></h2>
+            <p id="task"></p>
+            <details id="hint">
+              <summary>Get a hint</summary>
+              <p id="hint-text"></p>
+            </details>
+          </div>
+          <div class="ide">
+            <div class="editor-bar">
+              <span
+                ><i class="icon" aria-hidden="true">code</i
+                ><b id="filename">index.html</b></span
+              ><label
+                ><input type="checkbox" id="autocomplete" /> Autocomplete</label
+              >
+            </div>
+            <div class="insertion">
+              <span id="placement"></span
+              ><span id="save-state" role="status"></span>
+            </div>
+            <div class="code-box">
+              <textarea id="source" aria-label="Code for this step"></textarea>
+            </div>
+            <div class="code-foot">
+              <span id="position">Ln 1, Col 1</span
+              ><button id="example">See example</button>
+            </div>
+          </div>
+          <div class="entry-actions">
+            <button id="back-step" class="quiet">← Back</button
+            ><button id="check" class="action">
+              Check step <span aria-hidden="true">↵</span></button
+            ><button id="next" class="action" hidden>Next step →</button>
+          </div>
+          <p id="feedback" role="status"></p>
+        </section>
+        <div
+          id="divider"
+          role="separator"
+          tabindex="0"
+          aria-label="Resize code and preview"
+          aria-orientation="vertical"
+          aria-valuemin="32"
+          aria-valuemax="68"
+          aria-valuenow="50"
+        ></div>
+        <section class="view-panel">
+          <div class="view-tabs" role="group" aria-label="Preview views">
+            <button data-view="preview" aria-pressed="true">Live preview</button
+            ><button data-view="file" aria-pressed="false">Full file</button
+            ><button data-view="goal" aria-pressed="false">Goal</button>
+          </div>
+          <div class="mini-browser">
+            <span class="dots" aria-hidden="true">● ● ●</span
+            ><span id="preview-title">index.html</span>
+          </div>
+          <div class="stage" id="preview">
+            <div id="frame"></div>
+            <div id="empty-view">
+              <span>&lt;/&gt;</span><strong>Blank page</strong>
+              <p>Your first heading will appear here.</p>
+            </div>
+          </div>
+          <pre
+            id="file"
+            class="full-code"
+            aria-label="Assembled index.html"
+            hidden
+          ></pre>
+          <div id="goal" hidden>
+            <img id="goal-image" alt="The finished showcase site" /><a
+              id="demo-link"
+              target="_blank"
+              rel="noopener"
+              >Open showcase ↗</a
+            >
+          </div>
+          <div class="preview-foot">
+            <button id="run">
+              <i class="icon" aria-hidden="true">refresh</i> Run preview</button
+            ><button id="download">
+              <i class="icon" aria-hidden="true">download</i> Download HTML
+            </button>
+          </div>
+        </section>
+      </div>
+      <div id="finish" class="finish" hidden>
+        <i class="icon" aria-hidden="true">stars</i
+        ><small class="overline">BUILD COMPLETE</small>
+        <h2 id="finish-title"></h2>
+        <p id="finish-message"></p>
+        <a class="action" id="continue">Next build →</a
+        ><button id="review" class="quiet">Review my code</button
+        ><button id="export" class="quiet">Download my website</button>
+      </div>
+    </main>
+    <dialog id="outline">
+      <div class="modal-head">
+        <h2>Build steps</h2>
+        <form method="dialog">
+          <button aria-label="Close outline">×</button>
+        </form>
+      </div>
+      <ol id="step-list"></ol>
+    </dialog>
+    <dialog id="sample">
+      <div class="modal-head">
+        <h2>Worked example</h2>
+        <form method="dialog">
+          <button aria-label="Close example">×</button>
+        </form>
+      </div>
+      <p id="sample-note"></p>
+      <pre id="sample-code"></pre>
+    </dialog>
+    <script src="../studio/vendor/codemirror/lib/codemirror.js"></script>
+    <script src="../studio/vendor/codemirror/mode/xml/xml.js"></script>
+    <script src="../studio/vendor/codemirror/mode/javascript/javascript.js"></script>
+    <script src="../studio/vendor/codemirror/mode/css/css.js"></script>
+    <script src="../studio/vendor/codemirror/mode/htmlmixed/htmlmixed.js"></script>
+    <script src="../studio/vendor/codemirror/addon/edit/matchbrackets.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/show-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/xml-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/html-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/css-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/javascript-hint.js"></script>
+    <script type="module" src="build.js"></script>
+  </body>
+</html>

@@ -1,5 +1,6 @@
 import { exercises } from "./exercises.js";
 import { buildDocument } from "./preview.js";
+import { milestone } from "../build/path.js";
 import { createCoach } from "./coach.js";
 import { attachEditorTools } from "./editor-tools.js";
 
@@ -355,12 +356,18 @@ async function init() {
   };
   startFrame();
 }
-init().catch((error) => {
-  byId("workspace").hidden = true;
-  byId("title").textContent = "Lesson could not open";
-  byId("load-error").hidden = false;
-  byId("load-error").textContent =
-    location.protocol === "file:"
-      ? "Open the published course or serve this folder with a local HTTP server."
-      : error.message;
-});
+if (
+  milestone(day) &&
+  new URLSearchParams(location.search).get("mode") !== "exercise"
+) {
+  location.replace("../build/?day=" + day);
+} else
+  init().catch((error) => {
+    byId("workspace").hidden = true;
+    byId("title").textContent = "Lesson could not open";
+    byId("load-error").hidden = false;
+    byId("load-error").textContent =
+      location.protocol === "file:"
+        ? "Open the published course or serve this folder with a local HTTP server."
+        : error.message;
+  });

@@ -25,7 +25,7 @@ async def verify(browser, base, folder, gate):
     async with gate:
         page = await browser.new_page(viewport={"width": 1440, "height": 900})
         try:
-            await page.goto(f"{base}/studio/?day={day}")
+            await page.goto(f"{base}/studio/?day={day}&mode=exercise")
             await page.locator(".CodeMirror").wait_for()
             for finished in (False, True):
                 if finished:
