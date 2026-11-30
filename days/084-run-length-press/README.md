@@ -1,6 +1,6 @@
 # Day 084 · Run-length press
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/084-run-length-press/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/084-run-length-press/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=84) · [Open the app](https://petezdj.github.io/single-page-pete/days/084-run-length-press/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/084-run-length-press/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

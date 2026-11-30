@@ -1,6 +1,6 @@
 # Day 070 · Ink pad
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/070-ink-pad/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/070-ink-pad/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=70) · [Open the app](https://petezdj.github.io/single-page-pete/days/070-ink-pad/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/070-ink-pad/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

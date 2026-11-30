@@ -1,6 +1,6 @@
 # Day 029 · Panorama crop
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/029-panorama-crop/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/029-panorama-crop/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=29) · [Open the app](https://petezdj.github.io/single-page-pete/days/029-panorama-crop/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/029-panorama-crop/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

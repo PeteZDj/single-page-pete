@@ -1,6 +1,6 @@
 # Day 036 · Flashcard pocket
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/036-flashcard-pocket/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/036-flashcard-pocket/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=36) · [Open the app](https://petezdj.github.io/single-page-pete/days/036-flashcard-pocket/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/036-flashcard-pocket/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

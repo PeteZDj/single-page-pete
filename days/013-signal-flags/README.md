@@ -1,6 +1,6 @@
 # Day 013 · Signal flags
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/013-signal-flags/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/013-signal-flags/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=13) · [Open the app](https://petezdj.github.io/single-page-pete/days/013-signal-flags/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/013-signal-flags/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

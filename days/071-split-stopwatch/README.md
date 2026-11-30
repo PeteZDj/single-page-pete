@@ -1,6 +1,6 @@
 # Day 071 · Split stopwatch
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/071-split-stopwatch/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/071-split-stopwatch/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=71) · [Open the app](https://petezdj.github.io/single-page-pete/days/071-split-stopwatch/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/071-split-stopwatch/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

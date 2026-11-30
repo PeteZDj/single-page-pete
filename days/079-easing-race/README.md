@@ -1,6 +1,6 @@
 # Day 079 · Easing race
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/079-easing-race/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/079-easing-race/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=79) · [Open the app](https://petezdj.github.io/single-page-pete/days/079-easing-race/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/079-easing-race/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

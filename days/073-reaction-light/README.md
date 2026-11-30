@@ -1,6 +1,6 @@
 # Day 073 · Reaction light
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/073-reaction-light/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/073-reaction-light/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=73) · [Open the app](https://petezdj.github.io/single-page-pete/days/073-reaction-light/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/073-reaction-light/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -1,6 +1,6 @@
 # Day 038 · Undo pad
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/038-undo-pad/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/038-undo-pad/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=38) · [Open the app](https://petezdj.github.io/single-page-pete/days/038-undo-pad/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/038-undo-pad/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

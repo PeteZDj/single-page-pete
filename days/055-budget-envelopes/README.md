@@ -1,6 +1,6 @@
 # Day 055 · Budget envelopes
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/055-budget-envelopes/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/055-budget-envelopes/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=55) · [Open the app](https://petezdj.github.io/single-page-pete/days/055-budget-envelopes/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/055-budget-envelopes/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

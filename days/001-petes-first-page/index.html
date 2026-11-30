@@ -55,9 +55,24 @@
       }
       /* An anchor beginning with # jumps to the element whose id matches its destination. */
       #maker {
-        margin-top: 45vh;
+        margin-top: 1.5rem;
+        min-height: 60vh;
         border-top: 4px solid var(--ink);
       }
+
+      /* The page banner groups the title and brief. Its background is painted behind the text. */
+      header {
+        background: repeating-linear-gradient(0deg, transparent 0 5px, #46625d55 5px 6px), #122e31;
+        color: #c0e4bc;
+        border: 0;
+        border-radius: .6rem;
+        padding: 1.35rem 1.5rem;
+        margin: 1.25rem 0;
+      }
+      header h1 { margin: .25rem 0; }
+      header p { max-width: 38ch; margin: .45rem 0; }
+      .lesson { padding: 0 .65rem; }
+
     </style>
   </head>
   <body>

@@ -1,6 +1,6 @@
 # Day 058 · Palette archive
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/058-palette-archive/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/058-palette-archive/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=58) · [Open the app](https://petezdj.github.io/single-page-pete/days/058-palette-archive/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/058-palette-archive/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

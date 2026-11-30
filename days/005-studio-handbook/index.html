@@ -54,6 +54,20 @@
         cursor: pointer;
       }
       /* A summary supplies the keyboard-operable label for its details element. */
+
+      /* The page banner groups the title and brief. Its background is painted behind the text. */
+      header {
+        background: linear-gradient(90deg,transparent 92%,#9abd89 92% 94%,transparent 94% 96%,#9abd89 96% 98%,transparent 98%), #cdddad;
+        color: #243c32;
+        border: 0;
+        border-radius: .6rem;
+        padding: 1.35rem 1.5rem;
+        margin: 1.25rem 0;
+      }
+      header h1 { margin: .25rem 0; }
+      header p { max-width: 38ch; margin: .45rem 0; }
+      .lesson { padding: 0 .65rem; }
+      details {border-bottom:1px solid #c0cdab;} summary {color:#314c38;}
     </style>
   </head>
   <body>

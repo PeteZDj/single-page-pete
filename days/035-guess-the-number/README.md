@@ -1,6 +1,6 @@
 # Day 035 · Guess the number
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/035-guess-the-number/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/035-guess-the-number/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=35) · [Open the app](https://petezdj.github.io/single-page-pete/days/035-guess-the-number/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/035-guess-the-number/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

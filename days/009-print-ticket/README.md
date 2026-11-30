@@ -1,6 +1,6 @@
 # Day 009 · Print ticket
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/009-print-ticket/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/009-print-ticket/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=9) · [Open the app](https://petezdj.github.io/single-page-pete/days/009-print-ticket/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/009-print-ticket/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

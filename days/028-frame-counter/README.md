@@ -1,6 +1,6 @@
 # Day 028 · Frame counter
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/028-frame-counter/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/028-frame-counter/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=28) · [Open the app](https://petezdj.github.io/single-page-pete/days/028-frame-counter/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/028-frame-counter/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

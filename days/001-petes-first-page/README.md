@@ -1,6 +1,6 @@
 # Day 001 · Pete’s first page
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/001-petes-first-page/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/001-petes-first-page/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=1) · [Open the app](https://petezdj.github.io/single-page-pete/days/001-petes-first-page/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/001-petes-first-page/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

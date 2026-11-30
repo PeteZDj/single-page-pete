@@ -1,6 +1,6 @@
 # Day 048 · Receipt reader
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/048-receipt-reader/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/048-receipt-reader/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=48) · [Open the app](https://petezdj.github.io/single-page-pete/days/048-receipt-reader/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/048-receipt-reader/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

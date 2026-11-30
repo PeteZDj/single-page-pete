@@ -1,6 +1,6 @@
 # Day 032 · Item list manager
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/032-item-list-manager/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/032-item-list-manager/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=32) · [Open the app](https://petezdj.github.io/single-page-pete/days/032-item-list-manager/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/032-item-list-manager/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -1,6 +1,6 @@
 # Day 011 · Paper sunrise
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/011-paper-sunrise/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/011-paper-sunrise/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=11) · [Open the app](https://petezdj.github.io/single-page-pete/days/011-paper-sunrise/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/011-paper-sunrise/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

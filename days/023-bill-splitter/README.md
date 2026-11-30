@@ -1,6 +1,6 @@
 # Day 023 · Bill splitter
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/023-bill-splitter/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/023-bill-splitter/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=23) · [Open the app](https://petezdj.github.io/single-page-pete/days/023-bill-splitter/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/023-bill-splitter/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

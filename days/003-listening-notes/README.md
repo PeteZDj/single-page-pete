@@ -1,6 +1,6 @@
 # Day 003 · Listening notes
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/003-listening-notes/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/003-listening-notes/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=3) · [Open the app](https://petezdj.github.io/single-page-pete/days/003-listening-notes/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/003-listening-notes/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

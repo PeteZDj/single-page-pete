@@ -1,6 +1,6 @@
 # Day 005 · Studio handbook
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/005-studio-handbook/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/005-studio-handbook/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=5) · [Open the app](https://petezdj.github.io/single-page-pete/days/005-studio-handbook/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/005-studio-handbook/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -1,6 +1,6 @@
 # Day 047 · Morse desk
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/047-morse-desk/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/047-morse-desk/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=47) · [Open the app](https://petezdj.github.io/single-page-pete/days/047-morse-desk/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/047-morse-desk/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

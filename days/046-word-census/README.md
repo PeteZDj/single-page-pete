@@ -1,6 +1,6 @@
 # Day 046 · Word census
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/046-word-census/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/046-word-census/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=46) · [Open the app](https://petezdj.github.io/single-page-pete/days/046-word-census/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/046-word-census/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

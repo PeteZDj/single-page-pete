@@ -1,6 +1,6 @@
 # Day 049 · Line difference
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/049-line-difference/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/049-line-difference/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=49) · [Open the app](https://petezdj.github.io/single-page-pete/days/049-line-difference/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/049-line-difference/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -1,6 +1,6 @@
 # Day 085 · Bracket inspector
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/085-bracket-inspector/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/085-bracket-inspector/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=85) · [Open the app](https://petezdj.github.io/single-page-pete/days/085-bracket-inspector/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/085-bracket-inspector/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

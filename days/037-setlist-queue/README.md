@@ -1,6 +1,6 @@
 # Day 037 · Setlist queue
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/037-setlist-queue/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/037-setlist-queue/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=37) · [Open the app](https://petezdj.github.io/single-page-pete/days/037-setlist-queue/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/037-setlist-queue/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

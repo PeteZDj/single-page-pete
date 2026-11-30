@@ -1,6 +1,6 @@
 # Day 060 · Pocket kanban
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/060-pocket-kanban/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/060-pocket-kanban/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=60) · [Open the app](https://petezdj.github.io/single-page-pete/days/060-pocket-kanban/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/060-pocket-kanban/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

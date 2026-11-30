@@ -1,6 +1,6 @@
 # Day 077 · Visual metronome
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/077-visual-metronome/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/077-visual-metronome/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=77) · [Open the app](https://petezdj.github.io/single-page-pete/days/077-visual-metronome/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/077-visual-metronome/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

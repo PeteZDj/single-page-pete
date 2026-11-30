@@ -1,6 +1,6 @@
 # Day 072 · Pocket Pomodoro
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/072-pocket-pomodoro/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/072-pocket-pomodoro/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=72) · [Open the app](https://petezdj.github.io/single-page-pete/days/072-pocket-pomodoro/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/072-pocket-pomodoro/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -1,6 +1,6 @@
 # Day 017 · Day to night
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/017-day-to-night/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/017-day-to-night/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=17) · [Open the app](https://petezdj.github.io/single-page-pete/days/017-day-to-night/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/017-day-to-night/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

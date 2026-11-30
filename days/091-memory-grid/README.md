@@ -1,6 +1,6 @@
 # Day 091 · Memory grid
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/091-memory-grid/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/091-memory-grid/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=91) · [Open the app](https://petezdj.github.io/single-page-pete/days/091-memory-grid/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/091-memory-grid/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

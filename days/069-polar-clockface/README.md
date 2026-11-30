@@ -1,6 +1,6 @@
 # Day 069 · Polar clockface
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/069-polar-clockface/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/069-polar-clockface/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=69) · [Open the app](https://petezdj.github.io/single-page-pete/days/069-polar-clockface/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/069-polar-clockface/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

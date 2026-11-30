@@ -1,6 +1,6 @@
 # Day 068 · Paper ball arc
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/068-paper-ball-arc/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/068-paper-ball-arc/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=68) · [Open the app](https://petezdj.github.io/single-page-pete/days/068-paper-ball-arc/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/068-paper-ball-arc/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

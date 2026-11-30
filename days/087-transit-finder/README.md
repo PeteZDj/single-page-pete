@@ -1,6 +1,6 @@
 # Day 087 · Transit finder
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/087-transit-finder/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/087-transit-finder/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=87) · [Open the app](https://petezdj.github.io/single-page-pete/days/087-transit-finder/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/087-transit-finder/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

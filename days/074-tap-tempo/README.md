@@ -1,6 +1,6 @@
 # Day 074 · Tap tempo
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/074-tap-tempo/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/074-tap-tempo/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=74) · [Open the app](https://petezdj.github.io/single-page-pete/days/074-tap-tempo/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/074-tap-tempo/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

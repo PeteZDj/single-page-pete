@@ -1,6 +1,6 @@
 # Day 030 · Poster press
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/030-poster-press/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/030-poster-press/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=30) · [Open the app](https://petezdj.github.io/single-page-pete/days/030-poster-press/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/030-poster-press/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

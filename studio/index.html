@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lesson studio · Single Page Pete</title>
+    <link rel="stylesheet" href="vendor/codemirror/lib/codemirror.css" />
+    <link rel="stylesheet" href="studio.css" />
+  </head>
+  <body>
+    <header class="mast">
+      <a class="brand" href="../index.html#projects"
+        ><b aria-hidden="true">sp</b>Single Page Pete</a
+      >
+      <label class="switcher"
+        >Lesson
+        <select id="day" aria-label="Choose lesson" disabled></select
+      ></label>
+    </header>
+    <main>
+      <header class="heading">
+        <div>
+          <small id="section">Lesson studio</small>
+          <h1 id="title">Opening lesson…</h1>
+        </div>
+        <div class="navlinks">
+          <a id="notes" hidden>Lesson notes</a
+          ><a id="demo" hidden>Finished website</a>
+        </div>
+      </header>
+      <p id="load-error" role="alert" hidden></p>
+      <div id="workspace" class="workspace" hidden>
+        <aside class="brief panel">
+          <div class="panel-title"><h2>Lesson brief</h2></div>
+          <div class="brief-body">
+            <img
+              id="goal-image"
+              alt="Finished project preview"
+              width="800"
+              height="480"
+            />
+            <p id="goal"></p>
+            <h3>Your exercise</h3>
+            <p id="task"></p>
+            <button class="quiet" id="locate">Find the edit in code</button>
+            <details>
+              <summary>Hint</summary>
+              <p id="hint"></p>
+            </details>
+            <details>
+              <summary>Build walkthrough</summary>
+              <ol id="steps"></ol>
+              <a id="tutorial">Full illustrated tutorial</a>
+            </details>
+            <h3>Try it yourself</h3>
+            <p id="manual"></p>
+          </div>
+        </aside>
+        <section class="editor panel" aria-label="Code editor">
+          <div class="panel-title">
+            <h2>index.html</h2>
+            <span id="saved"></span>
+          </div>
+          <textarea id="source" aria-label="Edit project HTML"></textarea>
+          <div class="code-tools">
+            <button id="solution" class="quiet">View solution</button
+            ><button id="reset" class="quiet">Reset draft</button
+            ><button id="download" class="quiet">Download HTML</button>
+          </div>
+        </section>
+        <section class="output panel" aria-label="Preview and checks">
+          <div class="panel-title">
+            <h2>Preview</h2>
+            <span id="preview-state" role="status"></span>
+          </div>
+          <div id="screen"></div>
+          <div class="run-bar">
+            <button id="run">Run preview</button
+            ><button id="check" class="primary">Run checks</button>
+          </div>
+          <div class="results">
+            <h3>Checks</h3>
+            <p id="summary" role="status">
+              Run your checks to see the results.
+            </p>
+            <ul id="reports"></ul>
+            <a id="next" hidden>Next lesson</a>
+          </div>
+        </section>
+      </div>
+      <noscript>Enable JavaScript to use the interactive editor.</noscript>
+    </main>
+    <dialog id="reference">
+      <div class="panel-title">
+        <h2>Working solution</h2>
+        <button id="close-solution">Back to my code</button>
+      </div>
+      <pre id="reference-code"></pre>
+    </dialog>
+    <dialog id="confirm-reset">
+      <h2>Restore the starter?</h2>
+      <p>This replaces your saved code for this lesson.</p>
+      <form method="dialog">
+        <button value="cancel">Keep my draft</button
+        ><button value="reset">Restore starter</button>
+      </form>
+    </dialog>
+    <script src="vendor/codemirror/lib/codemirror.js"></script>
+    <script src="vendor/codemirror/mode/xml/xml.js"></script>
+    <script src="vendor/codemirror/mode/javascript/javascript.js"></script>
+    <script src="vendor/codemirror/mode/css/css.js"></script>
+    <script src="vendor/codemirror/mode/htmlmixed/htmlmixed.js"></script>
+    <script src="vendor/codemirror/addon/edit/matchbrackets.js"></script>
+    <script type="module" src="studio.js"></script>
+  </body>
+</html>

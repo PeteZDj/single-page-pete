@@ -1,6 +1,6 @@
 # Day 050 · Contrast checker
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/050-contrast-checker/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/050-contrast-checker/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=50) · [Open the app](https://petezdj.github.io/single-page-pete/days/050-contrast-checker/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/050-contrast-checker/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -1,6 +1,6 @@
 # Day 063 · Tide trace
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/063-tide-trace/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/063-tide-trace/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=63) · [Open the app](https://petezdj.github.io/single-page-pete/days/063-tide-trace/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/063-tide-trace/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

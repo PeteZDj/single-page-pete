@@ -1,6 +1,6 @@
 # Day 092 · Lights out studio
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/092-lights-out-studio/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/092-lights-out-studio/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=92) · [Open the app](https://petezdj.github.io/single-page-pete/days/092-lights-out-studio/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/092-lights-out-studio/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

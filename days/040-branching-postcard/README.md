@@ -1,6 +1,6 @@
 # Day 040 · Branching postcard
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/040-branching-postcard/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/040-branching-postcard/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=40) · [Open the app](https://petezdj.github.io/single-page-pete/days/040-branching-postcard/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/040-branching-postcard/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

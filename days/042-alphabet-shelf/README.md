@@ -1,6 +1,6 @@
 # Day 042 · Alphabet shelf
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/042-alphabet-shelf/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/042-alphabet-shelf/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=42) · [Open the app](https://petezdj.github.io/single-page-pete/days/042-alphabet-shelf/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/042-alphabet-shelf/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

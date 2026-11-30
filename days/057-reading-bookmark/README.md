@@ -1,6 +1,6 @@
 # Day 057 · Reading bookmark
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/057-reading-bookmark/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/057-reading-bookmark/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=57) · [Open the app](https://petezdj.github.io/single-page-pete/days/057-reading-bookmark/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/057-reading-bookmark/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

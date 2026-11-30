@@ -215,6 +215,23 @@ button:focus-visible {
 .card[hidden] {
   display: none;
 }
+.thumb-view {
+  display: inline-flex;
+  padding: .2rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: white;
+}
+.thumb-view button {
+  cursor: pointer;
+  border: 0;
+  border-radius: .35rem;
+  padding: .6rem .75rem;
+  color: var(--ink);
+  background: transparent;
+}
+.thumb-view button[aria-pressed="true"] { color: white; background: var(--ink); }
+.card footer { flex-wrap: wrap; }
 .preview {
   display: block;
   overflow: hidden;

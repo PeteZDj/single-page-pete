@@ -1,6 +1,6 @@
 # Day 081 · Binary hunt
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/081-binary-hunt/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/081-binary-hunt/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=81) · [Open the app](https://petezdj.github.io/single-page-pete/days/081-binary-hunt/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/081-binary-hunt/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

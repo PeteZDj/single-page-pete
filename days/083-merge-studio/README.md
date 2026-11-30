@@ -1,6 +1,6 @@
 # Day 083 · Merge studio
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/083-merge-studio/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/083-merge-studio/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=83) · [Open the app](https://petezdj.github.io/single-page-pete/days/083-merge-studio/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/083-merge-studio/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

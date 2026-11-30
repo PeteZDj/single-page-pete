@@ -1,6 +1,6 @@
 # Day 090 · Life garden
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/090-life-garden/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/090-life-garden/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=90) · [Open the app](https://petezdj.github.io/single-page-pete/days/090-life-garden/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/090-life-garden/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

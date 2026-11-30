@@ -1,6 +1,6 @@
 # Day 099 · Brick rehearsal
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/099-brick-rehearsal/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/099-brick-rehearsal/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=99) · [Open the app](https://petezdj.github.io/single-page-pete/days/099-brick-rehearsal/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/099-brick-rehearsal/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

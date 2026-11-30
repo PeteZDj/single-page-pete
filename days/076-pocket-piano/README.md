@@ -1,6 +1,6 @@
 # Day 076 · Pocket piano
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/076-pocket-piano/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/076-pocket-piano/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=76) · [Open the app](https://petezdj.github.io/single-page-pete/days/076-pocket-piano/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/076-pocket-piano/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

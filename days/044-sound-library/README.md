@@ -1,6 +1,6 @@
 # Day 044 · Sound library
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/044-sound-library/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/044-sound-library/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=44) · [Open the app](https://petezdj.github.io/single-page-pete/days/044-sound-library/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/044-sound-library/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

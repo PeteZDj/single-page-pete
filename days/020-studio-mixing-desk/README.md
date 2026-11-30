@@ -1,6 +1,6 @@
 # Day 020 · Studio mixing desk
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/020-studio-mixing-desk/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/020-studio-mixing-desk/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=20) · [Open the app](https://petezdj.github.io/single-page-pete/days/020-studio-mixing-desk/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/020-studio-mixing-desk/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

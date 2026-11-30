@@ -1,6 +1,6 @@
 # Day 082 · Insertion bench
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/082-insertion-bench/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/082-insertion-bench/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=82) · [Open the app](https://petezdj.github.io/single-page-pete/days/082-insertion-bench/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/082-insertion-bench/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

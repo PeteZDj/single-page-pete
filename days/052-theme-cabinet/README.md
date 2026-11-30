@@ -1,6 +1,6 @@
 # Day 052 · Theme cabinet
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/052-theme-cabinet/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/052-theme-cabinet/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=52) · [Open the app](https://petezdj.github.io/single-page-pete/days/052-theme-cabinet/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/052-theme-cabinet/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

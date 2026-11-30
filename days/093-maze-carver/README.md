@@ -1,6 +1,6 @@
 # Day 093 · Maze carver
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/093-maze-carver/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/093-maze-carver/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=93) · [Open the app](https://petezdj.github.io/single-page-pete/days/093-maze-carver/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/093-maze-carver/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

@@ -4,6 +4,12 @@
 
 [Browse the live showcase](https://petezdj.github.io/single-page-pete/) · [Start day 1](https://petezdj.github.io/single-page-pete/days/001-petes-first-page/lesson.html)
 
+## Interactive studio
+
+[Open the first exercise](https://petezdj.github.io/single-page-pete/studio/?day=1) or choose **Open editor** on any library card. Each exercise opens a single HTML file at the line to change. Follow the brief, edit the highlighted code, then choose **Run preview** or **Run checks**. Ctrl+Enter (Cmd+Enter on Mac) refreshes the preview. The **View solution** button opens a read-only reference. Each lesson keeps its own draft in this browser. Download HTML to keep a separate copy.
+
+The library opens with screenshots of the working websites. Choose **Illustrations** beside the section filter to see the alternate covers. For the editor locally, serve the project over HTTP using the command below. The static GitHub Pages host serves the editor and its bundled CodeMirror 5.65.20 dependency directly.
+
 ## How to take the course
 
 Open an app, predict how it works, and rebuild it in a fresh HTML file using the lesson README. Each folder includes a runnable page, an illustrated tutorial, three browser screenshots, a recording script, and an independent exercise. The scripts are production material for the YouTube and course editions.

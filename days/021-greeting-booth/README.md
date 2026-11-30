@@ -1,6 +1,6 @@
 # Day 021 · Greeting booth
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/021-greeting-booth/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/021-greeting-booth/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=21) · [Open the app](https://petezdj.github.io/single-page-pete/days/021-greeting-booth/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/021-greeting-booth/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

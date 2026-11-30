@@ -1,6 +1,6 @@
 # Day 007 · Lunch counter
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/007-lunch-counter/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/007-lunch-counter/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=7) · [Open the app](https://petezdj.github.io/single-page-pete/days/007-lunch-counter/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/007-lunch-counter/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

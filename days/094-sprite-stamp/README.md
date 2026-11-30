@@ -1,6 +1,6 @@
 # Day 094 · Sprite stamp
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/094-sprite-stamp/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/094-sprite-stamp/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=94) · [Open the app](https://petezdj.github.io/single-page-pete/days/094-sprite-stamp/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/094-sprite-stamp/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

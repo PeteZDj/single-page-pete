@@ -1,6 +1,6 @@
 # Day 024 · Temperature desk
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/024-temperature-desk/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/024-temperature-desk/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=24) · [Open the app](https://petezdj.github.io/single-page-pete/days/024-temperature-desk/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/024-temperature-desk/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

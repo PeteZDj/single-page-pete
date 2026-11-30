@@ -1,0 +1,1402 @@
+[
+  {
+    "path": "001-petes-first-page",
+    "title": "Pete’s first page",
+    "section": "Your first pages",
+    "goal": "Make a personal introduction with a heading, a paragraph and a link.",
+    "manual": "Click Meet the maker. The address ends in #maker and the browser moves to the introduction.",
+    "hint": "The link is usable before any color or spacing is applied. Its destination belongs to the section, so moving that section does not break the jump.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Build the introduction first, then put its id on the section you actually want to land on.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "002-the-chai-card",
+    "title": "The chai card",
+    "section": "Your first pages",
+    "goal": "Publish a recipe someone can follow at the stove.",
+    "manual": "Count three numbered steps and check that the ingredients use bullets.",
+    "hint": "A reader can reorder the ingredients on a shopping trip. Reordering the method changes the recipe, which is why the two lists use different elements.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Write the ingredients as a shopping list before numbering the method.",
+      "Read the content in document order. Make the structure understandable before applying the page styling."
+    ]
+  },
+  {
+    "path": "003-listening-notes",
+    "title": "Listening notes",
+    "section": "Your first pages",
+    "goal": "Lay out a short record review with a pull quote.",
+    "manual": "Read the quote and its caption together, then locate the listening notes.",
+    "hint": "The sentence and its attribution form one figure. Moving the caption outside that figure would lose their relationship.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Read the quote aloud once, then show where the attribution sits in the markup.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "004-gig-timetable",
+    "title": "Gig timetable",
+    "section": "Your first pages",
+    "goal": "Give a small concert a readable running order.",
+    "manual": "Find the 19:30 set in the table and read its room.",
+    "hint": "Read across the 19:30 row. Time, performance and room answer different questions, so each needs its own cell.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Read one row from left to right while highlighting its column headings.",
+      "Read the content in document order. Make the structure understandable before applying the page styling."
+    ]
+  },
+  {
+    "path": "005-studio-handbook",
+    "title": "Studio handbook",
+    "section": "Your first pages",
+    "goal": "Make a compact handbook with expandable answers.",
+    "manual": "Focus Equipment and press Enter twice. Its answer opens and closes.",
+    "hint": "The browser already remembers which disclosure is open. Giving the summary a click listener would duplicate work the element handles for us.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Open Equipment with the mouse, then repeat the action with the keyboard.",
+      "Read the content in document order. Make the structure understandable before applying the page styling."
+    ]
+  },
+  {
+    "path": "006-call-sheet",
+    "title": "Call sheet",
+    "section": "Your first pages",
+    "goal": "Group a film crew’s morning into scannable label and value pairs.",
+    "manual": "Find the meeting point and the time without reading the whole sheet.",
+    "hint": "Crew call names a piece of information. The following time supplies its value. A heading for every term would make this tiny document noisy to navigate.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Make a term for Crew call and put the time in its following dd element.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "007-lunch-counter",
+    "title": "Lunch counter",
+    "section": "Your first pages",
+    "goal": "Build a menu with two columns that collapse gracefully.",
+    "manual": "Narrow the browser and verify every price stays beside its dish.",
+    "hint": "A long dish name needs somewhere to wrap. Keeping the price in a separate flex child gives the two pieces independent widths.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Push the prices right only after all three dishes read correctly without styling.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "008-field-guide",
+    "title": "Field guide",
+    "section": "Your first pages",
+    "goal": "Arrange three habitats in a responsive card grid.",
+    "manual": "Shrink the page until the cards stack into one column.",
+    "hint": "Three cards can share a row only when each has room for its minimum width and the gaps. That threshold is why the layout changes without a device-specific breakpoint.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Start with one habitat, duplicate the article, then turn the parent into a grid.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "009-print-ticket",
+    "title": "Print ticket",
+    "section": "Your first pages",
+    "goal": "Design a gig ticket with a separate print treatment.",
+    "manual": "Open print preview. Only the ticket and its identifying details should print.",
+    "hint": "Print preview renders the same HTML using a different set of rules. That lets one ticket serve a screen and a sheet of paper.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Show the screen ticket beside print preview. Point out which selector removes the header.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "010-contact-sheet",
+    "title": "Contact sheet",
+    "section": "Your first pages",
+    "goal": "Compose a single-page portfolio out of captioned color studies.",
+    "manual": "Resize the page and confirm that each composition stays square.",
+    "hint": "Each tile computes its height from its width. Narrowing the grid changes the dimensions while the ratio stays fixed.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Give the first study an aspect ratio before adding its color bands.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "011-paper-sunrise",
+    "title": "Paper sunrise",
+    "section": "Drawing with CSS",
+    "goal": "Draw a horizon using layered CSS backgrounds.",
+    "manual": "Change the sun’s vertical position from 48% to 25% and watch it rise.",
+    "hint": "The landscape has three paint layers. If the ground goes underneath the sun, the entire disc shows and the sunset illusion disappears.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Paint the flat sky, then the sun, then the ground that covers the bottom of the disc.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "012-vinyl-sleeve",
+    "title": "Vinyl sleeve",
+    "section": "Drawing with CSS",
+    "goal": "Illustrate a record using repeating concentric grooves.",
+    "manual": "Double the groove spacing and count fewer visible rings.",
+    "hint": "The label covers the inner grooves because its gradient comes first. Adjust its color stops to change the label without redrawing the record.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Start with a disc, add grooves and finish with the paper label on top.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "013-signal-flags",
+    "title": "Signal flags",
+    "section": "Drawing with CSS",
+    "goal": "Draw a signal flag with diagonal color stops.",
+    "manual": "Change the angle to 90deg. The diagonal bands become vertical.",
+    "hint": "The abrupt boundary comes from adjacent colors meeting at one stop. Separate the stops and a blurred transition appears.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Keep both sides of each stripe boundary at exactly the same percentage.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "014-city-silhouette",
+    "title": "City silhouette",
+    "section": "Drawing with CSS",
+    "goal": "Build a skyline from boxes aligned to a common baseline.",
+    "manual": "Give one tower a height of 90% and verify its base stays on the ground.",
+    "hint": "The parent sets the ground level. Changing one tower’s height moves only its roof because the bases share end alignment.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Set a fixed scene height so the towers have a reference for their percentage heights.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "015-paper-peaks",
+    "title": "Paper peaks",
+    "section": "Drawing with CSS",
+    "goal": "Cut a mountain landscape from three colored planes.",
+    "manual": "Move the first summit from 30% to 50% and compare the ridgeline.",
+    "hint": "The polygon joins its points in written order. One out-of-order corner can create a fold across the silhouette.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Sketch the polygon vertices on paper in the same order as the CSS points.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "016-orbit-study",
+    "title": "Orbit study",
+    "section": "Drawing with CSS",
+    "goal": "Make a moon orbit around a planet.",
+    "manual": "Watch one orbit and enable reduced motion to freeze the scene.",
+    "hint": "Rotating a circle alone is invisible. The little moon makes the changing orientation observable.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Rotate just the orbit wrapper. Leave the planet attached to the background.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "017-day-to-night",
+    "title": "Day to night",
+    "section": "Drawing with CSS",
+    "goal": "Switch a landscape from daylight to dusk with a checkbox.",
+    "manual": "Toggle Dusk by keyboard and compare the sky and sun.",
+    "hint": "The sky is a later sibling of the checkbox. Wrapping either element in an extra container can stop the selector from matching.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Place the checkbox before the landscape so the sibling selector can reach it.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "018-flip-exhibit",
+    "title": "Flip exhibit",
+    "section": "Drawing with CSS",
+    "goal": "Reveal the reverse side of a museum label.",
+    "manual": "Toggle Turn card twice and confirm both sides remain readable.",
+    "hint": "The back is already rotated before the card turns. Two half-turns make its text face the reader again.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Make the back face readable at 180 degrees before wiring the checkbox.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "019-type-specimen",
+    "title": "Type specimen",
+    "section": "Drawing with CSS",
+    "goal": "Build a responsive type specimen that scales within readable limits.",
+    "manual": "Narrow and widen the window. The headline scales between its limits.",
+    "hint": "The middle value tracks the viewport. Once either boundary wins, resizing the window stops changing the headline.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Type a very short word and a long one while resizing the viewport.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "020-studio-mixing-desk",
+    "title": "Studio mixing desk",
+    "section": "Drawing with CSS",
+    "goal": "Make level meters with custom properties and repeated stripes.",
+    "manual": "Raise the bass level to 90% in the source and compare the three meters.",
+    "hint": "The stripe pattern is shared across the desk. The custom property changes only the boundary between lit and unlit segments.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Read it in order before adding layout rules.",
+      "Draw one complete meter before assigning separate fill values to the three channels.",
+      "Place the drawing and layout rules inside a style element in the head."
+    ]
+  },
+  {
+    "path": "021-greeting-booth",
+    "title": "Greeting booth",
+    "section": "Inputs and live previews",
+    "goal": "Connect a text field to a live greeting.",
+    "manual": "Type Pete and expect Hello, Pete! Clear the field to see the fallback.",
+    "hint": "A field containing spaces has visible width but no name after trimming. That is when the greeting chooses its fallback.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Trace a single keystroke from the field through trim to the output.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "022-tempo-translator",
+    "title": "Tempo translator",
+    "section": "Inputs and live previews",
+    "goal": "Convert beats per minute into milliseconds per beat.",
+    "manual": "Set 120 BPM and read 500 ms per beat.",
+    "hint": "At sixty beats per minute there is exactly one second between beats. Doubling the tempo must halve that interval.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Write 60,000 on screen and divide it by the BPM before moving the slider.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "023-bill-splitter",
+    "title": "Bill splitter",
+    "section": "Inputs and live previews",
+    "goal": "Calculate each guest’s share of a bill.",
+    "manual": "Enter 900 and 3 to get 300.00 each. Try zero guests to trigger the validation.",
+    "hint": "Zero is a valid bill but an impossible divisor. Those two controls therefore need different validation rules.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Work the 900 divided by 3 example by hand before validating guest count.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "024-temperature-desk",
+    "title": "Temperature desk",
+    "section": "Inputs and live previews",
+    "goal": "Show the Fahrenheit equivalent of a Celsius reading.",
+    "manual": "Compare 0°C and 100°C. Expect 32°F and 212°F.",
+    "hint": "The offset explains why multiplying alone fails. Zero Celsius still sits thirty-two degrees above zero Fahrenheit.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Use freezing water as the first reference point and boiling water as the second.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "025-reading-clock",
+    "title": "Reading clock",
+    "section": "Inputs and live previews",
+    "goal": "Estimate the time needed to read a passage.",
+    "manual": "At 200 words a minute, a ten-word sentence takes three seconds.",
+    "hint": "An empty passage must bypass splitting entirely. Otherwise an empty token could be mistaken for a word.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Check the empty passage before counting spaces between words.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "026-swatch-mixer",
+    "title": "Swatch mixer",
+    "section": "Inputs and live previews",
+    "goal": "Mix a color using red, green and blue channels.",
+    "manual": "Set red to 255 and both other channels to zero. The swatch turns red.",
+    "hint": "Only the selected channel changes when you move one slider. Keeping the other two values in the same array preserves their contribution.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Move just the red slider. Show which component of the output changed.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "027-border-workshop",
+    "title": "Border workshop",
+    "section": "Inputs and live previews",
+    "goal": "Sculpt an asymmetric tile with paired corner radii.",
+    "manual": "Set the first pair to 50 and the second to zero. Two opposite corners round off.",
+    "hint": "Opposite corners share a slider because the same value appears twice in the four-part radius.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Read the corner sequence clockwise while outlining the tile with the cursor.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "028-frame-counter",
+    "title": "Frame counter",
+    "section": "Inputs and live previews",
+    "goal": "Convert a shot length into a frame count.",
+    "manual": "Try 2.5 seconds at 24 fps and expect 60 frames.",
+    "hint": "A fractional shot length can still yield a whole frame count. Rounding happens after multiplication to keep that precision.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw a two-second timeline and split each second into 24 frames.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "029-panorama-crop",
+    "title": "Panorama crop",
+    "section": "Inputs and live previews",
+    "goal": "Preview how an aspect ratio changes a landscape frame.",
+    "manual": "Switch from 16 by 9 to 1 by 1 and look for a square landscape.",
+    "hint": "A ratio describes a shape without choosing a pixel size. The frame can shrink for a phone and still preserve the composition.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Keep the landscape fills on the element whose aspect ratio changes.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "030-poster-press",
+    "title": "Poster press",
+    "section": "Inputs and live previews",
+    "goal": "Compose a live poster using editable type and ink.",
+    "manual": "Enter Night Shift and choose a new ink. Both changes appear on the poster.",
+    "hint": "Treat the headline as text. A viewer typing angle brackets should see those characters in the poster.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Write the headline with textContent, then apply the ink through style.color.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "031-click-counter",
+    "title": "Click counter",
+    "section": "Events and state",
+    "goal": "Keep a score between button presses.",
+    "manual": "Press Count three times, then Reset. Expect three followed by zero.",
+    "hint": "Both buttons update the same number. Rendering from that number keeps the display consistent after a reset.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Put the count outside both listeners and point to the two calls to render.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "032-item-list-manager",
+    "title": "Item list manager",
+    "section": "Events and state",
+    "goal": "Turn typed drafts into a list using a real form.",
+    "manual": "Add Tea and Milk, then submit spaces. Expect exactly two entries and a cleared field.",
+    "hint": "The cleared field and the displayed row have separate lifetimes. Copy the text to the row before clearing the field.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Submit once with the button and once with Enter to show why the handler belongs on the form.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "033-cue-deck",
+    "title": "Cue deck",
+    "section": "Events and state",
+    "goal": "Cycle through stage directions in a fixed order.",
+    "manual": "Advance four times and compare the final cue to the first.",
+    "hint": "After the last cue the next index equals the array length. Taking the remainder maps that position back to zero.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Write the four indices in a circle and trace the jump from three to zero.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "034-pocket-die",
+    "title": "Pocket die",
+    "section": "Events and state",
+    "goal": "Roll a six-sided die and keep its last five results.",
+    "manual": "Roll six times. Only five values remain, each between one and six.",
+    "hint": "Putting the new roll at the front lets the length limit discard the oldest value at the end.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "List the six intervals between zero and one before converting the fraction to a face.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "035-guess-the-number",
+    "title": "Guess the number",
+    "section": "Events and state",
+    "goal": "Give high or low feedback until the player finds a hidden integer.",
+    "manual": "Try 1 and 20. Use the hints until you find the secret, then start another round.",
+    "hint": "Generating the secret on every guess would invalidate the clues. Only a new round should choose a new number.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Play a round by always choosing the middle of the remaining interval.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "036-flashcard-pocket",
+    "title": "Flashcard pocket",
+    "section": "Events and state",
+    "goal": "Reveal and advance through HTML vocabulary cards.",
+    "manual": "Reveal the answer and advance. The next card should show its question.",
+    "hint": "The next card always starts on its question. Resetting the revealed flag avoids leaking the previous side into the new card.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Flip the first card, then advance while it is showing its answer.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "037-setlist-queue",
+    "title": "Setlist queue",
+    "section": "Events and state",
+    "goal": "Move tracks through a first-in, first-out queue.",
+    "manual": "Queue two titles and play each one. They should play in insertion order.",
+    "hint": "Read the queue before removing the song. The label should identify the track just taken from the front.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw the queue with its oldest song at the left edge before playing it.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "038-undo-pad",
+    "title": "Undo pad",
+    "section": "Events and state",
+    "goal": "Give a text editor a stack of named checkpoints.",
+    "manual": "Save A, save B, type C and restore twice. Expect B then A.",
+    "hint": "Two checkpoints can contain identical text. They are still separate saves because the stack tracks actions in order.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Capture two checkpoints with different text and label the top of the stack.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "039-seat-picker",
+    "title": "Seat picker",
+    "section": "Events and state",
+    "goal": "Toggle seats in a small theater booking preview.",
+    "manual": "Select A1 and A2, then deselect A1. Only A2 should remain.",
+    "hint": "Membership, the visible highlight and the pressed attribute all describe one selection. Update them together during the same click.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Read the pressed state on one seat and compare it with membership in the Set.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "040-branching-postcard",
+    "title": "Branching postcard",
+    "section": "Events and state",
+    "goal": "Tell a tiny story with choices that lead to different scenes.",
+    "manual": "Follow the river and the ridge on separate trips. You should reach two different endings.",
+    "hint": "The choice label is for the reader and the destination id is for the program. Two differently worded choices could lead to the same scene.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Follow a destination id from the choice table to the next scene.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "041-title-slugger",
+    "title": "Title slugger",
+    "section": "Working with data",
+    "goal": "Turn a headline into a URL-friendly slug.",
+    "manual": "Type Café at Dawn! and expect cafe-at-dawn.",
+    "hint": "The combining accent is removed after normalization. Reversing those operations can silently lose the letter in an accented word.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Show the input after normalization before replacing runs of punctuation.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "042-alphabet-shelf",
+    "title": "Alphabet shelf",
+    "section": "Working with data",
+    "goal": "Sort a list of titles for a reading shelf.",
+    "manual": "Enter Book 10 and Book 2 on separate lines. Book 2 should come first.",
+    "hint": "Without numeric comparison, character one in ten can sort before character two. Test with a pair that exposes the difference.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Compare ordinary string order with numeric-aware order using Book 2 and Book 10.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "043-tag-press",
+    "title": "Tag press",
+    "section": "Working with data",
+    "goal": "Clean a messy comma-separated tag list.",
+    "manual": "Type Art, art, CSS and expect two tags.",
+    "hint": "Removing duplicates before lowercasing would keep both spellings of Art. Clean the data first.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Point at the first Art before normalizing the duplicate art.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "044-sound-library",
+    "title": "Sound library",
+    "section": "Working with data",
+    "goal": "Filter sample names by a partial search term.",
+    "manual": "Search kick and find two samples. Search xyz and see a clear empty state.",
+    "hint": "Compare lowercase copies while displaying the original name. Searching does not need to change what a sample is called.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Type a query one character at a time and watch the matching names disappear.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "045-score-bench",
+    "title": "Score bench",
+    "section": "Working with data",
+    "goal": "Summarize a series with its mean and range.",
+    "manual": "Enter 2,4,6 and expect a mean of 4 and a range of 4. Try a letter.",
+    "hint": "One invalid token can contaminate every statistic. Validate the whole list before reducing or taking its extrema.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Compute the sum by hand, then point out why division happens after reduce.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "046-word-census",
+    "title": "Word census",
+    "section": "Working with data",
+    "goal": "Count repeated words in a passage.",
+    "manual": "Type Rain rain sun and expect rain × 2 and sun × 1.",
+    "hint": "The count starts at zero only the first time a word appears. Later visits read and increment the existing value.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Trace the Map entry for rain before and after its second appearance.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "047-morse-desk",
+    "title": "Morse desk",
+    "section": "Working with data",
+    "goal": "Encode a radio message using a lookup table.",
+    "manual": "Type SOS NOW and check that SOS reads ... --- ... and a slash separates the words.",
+    "hint": "Joining letters and joining words happen at different levels. Keep the slash between words so the boundaries remain legible.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Encode S and O individually before joining them into SOS.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "048-receipt-reader",
+    "title": "Receipt reader",
+    "section": "Working with data",
+    "goal": "Parse a two-column receipt and total its line amounts.",
+    "manual": "Enter Tea,50 and Rice,120 on separate lines. Expect KSh 170.00. Omit a price to locate the bad row.",
+    "hint": "An empty string converts to numeric zero. Check for a missing price explicitly before accepting the amount.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Highlight the row number when an amount is missing.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "049-line-difference",
+    "title": "Line difference",
+    "section": "Working with data",
+    "goal": "Compare two sets of credits line by line.",
+    "manual": "Change Jo to Jay in the second field. Look for one added name and one removed name.",
+    "hint": "This comparison ignores order and repeated credits. Membership in each set is exactly what decides the change.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Show the names shared by both credit lists before isolating the changed names.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "050-contrast-checker",
+    "title": "Contrast checker",
+    "section": "Working with data",
+    "goal": "Measure the contrast ratio between two inks.",
+    "manual": "Select black and white. Expect 21.00 to 1. Identical colors should give 1.00.",
+    "hint": "The lightest luminance belongs in the numerator. Adding the small offset keeps the dark extreme finite.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Trace one channel of mid-gray through the nonlinear branch of the formula.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "051-scratch-journal",
+    "title": "Scratch journal",
+    "section": "Saving in the browser",
+    "goal": "Restore a draft after the browser closes.",
+    "manual": "Write a sentence and reload the page at the same address. The sentence should return.",
+    "hint": "Saving the current string on each input event captures the final character even if the user reloads before leaving the field.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Reload immediately after the last typed character and point out its return.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "052-theme-cabinet",
+    "title": "Theme cabinet",
+    "section": "Saving in the browser",
+    "goal": "Remember a reader’s preferred palette.",
+    "manual": "Choose Night and reload. The page should still use the night palette.",
+    "hint": "Restore a known theme name. A palette removed in a later version can safely fall back to Day.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Inspect the theme name before applying it to the body attribute.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "053-water-tally",
+    "title": "Water tally",
+    "section": "Saving in the browser",
+    "goal": "Record glasses against a daily goal.",
+    "manual": "Add two glasses, reload, then start a new tally. Expect two followed by zero.",
+    "hint": "The progress bar is bounded by its goal, while the number can grow past it. Both are derived from one tally.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Raise the tally past eight. Compare the capped bar with the numeric total.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "054-packing-board",
+    "title": "Packing board",
+    "section": "Saving in the browser",
+    "goal": "Remember which pieces of kit are ready.",
+    "manual": "Check Camera, reload, then uncheck it. The other items keep their own states.",
+    "hint": "Restore checkbox state before attaching the listener. Loading an earlier session should not count as a new user action.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Reload after ticking just one piece of kit and follow its name through restoration.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "055-budget-envelopes",
+    "title": "Budget envelopes",
+    "section": "Saving in the browser",
+    "goal": "Assign spending to categories and keep a running total.",
+    "manual": "Add 1.10 and 2.20 to Food. Reload and check for 3.30.",
+    "hint": "The stored value is cents. Convert to display units only when drawing the readout.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Add two small decimal amounts and inspect the stored integer total.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "056-weekly-rhythm",
+    "title": "Weekly rhythm",
+    "section": "Saving in the browser",
+    "goal": "Keep a seven-day practice strip.",
+    "manual": "Toggle Monday and Friday and reload. Both should remain pressed.",
+    "hint": "Monday and Friday occupy different slots. A click changes one slot and writes the entire updated week.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Toggle two nonadjacent days and inspect their array positions.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "057-reading-bookmark",
+    "title": "Reading bookmark",
+    "section": "Saving in the browser",
+    "goal": "Remember a position in a short serial.",
+    "manual": "Move to passage two and reload. Return to passage one and check that Back is disabled.",
+    "hint": "Clamp navigation using the button state at each boundary. Loading passage four should immediately disable Forward.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Try advancing past the final passage while watching the button's disabled state.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "058-palette-archive",
+    "title": "Palette archive",
+    "section": "Saving in the browser",
+    "goal": "Save a collection of distinct paint swatches.",
+    "manual": "Save the same ink twice. Reload and verify the archive shows a single swatch.",
+    "hint": "The hexadecimal string is both a swatch identity and its paint value. A second save of the same string can be ignored.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Collect the same ink twice and highlight the membership check.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "059-ballot-box",
+    "title": "Ballot box",
+    "section": "Saving in the browser",
+    "goal": "Count votes and show each option’s share.",
+    "manual": "Vote twice for Keys and once for Bass. Look for 67% and 33% after reloading.",
+    "hint": "The empty ballot has a total of zero. Handle it before division so the first screen displays a sensible share.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Run a three-vote election and explain why rounded shares can lose precision.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "060-pocket-kanban",
+    "title": "Pocket kanban",
+    "section": "Saving in the browser",
+    "goal": "Move named tasks through three saved workflow stages.",
+    "manual": "Add Record intro, advance it twice, then reload. Find it in Done.",
+    "hint": "Moving a task changes only its stage. Keeping the same record preserves its name as the board is redrawn.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Follow one task record as its stage changes twice without changing its title.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "061-graph-paper",
+    "title": "Graph paper",
+    "section": "Drawing with canvas",
+    "goal": "Draw evenly spaced grid lines on a canvas.",
+    "manual": "Double the spacing from 20 to 40 and count half as many columns.",
+    "hint": "Starting a fresh path keeps today's grid independent of the previous one. Clearing pixels alone does not reset the path.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw only vertical lines, then add the horizontal pass with the same spacing.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "062-rosette-wheel",
+    "title": "Rosette wheel",
+    "section": "Drawing with canvas",
+    "goal": "Build a rosette by rotating an ellipse.",
+    "manual": "Select six petals and identify six equally spaced tips.",
+    "hint": "Restore the drawing context after every petal. Otherwise each petal would inherit the last one’s transforms.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw one ellipse before translating and rotating the next one.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "063-tide-trace",
+    "title": "Tide trace",
+    "section": "Drawing with canvas",
+    "goal": "Plot a sine wave from sampled points.",
+    "manual": "Set amplitude to zero and the curve becomes a horizontal line.",
+    "hint": "The midpoint stays at 160 pixels for every x. Amplitude changes the distance from that center.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Find three points where the sine crosses the center line.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "064-spirograph-desk",
+    "title": "Spirograph desk",
+    "section": "Drawing with canvas",
+    "goal": "Trace a closed looping curve with two coupled angles.",
+    "manual": "Set the inner frequency to 4 and compare it with 7.",
+    "hint": "Use the same parameter for both rotating vectors. Their frequency relationship determines how many small loops fit in one cycle.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Trace the large circular motion first, then add the small rotating vector.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "065-dot-halftone",
+    "title": "Dot halftone",
+    "section": "Drawing with canvas",
+    "goal": "Translate a brightness ramp into printed dot sizes.",
+    "manual": "Push the maximum radius down and watch the dark end of the field open up.",
+    "hint": "Brightness represents covered area. Taking a square root converts an area proportion into the radius used by the canvas.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Compare dot diameters at the dark end and midpoint of the ramp.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "066-terrain-seed",
+    "title": "Terrain seed",
+    "section": "Drawing with canvas",
+    "goal": "Generate a repeatable landscape from a seed.",
+    "manual": "Move from seed 17 to 18, then back to 17. The first ridge returns.",
+    "hint": "Reset the generator from the slider on every redraw. Keeping it between redraws would make the same seed produce different pictures.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Trace the first random value from a fixed seed on two redraws.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "067-fractal-orchard",
+    "title": "Fractal orchard",
+    "section": "Drawing with canvas",
+    "goal": "Draw a tree by recursively splitting branches.",
+    "manual": "Compare depth 1 with depth 3. Count one segment versus seven.",
+    "hint": "The depth check must happen before growing either child. Every extra level can roughly double the amount of work.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw depth one before expanding to two children per branch.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "068-paper-ball-arc",
+    "title": "Paper ball arc",
+    "section": "Drawing with canvas",
+    "goal": "Plot a ball’s flight at several launch angles in a simplified sport simulation.",
+    "manual": "Compare 30 and 60 degrees. The landing distance should be almost identical.",
+    "hint": "Screen y grows downward. Subtracting the height above the floor makes the ball rise on screen.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Freeze the angle at 45 degrees and mark the apex and landing position.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "069-polar-clockface",
+    "title": "Polar clockface",
+    "section": "Drawing with canvas",
+    "goal": "Place labels and ticks around a dial.",
+    "manual": "Set six divisions. The third numbered mark should sit opposite the last one.",
+    "hint": "Sine and cosine place points on a unit circle. Multiplying them by different radii gives a tick an inner and an outer endpoint.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Place the twelve-o’clock label first and show the quarter-turn offset.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "070-ink-pad",
+    "title": "Ink pad",
+    "section": "Drawing with canvas",
+    "goal": "Draw on a canvas with a mouse, pen or touch.",
+    "manual": "Draw near each corner on a narrow screen, then clear the page.",
+    "hint": "The browser reports viewport coordinates. Subtract the canvas position before applying its scale factor.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw near the far right at two window widths to expose coordinate scaling.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "071-split-stopwatch",
+    "title": "Split stopwatch",
+    "section": "Time, motion and sound",
+    "goal": "Measure elapsed time and record lap marks.",
+    "manual": "Start the watch, take two splits and stop. The saved split times should stay fixed.",
+    "hint": "Stopping adds the current running interval to previously accumulated time. Starting again sets a fresh origin for the next interval.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Compare the saved elapsed time with the fresh clock delta while the watch runs.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "072-pocket-pomodoro",
+    "title": "Pocket Pomodoro",
+    "section": "Time, motion and sound",
+    "goal": "Run a focus interval that can pause and resume.",
+    "manual": "Start a one-minute session, pause it, wait, then resume. The paused seconds should remain.",
+    "hint": "The interval asks for a repaint. The deadline supplies the time, so one late callback does not add time to the session.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Pause midway through a minute and explain which variable freezes.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "073-reaction-light",
+    "title": "Reaction light",
+    "section": "Time, motion and sound",
+    "goal": "Measure the delay between a signal and a click.",
+    "manual": "Click twice immediately for a false start. Restart and wait for green before clicking.",
+    "hint": "Cancelling the pending signal on a false start prevents a green light from appearing during the next attempt.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Force a false start and trace how its timeout gets cancelled.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "074-tap-tempo",
+    "title": "Tap tempo",
+    "section": "Time, motion and sound",
+    "goal": "Estimate tempo from a short sequence of taps.",
+    "manual": "Tap four times about one second apart. Expect roughly 60 BPM.",
+    "hint": "The first tap marks an origin. A tempo estimate becomes possible only after a second tap supplies an interval.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Tap four times slowly and draw the three intervals between them.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "075-tuning-fork",
+    "title": "Tuning fork",
+    "section": "Time, motion and sound",
+    "goal": "Generate a reference tone from a selected note.",
+    "manual": "Play A4 and then A5. Read 440 Hz and 880 Hz and hear the octave.",
+    "hint": "Each oscillator is a one-shot sound source. Creating a new one for each note lets repeated clicks play cleanly.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Play the same frequency with a sine and a triangle oscillator.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "076-pocket-piano",
+    "title": "Pocket piano",
+    "section": "Time, motion and sound",
+    "goal": "Play the notes of a major scale.",
+    "manual": "Play the first and last keys. Their frequency readouts should differ by a factor of two.",
+    "hint": "Seven scale steps contain unequal semitone gaps. Mapping named notes to offsets preserves the major-scale pattern.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Play C and High C while highlighting their semitone offsets.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "077-visual-metronome",
+    "title": "Visual metronome",
+    "section": "Time, motion and sound",
+    "goal": "Show and sound four beats at the chosen tempo.",
+    "manual": "Start at 60 BPM and count four pulses. Stop and check that the beat stays still.",
+    "hint": "An accented first beat makes the measure audible. The other three beats can share one lower pitch.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Count aloud over the high first beat and the three lower beats.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "078-echo-pads",
+    "title": "Echo pads",
+    "section": "Time, motion and sound",
+    "goal": "Capture a sequence of drum taps and play it back with the original spacing.",
+    "manual": "Tap Low, wait, then tap High twice quickly. Replay and listen for the same spacing.",
+    "hint": "Recording uses the first tap as time zero. On replay those relative offsets reproduce the rhythm without the original wall-clock time.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Capture a long gap and a short gap and point to their respective offsets.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "079-easing-race",
+    "title": "Easing race",
+    "section": "Time, motion and sound",
+    "goal": "Compare linear motion with a quadratic ease-out.",
+    "manual": "Start the race. The lower runner leads halfway through, yet both finish together.",
+    "hint": "Ease-out advances farther early on, but its progress still ends at one. Both runners should arrive together.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Freeze a mental picture halfway through the race and calculate both progress values.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "080-rhythm-lane",
+    "title": "Rhythm lane",
+    "section": "Time, motion and sound",
+    "goal": "Judge a tap against a repeating beat target.",
+    "manual": "Start, tap on the moving pulse, then deliberately tap halfway between beats. Compare errors.",
+    "hint": "A tap just before the wrap belongs to the next beat. Rounding to the nearest beat avoids calling that tap almost a full period late.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Tap near the start and end of a cycle to explain signed error.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "081-binary-hunt",
+    "title": "Binary hunt",
+    "section": "Algorithms you can see",
+    "goal": "Trace a search through a sorted shelf.",
+    "manual": "Search for 22 and count the probes. Try 17 and read the missing result.",
+    "hint": "The search relies on sorted input. Dropping half the shelf would be unsafe if a smaller value could hide on the right.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Cross out the discarded half of the shelf after the first midpoint comparison.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "082-insertion-bench",
+    "title": "Insertion bench",
+    "section": "Algorithms you can see",
+    "goal": "Watch numbers enter a growing sorted prefix.",
+    "manual": "Enter 4,2,3 and read [2 4 3] after the first insertion.",
+    "hint": "Hold the incoming value aside before shifting larger neighbors. Writing it back too early can destroy an item you still need.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Move one value right on paper to make room for the incoming smaller value.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "083-merge-studio",
+    "title": "Merge studio",
+    "section": "Algorithms you can see",
+    "goal": "Split a sequence and show how sorted halves combine.",
+    "manual": "Try 8,3,6,1 and locate the two short merges that precede the final merge.",
+    "hint": "When the two candidates tie, taking the left one preserves their earlier ordering. Finish by draining the surviving half.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Highlight the front value of both sorted halves before copying the smaller one.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "084-run-length-press",
+    "title": "Run-length press",
+    "section": "Algorithms you can see",
+    "goal": "Compress a sequence of repeated symbols into counted runs.",
+    "manual": "Type AAABBBAA and expect 3×A 3×B 2×A. The final A run stays separate.",
+    "hint": "Only the final run can absorb the next symbol. An older run with the same symbol must stay separate.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Trace the last A in the sample to explain why it starts a new run.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "085-bracket-inspector",
+    "title": "Bracket inspector",
+    "section": "Algorithms you can see",
+    "goal": "Check whether nested delimiters match.",
+    "manual": "Compare ([]) with ([)]. Only the first should balance.",
+    "hint": "A closing square bracket has to match the top of the stack. Counting opening and closing brackets alone misses incorrect nesting.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Place each opening delimiter on a paper stack and pop it at a closing match.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "086-change-desk",
+    "title": "Change desk",
+    "section": "Algorithms you can see",
+    "goal": "Find the fewest coins for a custom till.",
+    "manual": "For coins 1, 3 and 4, enter 6. Two 3s beat the greedy choice of 4,1,1.",
+    "hint": "The predecessor coin explains how to reconstruct an actual answer after computing the optimal count.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Fill costs for zero through six before reconstructing the chosen coins.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "087-transit-finder",
+    "title": "Transit finder",
+    "section": "Algorithms you can see",
+    "goal": "Find a shortest route across a tiny rail network.",
+    "manual": "Travel from Gate to Port. Expect three stations via Mill.",
+    "hint": "Mark a station when it enters the queue. Waiting until it leaves can enqueue the same destination repeatedly.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Draw each station at its distance from Gate before reconstructing the route.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "088-edit-distance",
+    "title": "Edit distance",
+    "section": "Algorithms you can see",
+    "goal": "Measure the fewest edits between two short words.",
+    "manual": "Compare kit and sit for one edit, then kitten and sitting for three.",
+    "hint": "The diagonal cell represents changing one letter or keeping a matching pair. An exact match adds zero cost.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Build the boundary row for an empty source word before processing the first letter.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "089-flood-tiles",
+    "title": "Flood tiles",
+    "section": "Algorithms you can see",
+    "goal": "Fill a connected patch on a small mosaic.",
+    "manual": "Choose coral, click a blue patch, and verify disconnected blue regions stay blue.",
+    "hint": "Rows share a flat array. Check x and y bounds before flattening them or a fill can wrap across an edge.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Paint the selected cell before queuing its neighbors so it cannot re-enter the queue.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "090-life-garden",
+    "title": "Life garden",
+    "section": "Algorithms you can see",
+    "goal": "Step through generations of Conway’s cellular automaton.",
+    "manual": "Step the starting blinker twice. It should return to its original orientation.",
+    "hint": "Updating cells in place lets later cells see the future. Building a whole new generation keeps their neighbor counts simultaneous.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Pause on the vertical blinker before committing the next generation.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "091-memory-grid",
+    "title": "Memory grid",
+    "section": "Arcade and studio capstones",
+    "goal": "Build a matching game with shuffled pairs and a replayable round.",
+    "manual": "Reveal a mismatch and click a third tile immediately. Only the original pair should turn back over.",
+    "hint": "Two open indices belong to one attempt. Keep them locked until the pair is either matched or hidden.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Deliberately click a third tile while a mismatch is visible, then restart during the delay.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "092-lights-out-studio",
+    "title": "Lights out studio",
+    "section": "Arcade and studio capstones",
+    "goal": "Generate a solvable light-switch puzzle.",
+    "manual": "Tap the same tile twice. Its neighborhood should return to its earlier state.",
+    "hint": "Every legal switch undoes itself when pressed twice. Scrambling from all-off using legal moves guarantees a route back.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Turn on a corner tile and count how many neighbors actually change.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "093-maze-carver",
+    "title": "Maze carver",
+    "section": "Arcade and studio capstones",
+    "goal": "Generate a connected maze one carved passage at a time.",
+    "manual": "Finish the maze. Every room is reachable, and carving creates no loops.",
+    "hint": "A room is marked visited as soon as the passage is carved. Refusing to carve into visited rooms prevents cycles.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Carve until a dead end appears, then show the stack returning to a fork.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "094-sprite-stamp",
+    "title": "Sprite stamp",
+    "section": "Arcade and studio capstones",
+    "goal": "Paint a low-resolution sprite and download it as a PNG.",
+    "manual": "Paint two adjacent cells, erase one, then export. The downloaded image should be 16 by 16 pixels.",
+    "hint": "The saved PNG uses the canvas buffer dimensions. Its large on-screen preview adds no extra pixels to the export.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Compare the displayed square with the exported file’s actual pixel dimensions.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "095-eight-step-groove",
+    "title": "Eight-step groove",
+    "section": "Arcade and studio capstones",
+    "goal": "Build a two-voice sequencer with a programmable loop.",
+    "manual": "Enable low beats on 1 and 5 and high beats on 3 and 7. Start and listen for the alternating loop.",
+    "hint": "The playhead advances even when both tracks are silent. Silence occupies a step in the pattern too.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Mute the low row by clearing its beats while the high row keeps playing.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "096-stage-plotter",
+    "title": "Stage plotter",
+    "section": "Arcade and studio capstones",
+    "goal": "Place labeled performers on a stage and read back the layout as text.",
+    "manual": "Place a vocalist near the center. Resize the page and compare the marker with its percentage coordinates.",
+    "hint": "Coordinates stored as percentages retain their place when the stage changes width. Pixel coordinates would drift.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Place two performers at different percentages, then narrow the stage.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "097-studio-scheduler",
+    "title": "Studio scheduler",
+    "section": "Arcade and studio capstones",
+    "goal": "Build a running order and detect overlapping bookings.",
+    "manual": "Book 10:00–11:00, then 10:30–11:30. The second conflicts. Change its start to 11:00 and try again.",
+    "hint": "A booking ending at eleven leaves eleven free for the next session. Strict comparisons enforce that boundary.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Book two adjacent sessions before demonstrating a true overlap.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "098-particle-fountain",
+    "title": "Particle fountain",
+    "section": "Arcade and studio capstones",
+    "goal": "Animate a live particle system with emission, gravity and cleanup.",
+    "manual": "Start the fountain, raise the emission rate and look for a denser stream. Pause to freeze it.",
+    "hint": "A fractional emission credit carries into the next frame. Dropping it would make a low emission rate depend heavily on frame rate.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Freeze the fountain and trace a single particle’s age, velocity and position.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "099-brick-rehearsal",
+    "title": "Brick rehearsal",
+    "section": "Arcade and studio capstones",
+    "goal": "Clear a wall of bricks using a paddle and a moving ball.",
+    "manual": "Start a round and steer with the pointer or arrow keys. Clearing a brick raises the score. Restart restores the wall.",
+    "hint": "A removed brick remains absent when the next frame checks collisions. Reset builds a new wall for a new round.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Track one ball from its velocity update through a brick hit to the score.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  },
+  {
+    "path": "100-math-bomb",
+    "title": "Math Bomb",
+    "section": "Arcade and studio capstones",
+    "goal": "Save the skyline by answering falling arithmetic problems before they land.",
+    "manual": "Start, answer a falling sum and check the score. Let three targets land to end the round. Restart and verify score and shields reset.",
+    "hint": "The falling card stores both its label and its numeric answer. Remove exactly one matching card per correct submission, even if two sums have the same total.",
+    "steps": [
+      "Create a new file called index.html . Add a doctype, an HTML element with language set to English, a head with a title and viewport meta tag, and a body with a main heading. Save and open it in the browser.",
+      "Build the project area inside the main element. Use the markup below as your starting point. Keep the IDs consistent wherever a control and its handler refer to each other.",
+      "Catch a sum, let one land, then restart mid-round. Trace each result to a different state transition.",
+      "Put the behavior in a script immediately before the closing body tag. Define the element lookup helper from the finished source, then implement the logic shown below."
+    ]
+  }
+]

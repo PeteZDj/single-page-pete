@@ -1,6 +1,6 @@
 # Day 006 · Call sheet
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/006-call-sheet/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/006-call-sheet/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=6) · [Open the app](https://petezdj.github.io/single-page-pete/days/006-call-sheet/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/006-call-sheet/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

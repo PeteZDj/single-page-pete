@@ -1,6 +1,6 @@
 # Day 089 · Flood tiles
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/089-flood-tiles/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/089-flood-tiles/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=89) · [Open the app](https://petezdj.github.io/single-page-pete/days/089-flood-tiles/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/089-flood-tiles/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

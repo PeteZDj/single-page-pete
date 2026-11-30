@@ -1,6 +1,6 @@
 # Day 022 · Tempo translator
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/022-tempo-translator/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/022-tempo-translator/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=22) · [Open the app](https://petezdj.github.io/single-page-pete/days/022-tempo-translator/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/022-tempo-translator/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

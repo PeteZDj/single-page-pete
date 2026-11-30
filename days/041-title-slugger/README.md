@@ -1,6 +1,6 @@
 # Day 041 · Title slugger
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/041-title-slugger/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/041-title-slugger/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=41) · [Open the app](https://petezdj.github.io/single-page-pete/days/041-title-slugger/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/041-title-slugger/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

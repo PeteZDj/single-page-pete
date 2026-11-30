@@ -1,6 +1,6 @@
 # Day 062 · Rosette wheel
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/062-rosette-wheel/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/062-rosette-wheel/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=62) · [Open the app](https://petezdj.github.io/single-page-pete/days/062-rosette-wheel/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/062-rosette-wheel/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

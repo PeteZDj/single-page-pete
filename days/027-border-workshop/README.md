@@ -1,6 +1,6 @@
 # Day 027 · Border workshop
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/027-border-workshop/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/027-border-workshop/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=27) · [Open the app](https://petezdj.github.io/single-page-pete/days/027-border-workshop/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/027-border-workshop/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

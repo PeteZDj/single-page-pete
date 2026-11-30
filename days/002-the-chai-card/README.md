@@ -1,6 +1,6 @@
 # Day 002 · The chai card
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/002-the-chai-card/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/002-the-chai-card/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=2) · [Open the app](https://petezdj.github.io/single-page-pete/days/002-the-chai-card/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/002-the-chai-card/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

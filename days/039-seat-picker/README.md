@@ -1,6 +1,6 @@
 # Day 039 · Seat picker
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/039-seat-picker/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/039-seat-picker/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=39) · [Open the app](https://petezdj.github.io/single-page-pete/days/039-seat-picker/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/039-seat-picker/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

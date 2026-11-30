@@ -1,6 +1,6 @@
 # Day 088 · Edit distance
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/088-edit-distance/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/088-edit-distance/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=88) · [Open the app](https://petezdj.github.io/single-page-pete/days/088-edit-distance/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/088-edit-distance/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

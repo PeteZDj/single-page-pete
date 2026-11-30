@@ -1,6 +1,6 @@
 # Day 045 · Score bench
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/045-score-bench/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/045-score-bench/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=45) · [Open the app](https://petezdj.github.io/single-page-pete/days/045-score-bench/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/045-score-bench/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

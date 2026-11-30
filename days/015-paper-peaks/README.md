@@ -1,6 +1,6 @@
 # Day 015 · Paper peaks
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/015-paper-peaks/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/015-paper-peaks/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=15) · [Open the app](https://petezdj.github.io/single-page-pete/days/015-paper-peaks/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/015-paper-peaks/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

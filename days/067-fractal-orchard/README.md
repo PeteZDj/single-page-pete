@@ -1,6 +1,6 @@
 # Day 067 · Fractal orchard
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/067-fractal-orchard/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/067-fractal-orchard/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=67) · [Open the app](https://petezdj.github.io/single-page-pete/days/067-fractal-orchard/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/067-fractal-orchard/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 

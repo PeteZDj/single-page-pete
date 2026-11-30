@@ -1,6 +1,6 @@
 # Day 033 · Cue deck
 
-[Open the app](https://petezdj.github.io/single-page-pete/days/033-cue-deck/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/033-cue-deck/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
+[Practice in the editor](https://petezdj.github.io/single-page-pete/studio/?day=33) · [Open the app](https://petezdj.github.io/single-page-pete/days/033-cue-deck/) · [Read the illustrated lesson](https://petezdj.github.io/single-page-pete/days/033-cue-deck/lesson.html) · [Recording script](VIDEO.md) · [Course index](../../README.md)
 
 ## Project brief
 
