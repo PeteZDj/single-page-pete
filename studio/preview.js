@@ -102,10 +102,18 @@ async function runChecks(check, runId) {
     assert: (label, passed) => reports.push({ label, passed: Boolean(passed) }),
   };
   try {
-    // Geometry tests need an actual layout after the newly inserted iframe's load event.
-    await new Promise((resolve) =>
-      requestAnimationFrame(() => requestAnimationFrame(resolve)),
-    );
+    // Prefer a painted frame. A background tab can pause animation frames, so
+    // flush layout after a short delay there and still let the checks finish.
+    await new Promise((resolve) => {
+      const timeout = setTimeout(resolve, 160);
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => {
+          clearTimeout(timeout);
+          resolve();
+        }),
+      );
+    });
+    document.documentElement.getBoundingClientRect();
     await check(helpers);
   } catch (error) {
     reports.push({

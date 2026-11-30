@@ -1,4 +1,7 @@
 import { exercises } from "./exercises.js";
+import { makeStarter } from "./starter.js";
+import { editorEssentials, editorCompletion } from "./editor-essentials.js";
+import { read as preference, save as remember } from "../build/state.js";
 import { buildDocument } from "./preview.js";
 import { milestone } from "../build/path.js";
 import { createCoach } from "./coach.js";
@@ -181,19 +184,7 @@ async function init() {
   exercise = exercises[day - 1];
   const folder = "../days/" + lesson.path + "/";
   finished = (await fetchText(folder + "index.html")).replace(/\r\n/g, "\n");
-  const pattern = exercise.target.startsWith("REGEX:")
-    ? new RegExp(exercise.target.slice(6))
-    : exercise.target;
-  const position =
-    typeof pattern === "string"
-      ? finished.indexOf(pattern)
-      : finished.search(pattern);
-  if (position < 0)
-    throw new Error(
-      "The exercise starter needs to be updated for this lesson.",
-    );
-  targetLine = finished.slice(0, position).split("\n").length - 1;
-  starter = finished.replace(pattern, () => exercise.starter);
+  ({ code: starter, line: targetLine } = makeStarter(finished, exercise));
   const select = byId("day");
   lessons.forEach((entry, i) =>
     select.add(
@@ -260,6 +251,13 @@ async function init() {
   });
   byId("saved").textContent =
     saved === null ? "Starter code" : "Draft restored";
+  editorEssentials(editor, byId("format"), byId("saved"));
+  editorCompletion(
+    editor,
+    byId("autocomplete"),
+    preference("autocomplete", false),
+    (v) => remember("autocomplete", v),
+  );
   // The preceding line also anchors a restored draft when the learner inserted lines above the edit.
   function markTarget() {
     const previous = starter.split("\n")[targetLine - 1];

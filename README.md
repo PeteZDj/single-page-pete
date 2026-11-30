@@ -10,6 +10,12 @@
 
 Each new step earns 5 XP. Completing the project earns its original 25 XP completion award once. The daily check-in earns 10 XP once per local calendar day. Choose Milo, Amara, or Loop using the floating coach. Drafts, preferences, and rewards live in this browser. All original project folders retain their demos and teaching materials. For the original single-edit exercise on a featured day, append `&mode=exercise` to its studio URL.
 
+## Challenge practice and finished websites
+
+Use **Challenges** in the sidebar to open a problem brief, requirements, example, and editable starter. **Run tests** checks your current draft. **Submit code** saves the result and that version of your code in this browser. Your first accepted submission per challenge earns 15 XP. Use **Websites** to open any of the eleven finished milestone demos directly.
+
+The guided, challenge, and original studio editors include colored bracket pairs, hex color previews, optional completions and automatic closing pairs, and a bundled Prettier formatter. Choose **Format** or press **Shift+Alt+F**. In a guided build, typing a valid `<!doctype html>` recognizes the document immediately and unlocks the next step.
+
 ## How to take the course
 
 Open an app, predict how it works, and rebuild it in a fresh HTML file using the lesson README. Each folder includes a runnable page, an illustrated tutorial, three browser screenshots, a recording script, and an independent exercise. The scripts are production material for the YouTube and course editions.

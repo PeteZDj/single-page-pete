@@ -1,0 +1,345 @@
+/* Course navigation and the two collections share the existing LifeMan palette. */
+.catalog-head,
+.problem-heading {
+  padding: clamp(20px, 3vw, 38px);
+  border-radius: 18px;
+  color: white;
+  background-color: #292565;
+  background-image:
+    linear-gradient(90deg, #ffffff09 1px, transparent 1px),
+    linear-gradient(#ffffff09 1px, transparent 1px),
+    linear-gradient(110deg, #221e58, #5545bd);
+  background-size:
+    28px 28px,
+    28px 28px,
+    auto;
+}
+.catalog-head h1,
+.problem-heading h1 {
+  font-size: clamp(29px, 3.5vw, 52px);
+  line-height: 1.12;
+  margin: 0.2em 0;
+}
+.catalog-head p {
+  max-width: 45ch;
+  color: #eeedff;
+}
+.catalog-head .overline,
+.problem-heading .overline {
+  color: #d7d5ff;
+}
+.collection-count {
+  margin: 20px 0 10px;
+  font-weight: 700;
+  color: #545875;
+}
+.challenge-list,
+#website-shortcuts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.challenge-list {
+  display: grid;
+  gap: 9px;
+}
+.challenge-list a,
+.website-card {
+  display: flex;
+  background: #fff;
+  border: 1px solid #d8dbee;
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+.challenge-list a {
+  align-items: center;
+  padding: 17px;
+  gap: 15px;
+}
+.challenge-list strong,
+.challenge-list small {
+  display: block;
+}
+.challenge-list strong {
+  font-size: clamp(17px, 1.55vw, 23px);
+  letter-spacing: -0.04em;
+}
+.challenge-list small {
+  color: #636983;
+  margin-top: 3px;
+}
+.challenge-number {
+  background: #eeedff;
+  color: #5043ac;
+  border-radius: 12px;
+  padding: 9px;
+  font:
+    700 13px/1.4 Consolas,
+    monospace;
+}
+.challenge-status {
+  margin-left: auto;
+  white-space: nowrap;
+  color: #5346b0;
+  font-weight: 700;
+  font-size: 13px;
+}
+.solved {
+  color: #14664d;
+}
+.challenge-list a:hover,
+.website-card:hover {
+  border-color: #9789e9;
+  box-shadow: 0 3px 12px #2d235410;
+}
+.side-nav nav a:hover,
+#website-shortcuts a:hover {
+  background: #efedff;
+}
+.website-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 218px), 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.website-card {
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 14px;
+}
+.website-card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  background: #f4f5fa;
+}
+.website-card strong,
+.website-card span {
+  margin: 10px 14px 0;
+}
+.website-card span {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--blue);
+}
+#website-shortcuts {
+  margin: 14px 0;
+  overflow: auto;
+  border-left: 2px solid #dad8f7;
+  padding-left: 8px;
+}
+#website-shortcuts a {
+  display: block;
+  border-radius: 6px;
+  padding: 5px 7px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.challenge-shell {
+  max-width: 1640px;
+  margin: auto;
+  padding: 20px clamp(12px, 3vw, 45px) 40px;
+}
+.problem-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 22px 26px;
+}
+.problem-heading h1 {
+  font-size: clamp(26px, 3vw, 43px);
+}
+.problem-heading .quiet {
+  flex-shrink: 0;
+  font-size: 13px;
+}
+.problem-workspace {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.82fr) minmax(0, 1.18fr);
+  gap: 14px;
+  margin-top: 16px;
+  align-items: stretch;
+}
+.problem-panel,
+.challenge-editor {
+  min-width: 0;
+  border: 1px solid #d5d9ed;
+  border-radius: 14px;
+  background: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.pane-nav,
+.challenge-tools,
+.challenge-editor-foot,
+.submit-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+}
+.pane-nav {
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.pane-nav button,
+.challenge-tools button,
+.challenge-editor-foot button {
+  padding: 6px 9px;
+  border-radius: 7px;
+  font-weight: 700;
+  font-size: 13px;
+}
+.pane-nav button[aria-pressed="true"] {
+  background: #eae7ff;
+  color: #4834b3;
+}
+.problem-body {
+  padding: clamp(16px, 2.5vw, 30px);
+  overflow-wrap: anywhere;
+}
+.problem-body h2 {
+  font-size: 24px;
+}
+.problem-body h3 {
+  margin: 22px 0 8px;
+}
+.problem-body p {
+  margin-top: 8px;
+}
+.problem-body ol {
+  padding-left: 1.4em;
+}
+.problem-body li {
+  padding: 5px 0;
+}
+.problem-example {
+  padding: 12px 15px;
+  border-left: 3px solid #7766da;
+  background: #f2f1fe;
+}
+.problem-panel #preview {
+  flex: 1;
+  min-height: 380px;
+  display: flex;
+}
+.problem-panel iframe {
+  width: 100%;
+  border: 0;
+  min-height: 380px;
+  flex: 1;
+}
+.challenge-editor {
+  background: #191d30;
+  color: #e5e9ff;
+}
+.challenge-tools,
+.challenge-editor-foot {
+  background: #252942;
+}
+.challenge-tools label {
+  margin-left: auto;
+  font-size: 13px;
+}
+.challenge-tools input {
+  accent-color: #9381ff;
+}
+.challenge-tools button,
+.challenge-editor-foot button {
+  background: #363b5b;
+  color: #ececff;
+}
+.challenge-editor .CodeMirror {
+  position: relative;
+  inset: auto;
+  flex: 1 0 auto;
+  height: clamp(320px, 54vh, 650px);
+  width: 100%;
+}
+.challenge-editor-foot {
+  justify-content: space-between;
+  font-size: 12px;
+  min-height: 37px;
+}
+.submit-bar {
+  justify-content: flex-end;
+  gap: 10px;
+  background: #fff;
+  color: var(--ink);
+  padding: 14px;
+}
+.passed {
+  color: #14664d;
+}
+.failed {
+  color: #97364b;
+}
+#results small {
+  display: block;
+  color: #646780;
+}
+#attempts {
+  margin-top: 14px;
+  color: #555b76;
+}
+#attempts details {
+  border-top: 1px solid var(--line);
+  padding: 9px 0;
+}
+#attempts summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+#attempts pre {
+  max-height: 270px;
+  overflow: auto;
+  background: #f2f3fa;
+  padding: 10px;
+  font-size: 12px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 1000px) {
+  #website-shortcuts {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .problem-workspace {
+    grid-template-columns: 1fr;
+  }
+  .problem-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .challenge-editor .CodeMirror {
+    height: 46vh;
+  }
+  .challenge-list a {
+    gap: 9px;
+    padding: 12px;
+  }
+  .challenge-number {
+    padding: 7px;
+  }
+  .challenge-status {
+    font-size: 12px;
+  }
+  .challenge-shell {
+    padding-top: 12px;
+  }
+  .problem-panel #preview,
+  .problem-panel iframe {
+    min-height: 300px;
+  }
+}

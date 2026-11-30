@@ -1,7 +1,7 @@
 import { progress, complete } from "../studio/progress.js";
 const prefix = "spp-build:v1:";
 const memory = new Map();
-function keyList() {
+export function keyList() {
   const keys = new Set(memory.keys());
   try {
     for (let i = 0; i < localStorage.length; i++) {
@@ -12,6 +12,7 @@ function keyList() {
   return [...keys];
 }
 export function read(key, fallback = null) {
+  if (memory.has(key)) return memory.get(key);
   try {
     const value = localStorage.getItem(prefix + key);
     if (value !== null) return JSON.parse(value);
@@ -22,6 +23,7 @@ export function save(key, value) {
   memory.set(key, value);
   try {
     localStorage.setItem(prefix + key, JSON.stringify(value));
+    memory.delete(key);
     return true;
   } catch {
     return false;

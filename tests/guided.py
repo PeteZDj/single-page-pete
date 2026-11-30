@@ -27,7 +27,8 @@ async def lesson(browser, base, day, sem):
                 example = await page.locator("#sample-code").text_content()
                 await page.locator("#sample").get_by_role("button", name="Close example").click()
                 await page.locator(".CodeMirror").evaluate("(e, s) => e.CodeMirror.setValue(s)", example)
-                await page.locator("#check").click()
+                if i:
+                    await page.locator("#check").click()
                 await page.wait_for_function("document.querySelector('#feedback').matches('.correct,.incorrect')")
                 feedback = await page.locator("#feedback").inner_text()
                 assert await page.locator("#next").is_visible(), (day, i+1, title, feedback)

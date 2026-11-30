@@ -1,0 +1,40 @@
+.CodeMirror .spp-pair-0 {
+  color: #ffcf79 !important;
+}
+.CodeMirror .spp-pair-1 {
+  color: #cbb2ff !important;
+}
+.CodeMirror .spp-pair-2 {
+  color: #75dcd8 !important;
+}
+.CodeMirror .spp-pair-3 {
+  color: #ffabbf !important;
+}
+.CodeMirror .spp-color-literal {
+  border-bottom: 3px solid var(--literal);
+}
+.format-action {
+  color: inherit;
+  background: transparent;
+  border: 1px solid #565d7a;
+  border-radius: 6px;
+  padding: 3px 8px;
+  cursor: pointer;
+  font: 600 12px var(--sans);
+}
+.format-action:hover {
+  background: #383e5d;
+}
+.cm-s-default .cm-qualifier,
+.cm-s-default .cm-variable-2,
+.cm-s-default .cm-variable-3,
+.cm-s-default .cm-type {
+  color: #9bdaf5;
+}
+.cm-s-default .cm-operator {
+  color: #e1caef;
+}
+.cm-s-default .cm-error {
+  color: #ffabbf;
+  text-decoration: underline wavy #ff899b;
+}

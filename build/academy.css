@@ -818,6 +818,15 @@ progress {
 #empty-view strong {
   color: #414761;
 }
+#empty-view {
+  padding: 16px;
+  text-align: center;
+}
+#doctype-next {
+  pointer-events: auto;
+  margin-top: 12px;
+  font-size: 13px;
+}
 #empty-view p {
   font-size: 12px;
 }

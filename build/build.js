@@ -4,6 +4,10 @@ import { read, save, score, credit, finish, finished } from "./state.js";
 import { companion } from "./companion.js";
 import { runTest, structure } from "./checks.js";
 import { buildDocument } from "../studio/preview.js";
+import {
+  editorEssentials,
+  editorCompletion,
+} from "../studio/editor-essentials.js";
 
 const $ = (id) => document.getElementById(id);
 const day = Number(new URLSearchParams(location.search).get("day") || 1);
@@ -76,28 +80,16 @@ async function load() {
     extraKeys: {
       "Ctrl-Enter": () => check(),
       "Cmd-Enter": () => check(),
-      "Ctrl-Space": () => suggest(),
-      "Cmd-Space": () => suggest(),
       Esc: () => $("check").focus(),
     },
   });
-  function suggest() {
-    if (!$("autocomplete").checked || editor.state.completionActive) return;
-    const m = editor.getOption("mode");
-    editor.showHint({
-      hint: CodeMirror.hint[m === "htmlmixed" ? "html" : m],
-      completeSingle: false,
-    });
-  }
-  $("autocomplete").checked = read("autocomplete", false);
-  $("autocomplete").onchange = () => {
-    save("autocomplete", $("autocomplete").checked);
-    if (!$("autocomplete").checked) editor.closeHint();
-  };
-  editor.on("inputRead", (cm, change) => {
-    if (change.origin === "+input" && /[\w<.:\-]$/.test(change.text.join("")))
-      suggest();
-  });
+  editorCompletion(
+    editor,
+    $("autocomplete"),
+    read("autocomplete", false),
+    (value) => save("autocomplete", value),
+  );
+  editorEssentials(editor, $("format"), $("save-state"));
   $("project-title").textContent = project.title;
   document.title = project.title + " · Guided build";
   $("day-label").textContent =
@@ -149,6 +141,16 @@ async function load() {
     $("empty-view").hidden =
       index >= steps.findIndex((s) => s.id === "heading") &&
       !!(drafts.heading || "").trim();
+    const recognized = structure(steps[0], drafts.doctype || "");
+    $("preview-message").textContent = recognized
+      ? "HTML document recognized"
+      : "Blank page";
+    $("preview-detail").textContent = recognized
+      ? index === 0
+        ? "The doctype selects standards mode. Next, add the root element."
+        : "Your document structure is taking shape. The first heading will appear here."
+      : "Your first heading will appear here.";
+    $("doctype-next").hidden = !(index === 0 && recognized && frontier() > 0);
     const match = /<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html);
     $("preview-title").textContent = match ? match[1] : "index.html";
   }
@@ -220,6 +222,14 @@ async function load() {
     $("check").disabled = waiting;
     $("back-step").disabled = index === 0;
   }
+  function recognizeDoctype() {
+    if (
+      step().id === "doctype" &&
+      index === frontier() &&
+      structure(step(), drafts.doctype)
+    )
+      check();
+  }
   function go(i) {
     doneView = false;
     $("finish").hidden = true;
@@ -272,6 +282,7 @@ async function load() {
     setFeedback("");
     buttons();
     stats();
+    recognizeDoctype();
     renderPreview();
     coach.refresh();
     armIdle();
@@ -295,6 +306,7 @@ async function load() {
     $("step-value").textContent = index < frontier() ? "✓ Checked" : "+5 XP";
     clearTimeout(typingTimer);
     typingTimer = setTimeout(renderPreview, 250);
+    recognizeDoctype();
     armIdle();
   });
   editor.on("cursorActivity", () => {
@@ -337,9 +349,14 @@ async function load() {
       save(key(s.id), { code: drafts[s.id], proof: accepted[s.id] });
       const points = credit("step:" + day + ":" + s.id, 5);
       if (index === steps.length - 1) finish(day);
-      const msg = points
-        ? "Step complete · +5 XP"
-        : "Step complete · already earned";
+      const msg =
+        s.id === "doctype"
+          ? "Doctype recognized. " +
+            (points ? "+5 XP. " : "") +
+            "Continue to the html element."
+          : points
+            ? "Step complete · +5 XP"
+            : "Step complete · already earned";
       setFeedback(msg, "correct");
       $("step-value").textContent = "✓ Checked";
       coach.speak(msg);
@@ -353,6 +370,9 @@ async function load() {
     buttons();
   }
   $("check").onclick = check;
+  $("doctype-next").onclick = () => {
+    if (index === 0 && frontier() > 0) go(1);
+  };
   $("next").onclick = () =>
     index < steps.length - 1 ? go(index + 1) : celebrate();
   $("back-step").onclick = () => go(index - 1);

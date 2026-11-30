@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Challenge workspace · Single Page Pete</title>
+    <link rel="stylesheet" href="../theme.css" />
+    <link
+      rel="stylesheet"
+      href="../studio/vendor/codemirror/lib/codemirror.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../studio/vendor/codemirror/addon/hint/show-hint.css"
+    />
+    <link rel="stylesheet" href="../build/academy.css" />
+    <link rel="stylesheet" href="../studio/editor-essentials.css" />
+    <link rel="stylesheet" href="course.css" />
+  </head>
+  <body class="academy">
+    <header class="workbar">
+      <a class="wordmark" href="../"
+        ><b>&lt;/&gt;</b> Single Page Pete<span>.</span></a
+      ><a href="../#challenges">← Challenges</a>
+    </header>
+    <main class="challenge-shell">
+      <header class="problem-heading">
+        <div>
+          <small class="overline" id="meta">CODING CHALLENGE</small>
+          <h1 id="title">Challenge workspace</h1>
+        </div>
+        <a id="demo" class="quiet" hidden>Open finished website ↗</a>
+      </header>
+      <div id="workspace" class="problem-workspace" hidden>
+        <section class="problem-panel">
+          <div class="pane-nav" aria-label="Challenge views">
+            <button data-pane="brief" aria-pressed="true">Problem</button
+            ><button data-pane="preview" aria-pressed="false">Preview</button
+            ><button data-pane="tests" aria-pressed="false">Tests</button
+            ><button data-pane="history" aria-pressed="false">
+              Submissions
+            </button>
+          </div>
+          <div id="brief" class="problem-body">
+            <h2>Your task</h2>
+            <p id="prompt"></p>
+            <h3>Requirements</h3>
+            <ol id="requirements"></ol>
+            <h3>Example</h3>
+            <p class="problem-example" id="example"></p>
+          </div>
+          <div id="preview" hidden>
+            <iframe
+              title="Your running website"
+              sandbox="allow-scripts allow-forms"
+            ></iframe>
+          </div>
+          <div id="tests" class="problem-body" hidden>
+            <h2>Test results</h2>
+            <p id="verdict" role="status">
+              Run the tests to check your current code.
+            </p>
+            <ol id="results"></ol>
+          </div>
+          <div id="history" class="problem-body" hidden>
+            <h2>Your submissions</h2>
+            <p>Attempts are saved in this browser.</p>
+            <div id="attempts"></div>
+          </div>
+        </section>
+        <section class="challenge-editor" aria-label="Code editor">
+          <div class="challenge-tools">
+            <strong>index.html</strong
+            ><label
+              ><input type="checkbox" id="autocomplete" /> Autocomplete</label
+            ><button id="format" title="Format with Prettier (Shift+Alt+F)">
+              Format
+            </button>
+          </div>
+          <label class="sr-only" for="source">Challenge source code</label
+          ><textarea id="source"></textarea>
+          <div class="challenge-editor-foot">
+            <span id="saved" role="status"></span
+            ><button id="locate">Find edit</button>
+          </div>
+          <div class="submit-bar">
+            <button class="quiet" id="run">Run tests</button
+            ><button class="action" id="submit">Submit code</button>
+          </div>
+        </section>
+      </div>
+      <p id="loading" role="status">Opening the challenge…</p>
+    </main>
+    <script src="../studio/vendor/codemirror/lib/codemirror.js"></script>
+    <script src="../studio/vendor/codemirror/mode/xml/xml.js"></script>
+    <script src="../studio/vendor/codemirror/mode/javascript/javascript.js"></script>
+    <script src="../studio/vendor/codemirror/mode/css/css.js"></script>
+    <script src="../studio/vendor/codemirror/mode/htmlmixed/htmlmixed.js"></script>
+    <script src="../studio/vendor/codemirror/addon/edit/matchbrackets.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/show-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/xml-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/html-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/css-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/hint/javascript-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/fold/xml-fold.js"></script>
+    <script src="../studio/vendor/codemirror/addon/edit/closetag.js"></script>
+    <script src="../studio/vendor/codemirror/addon/edit/closebrackets.js"></script>
+    <script type="module" src="challenge.js"></script>
+  </body>
+</html>

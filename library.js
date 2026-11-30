@@ -1,4 +1,5 @@
 import { milestones } from "./build/path.js";
+import { mountLibrary } from "./challenges/library.js";
 import { score, finished, stepCount, read, save } from "./build/state.js";
 import { daily, checkedIn } from "./build/daily.js";
 import { companion, people } from "./build/companion.js";
@@ -22,6 +23,7 @@ thumb.onchange = () => {
   refresh();
 };
 const lessons = await (await fetch("studio/lessons.json")).json();
+mountLibrary(lessons);
 function refresh() {
   const { xp, streak } = score(),
     done = milestones.filter((m) => finished(m.day)).length;

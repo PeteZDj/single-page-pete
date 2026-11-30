@@ -14,6 +14,7 @@
       href="../studio/vendor/codemirror/addon/hint/show-hint.css"
     />
     <link rel="stylesheet" href="academy.css" />
+    <link rel="stylesheet" href="../studio/editor-essentials.css" />
   </head>
   <body class="workbench">
     <header class="workbar">
@@ -74,6 +75,12 @@
             </div>
             <div class="code-foot">
               <span id="position">Ln 1, Col 1</span
+              ><button
+                id="format"
+                class="format-action"
+                title="Format with Prettier (Shift+Alt+F)"
+              >
+                Format code</button
               ><button id="example">See example</button>
             </div>
           </div>
@@ -108,8 +115,12 @@
           <div class="stage" id="preview">
             <div id="frame"></div>
             <div id="empty-view">
-              <span>&lt;/&gt;</span><strong>Blank page</strong>
-              <p>Your first heading will appear here.</p>
+              <span aria-hidden="true">&lt;/&gt;</span
+              ><strong id="preview-message">Blank page</strong>
+              <p id="preview-detail">Your first heading will appear here.</p>
+              <button id="doctype-next" class="action" hidden>
+                Continue to &lt;html&gt; →
+              </button>
             </div>
           </div>
           <pre
@@ -175,6 +186,9 @@
     <script src="../studio/vendor/codemirror/addon/hint/html-hint.js"></script>
     <script src="../studio/vendor/codemirror/addon/hint/css-hint.js"></script>
     <script src="../studio/vendor/codemirror/addon/hint/javascript-hint.js"></script>
+    <script src="../studio/vendor/codemirror/addon/fold/xml-fold.js"></script>
+    <script src="../studio/vendor/codemirror/addon/edit/closetag.js"></script>
+    <script src="../studio/vendor/codemirror/addon/edit/closebrackets.js"></script>
     <script type="module" src="build.js"></script>
   </body>
 </html>

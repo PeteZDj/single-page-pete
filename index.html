@@ -6,6 +6,7 @@
     <title>Learning path · Single Page Pete</title>
     <link rel="stylesheet" href="theme.css" />
     <link rel="stylesheet" href="build/academy.css" />
+    <link rel="stylesheet" href="challenges/course.css" />
   </head>
   <body class="academy">
     <div class="dashboard" id="projects">
@@ -16,52 +17,87 @@
         <nav aria-label="Course navigation">
           <a class="selected" href="#projects"
             ><i class="icon" aria-hidden="true">route</i> Learning path</a
-          ><button id="daily-nav">
+          ><a href="#challenges"
+            ><i class="icon" aria-hidden="true">track_changes</i> Challenges</a
+          >
+          <a href="#websites"
+            ><i class="icon" aria-hidden="true">code</i> Websites</a
+          >
+          <button id="daily-nav">
             <i class="icon" aria-hidden="true">bolt</i> Daily check-in</button
           ><button id="coach-nav">
             <i class="icon" aria-hidden="true">school</i> Your coach
           </button>
         </nav>
+        <ul
+          id="website-shortcuts"
+          aria-label="Open a finished website"
+          hidden
+        ></ul>
         <div class="side-foot">
           <span class="icon" aria-hidden="true">code</span> HTML · CSS ·
           JavaScript
         </div>
       </aside>
       <main class="learn-main">
-        <header class="learn-hero">
-          <div>
-            <small class="overline">SINGLE PAGE PETE / GUIDED COURSE</small>
-            <h1>One page<br /><em>at a time.</em></h1>
-            <p>Start with a blank page. Finish with a playable arcade game.</p>
-            <a id="resume" class="white-btn" href="build/?day=1"
-              >Start the first build →</a
-            >
+        <section id="path-view">
+          <header class="learn-hero">
+            <div>
+              <small class="overline">SINGLE PAGE PETE / GUIDED COURSE</small>
+              <h1>One page<br /><em>at a time.</em></h1>
+              <p>
+                Start with a blank page. Finish with a playable arcade game.
+              </p>
+              <a id="resume" class="white-btn" href="build/?day=1"
+                >Start the first build →</a
+              >
+            </div>
+            <div class="hero-character">
+              <img
+                id="hero-avatar"
+                src="build/assets/milo.png"
+                alt="Milo from LifeMan"
+              />
+            </div>
+          </header>
+          <div class="path-heading">
+            <div>
+              <small class="overline">THE COURSE</small>
+              <h2>Your builds</h2>
+            </div>
+            <div class="path-controls">
+              <span id="path-count">11 projects</span
+              ><label
+                >Thumbnails
+                <select id="thumb-style">
+                  <option value="website">Websites</option>
+                  <option value="art">Illustrations</option>
+                </select></label
+              >
+            </div>
           </div>
-          <div class="hero-character">
-            <img
-              id="hero-avatar"
-              src="build/assets/milo.png"
-              alt="Milo from LifeMan"
-            />
-          </div>
-        </header>
-        <div class="path-heading">
-          <div>
-            <small class="overline">THE COURSE</small>
-            <h2>Your builds</h2>
-          </div>
-          <div class="path-controls">
-            <span id="path-count">11 projects</span
-            ><label
-              >Thumbnails
-              <select id="thumb-style">
-                <option value="website">Websites</option>
-                <option value="art">Illustrations</option>
-              </select></label
-            >
-          </div>
-        </div>
-        <ol id="path-list" class="path-list" aria-label="Guided lessons"></ol>
+          <ol id="path-list" class="path-list" aria-label="Guided lessons"></ol>
+        </section>
+        <section id="challenges" hidden>
+          <header class="catalog-head">
+            <small class="overline">INDEPENDENT PRACTICE</small>
+            <h1>Challenges</h1>
+            <p>
+              Pick a problem, repair the starter code, and submit a working
+              website.
+            </p>
+          </header>
+          <p class="collection-count" id="solved-count"></p>
+          <ol id="challenge-list" class="challenge-list"></ol>
+        </section>
+        <section id="websites" hidden>
+          <header class="catalog-head">
+            <small class="overline">PROJECT GALLERY</small>
+            <h1>Websites</h1>
+            <p>Open a finished project and try it for yourself.</p>
+          </header>
+          <div id="website-list" class="website-grid"></div>
+        </section>
         <noscript>Enable JavaScript to start the guided course.</noscript>
       </main>
       <aside class="right-rail">

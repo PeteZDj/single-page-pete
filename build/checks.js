@@ -97,7 +97,7 @@ export async function runTest(source, step, day, final) {
   }
   return execute(source, exercises[day - 1].check);
 }
-function execute(source, test) {
+export function execute(source, test) {
   const frame = document.createElement("iframe");
   frame.className = "test-frame";
   frame.title = "Checking your code";
